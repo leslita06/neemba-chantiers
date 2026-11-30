@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#25455E">
+<title>Neemba Côte d'Ivoire : chasseur de chantiers</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <img src="assets/logo-neemba.png" alt="Neemba" class="logo">
+    <div class="top-t">
+      <h1>Chasseur de chantiers</h1>
+      <p>Agent IA de prospection, Côte d'Ivoire</p>
+    </div>
+    <button class="btn-run" id="run"><i data-i="play"></i><span>Relancer l'agent</span></button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="kpis" id="kpis"></section>
+
+  <section class="bar">
+    <div class="filters">
+      <label><i data-i="layers"></i><select id="f-sect"><option value="">Tous les secteurs</option></select></label>
+      <label><i data-i="pin"></i><select id="f-reg"><option value="">Toutes les régions</option></select></label>
+      <label><i data-i="flag"></i><select id="f-urg"><option value="">Toutes les urgences</option><option>Haute</option><option>Moyenne</option><option>Veille</option></select></label>
+      <label><i data-i="home"></i><select id="f-site"><option value="">Tous les sites Neemba</option></select></label>
+      <label class="search"><i data-i="search"></i><input id="f-q" placeholder="Rechercher un projet, une entreprise"></label>
+    </div>
+    <p class="count" id="count"></p>
+  </section>
+
+  <section class="grid">
+    <div class="card map-card"><div class="card-h"><h2><i data-i="map"></i>Carte des projets</h2><span class="hint">Cliquez sur un point</span></div><div id="map"></div>
+      <div class="legend"><span><b class="dot u-h"></b>Haute</span><span><b class="dot u-m"></b>Moyenne</span><span><b class="dot u-v"></b>Veille</span><span><b class="sq"></b>Site Neemba</span></div></div>
+    <div class="card list-card"><div class="card-h"><h2><i data-i="list"></i>Projets classés</h2><span class="hint">Valeur pour Neemba et urgence</span></div><ol class="list" id="list"></ol></div>
+  </section>
+
+  <section class="charts">
+    <div class="card"><div class="card-h"><h2><i data-i="pie"></i>Projets par secteur</h2></div><div id="c1" class="chart"></div></div>
+    <div class="card"><div class="card-h"><h2><i data-i="bars"></i>Projets par site Neemba</h2></div><div id="c2" class="chart"></div></div>
+    <div class="card"><div class="card-h"><h2><i data-i="pulse"></i>Articles lus par source au dernier passage</h2></div><div id="c3" class="chart tall"></div></div>
+  </section>
+
+  <section class="card notes">
+    <h2><i data-i="info"></i>Comment lire ces résultats</h2>
+    <p>Chaque projet vient d'une source publique datée, cliquable dans sa fiche. Le maître d'ouvrage, l'entreprise attributaire, le lieu, le calendrier et le montant sont repris de la source ; quand la source ne les donne pas, la fiche l'indique. Les besoins en engins, en location, en pièces et en maintenance sont des <b>estimations de l'agent</b>, à confirmer par le commercial. Les messages d'approche sont des brouillons : rien n'est envoyé.</p>
+  </section>
+  <footer class="foot">Page de démonstration préparée pour Neemba Côte d'Ivoire. Sources : presse et sites officiels ivoiriens et internationaux, lus par l'agent.</footer>
+</main>
+
+<div class="drawer" id="drawer" aria-hidden="true"><div class="dr-bg" data-close></div><aside class="dr" role="dialog"><button class="x" data-close aria-label="Fermer"><i data-i="x"></i></button><div id="dr-c"></div></aside></div>
+<div class="drawer" id="jr" aria-hidden="true"><div class="dr-bg" data-close></div><aside class="dr" role="dialog"><button class="x" data-close aria-label="Fermer"><i data-i="x"></i></button><div id="jr-c"></div></aside></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>

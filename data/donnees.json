@@ -1,0 +1,2372 @@
+{
+ "passage": {
+  "debut": "2026-11-30T13:03:16.229701+00:00",
+  "fin": "2026-11-30T13:03:42.543526+00:00",
+  "fenetre_jours": 240,
+  "sources": 27,
+  "articles_lus": 690,
+  "articles_retenus": 284,
+  "articles_ecartes": 406
+ },
+ "journal": [
+  {
+   "heure": "13:03:16",
+   "source": "Google Actualités : AGEROUTE travaux route Côte d'Ivoire",
+   "etat": "lu",
+   "articles_lus": 22,
+   "retenus": 16
+  },
+  {
+   "heure": "13:03:17",
+   "source": "Google Actualités : bitumage route Côte d'Ivoire lancement travaux",
+   "etat": "lu",
+   "articles_lus": 18,
+   "retenus": 10
+  },
+  {
+   "heure": "13:03:18",
+   "source": "Google Actualités : autoroute Côte d'Ivoire travaux",
+   "etat": "lu",
+   "articles_lus": 50,
+   "retenus": 26
+  },
+  {
+   "heure": "13:03:19",
+   "source": "Google Actualités : pont Côte d'Ivoire construction travaux",
+   "etat": "lu",
+   "articles_lus": 16,
+   "retenus": 13
+  },
+  {
+   "heure": "13:03:20",
+   "source": "Google Actualités : Abidjan échangeur travaux 2026",
+   "etat": "lu",
+   "articles_lus": 10,
+   "retenus": 6
+  },
+  {
+   "heure": "13:03:21",
+   "source": "Google Actualités : mine d'or Côte d'Ivoire construction",
+   "etat": "lu",
+   "articles_lus": 32,
+   "retenus": 27
+  },
+  {
+   "heure": "13:03:22",
+   "source": "Google Actualités : permis d'exploitation minière Côte d'Ivoire",
+   "etat": "lu",
+   "articles_lus": 10,
+   "retenus": 6
+  },
+  {
+   "heure": "13:03:23",
+   "source": "Google Actualités : Endeavour Côte d'Ivoire mine",
+   "etat": "lu",
+   "articles_lus": 34,
+   "retenus": 11
+  },
+  {
+   "heure": "13:03:24",
+   "source": "Google Actualités : Perseus Mining Côte d'Ivoire",
+   "etat": "lu",
+   "articles_lus": 41,
+   "retenus": 17
+  },
+  {
+   "heure": "13:03:25",
+   "source": "Google Actualités : Fortuna Mining Côte d'Ivoire",
+   "etat": "lu",
+   "articles_lus": 18,
+   "retenus": 8
+  },
+  {
+   "heure": "13:03:26",
+   "source": "Google Actualités : Montage Gold Koné",
+   "etat": "lu",
+   "articles_lus": 33,
+   "retenus": 12
+  },
+  {
+   "heure": "13:03:27",
+   "source": "Google Actualités : Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite",
+   "etat": "lu",
+   "articles_lus": 61,
+   "retenus": 18
+  },
+  {
+   "heure": "13:03:28",
+   "source": "Google Actualités : Côte d'Ivoire nouvelle mine première coulée d'or",
+   "etat": "lu",
+   "articles_lus": 27,
+   "retenus": 6
+  },
+  {
+   "heure": "13:03:29",
+   "source": "Google Actualités : barrage hydroélectrique Côte d'Ivoire travaux",
+   "etat": "lu",
+   "articles_lus": 30,
+   "retenus": 11
+  },
+  {
+   "heure": "13:03:30",
+   "source": "Google Actualités : centrale solaire Côte d'Ivoire construction",
+   "etat": "lu",
+   "articles_lus": 13,
+   "retenus": 10
+  },
+  {
+   "heure": "13:03:31",
+   "source": "Google Actualités : centrale électrique Côte d'Ivoire construction",
+   "etat": "lu",
+   "articles_lus": 49,
+   "retenus": 23
+  },
+  {
+   "heure": "13:03:32",
+   "source": "Google Actualités : ligne haute tension Côte d'Ivoire travaux",
+   "etat": "lu",
+   "articles_lus": 9,
+   "retenus": 3
+  },
+  {
+   "heure": "13:03:33",
+   "source": "Google Actualités : port San Pedro travaux extension",
+   "etat": "lu",
+   "articles_lus": 10,
+   "retenus": 4
+  },
+  {
+   "heure": "13:03:33",
+   "source": "Google Actualités : port autonome Abidjan travaux terminal",
+   "etat": "lu",
+   "articles_lus": 10,
+   "retenus": 3
+  },
+  {
+   "heure": "13:03:34",
+   "source": "Google Actualités : Côte d'Ivoire marché public travaux attribué",
+   "etat": "lu",
+   "articles_lus": 10,
+   "retenus": 3
+  },
+  {
+   "heure": "13:03:35",
+   "source": "Google Actualités : Côte d'Ivoire logements sociaux chantier",
+   "etat": "lu",
+   "articles_lus": 15,
+   "retenus": 13
+  },
+  {
+   "heure": "13:03:36",
+   "source": "Google Actualités : Côte d'Ivoire carrière granit exploitation",
+   "etat": "lu",
+   "articles_lus": 0,
+   "retenus": 0
+  },
+  {
+   "heure": "13:03:37",
+   "source": "Google Actualités : Côte d'Ivoire barrage eau potable travaux",
+   "etat": "lu",
+   "articles_lus": 9,
+   "retenus": 1
+  },
+  {
+   "heure": "13:03:38",
+   "source": "Google Actualités : Banque africaine de développement Côte d'Ivoire route financement",
+   "etat": "lu",
+   "articles_lus": 61,
+   "retenus": 16
+  },
+  {
+   "heure": "13:03:39",
+   "source": "Google Actualités : Banque mondiale Côte d'Ivoire projet infrastructures financement",
+   "etat": "lu",
+   "articles_lus": 57,
+   "retenus": 13
+  },
+  {
+   "heure": "13:03:40",
+   "source": "Google Actualités : Côte d'Ivoire usine construction première pierre",
+   "etat": "lu",
+   "articles_lus": 37,
+   "retenus": 7
+  },
+  {
+   "heure": "13:03:41",
+   "source": "Google Actualités : Côte d'Ivoire chemin de fer métro Abidjan travaux",
+   "etat": "lu",
+   "articles_lus": 8,
+   "retenus": 1
+  }
+ ],
+ "projets": [
+  {
+   "id": "doropo",
+   "nom": "Mine d'or de Doropo",
+   "secteur": "Mines",
+   "mo": "Resolute Mining",
+   "attrib": "Non publié (entrepreneur minier à identifier)",
+   "lieu": "Doropo, Bouna",
+   "region": "Bounkani",
+   "lat": 9.72,
+   "lon": -3.05,
+   "montant": "148 milliards FCFA de dette locale (environ la moitié du coût)",
+   "calendrier": "En construction, première production attendue en 2028",
+   "statut": "En construction",
+   "src": "https://www.linfodrome.com/economie/127194-resolute-mobilise-148-milliards-de-fcfa-aupres-de-sept-banques-locales-pour-construire-sa-mine-d-or-de-doropo",
+   "media": "Linfodrome",
+   "date": "2026-11-04",
+   "valeur": 5,
+   "urgence": "Haute",
+   "engins": "25 à 35 engins : 12 à 16 tombereaux rigides 90 t, 3 à 4 pelles hydrauliques 90 à 120 t, 3 bouteurs, 2 niveleuses, 2 chargeuses sur pneus, citernes à eau",
+   "location": "Forte en phase travaux préparatoires : bouteurs, niveleuses, compacteurs pour pistes et plateformes",
+   "pieces": "Fort : flotte neuve sur site isolé, stock de pièces d'usure et pneus sur place à prévoir",
+   "maint": "Contrat de maintenance complet ou atelier sur site, suivi à distance de la flotte",
+   "site": "Bouaké",
+   "distance_km": 314,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire : pourquoi Resolute vise une 2ème usine pour la future mine d’or Doropo",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-11-12",
+     "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPV1RyX0hHaVdtRHBSN2tweDVMamc0ZW5VQnBVeHhtbmJhMElLaUtFYkhLVjlLdGZrcjZCYzNCMjVNRU9nVG5lNE1yaUpmZDdaMW1UV0RNVW5wbkc0SnhReUNjMGNGb3lBX25DM3h4aGx2SFowZV9XQ2VzOW9hNUZrMTBTWE43Vk1Ga1IzUUt0SkI2VDFQZm1WWnRKNU1iTXBnX2huZ09vRzN1T2lLX0JJdlpJMWcyTGRQWi1GQUZacUM1NFRzbFFhSzRwMXZ4em5pYVhSWjloVlFpZDBHWXRV?oc=5"
+    },
+    {
+     "titre": "Financement Local Majeur Pour La Mine D'or De Doropo En Côte D'Ivoire",
+     "media": "Dabafinance",
+     "date": "2026-11-10",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcFVhXzE5LS1aeFNvZ1pBRDl6MWRMS2Y0cUFXVHhHVldlY0UwS0kyTlozbk9xTW9OejVjYzA1dDU0SVplWEcyRzVHSEdfXzdpOU1CeWlDYjdlbjB1eHFjZHpJOGJEQkNuS0FWVUFqdGZvTmhiMVlvVmQxajNTclFnNF9DWGVFcTRsMzgxRE1BSVI4WXZ1ajl4WmstbXB2S0w1VzJMbnhiVjUzQjJYWnR1VC1XSDM2Zw?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Sept banques locales mobilisent 148 milliards FCFA pour la construction de la mine d’or de Doropo",
+     "media": "Sika Finance",
+     "date": "2026-11-04",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTDRrM3ppX252SVFIZmZ0cWpkU3o5WHh1TE45bzZ4dUpwb3NEUUZpNFVFeTdQejNNdlRnU0JnN1hpQU9YX0w1Q05hVHNSRzYwQ2lCMzRnNHhuQm1OUG12ZTUxYWhUWUp6bGZZcGhFQ0lFMHNCT1ZOU1VBRE90Ny1PNEhIcV9vNC1MRFRTV3R2MFNocEdhbE0tcEtOalFzdHl4ME5Lakt5eWl6bWFoOElIVUdqdDA2NWF0NFhkS05uT1p4T0M5aE80OWNvTWJyWkI2Sm9YdGcyM2dhQ3JrRWdEUk5LdE5Udw?oc=5"
+    },
+    {
+     "titre": "Or : la Côte d’Ivoire devient centrale dans les plans de croissance de l'australien Resolute",
+     "media": "La Tribune",
+     "date": "2026-09-22",
+     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWnZoaGhXVGxEaTBESjdCbV9qZVJLdWJZdVpUVGdiV2NLUFNDMEJvSTYtdzFYbTQtcFlWdmNTRjJueHZqWktOaDRjNnBqeGRJdm40NzNrRGEzMFpGNS1scjR4eGpWZmJJMV9KZjUwS3Y3YXNKTEt5dTRhMlFCRnlYU2NDRDdIcmpudERKMUtQN2JHUlEtbXQ0Q0JJeEhQZU84QlJtdWlPODhaV2RNcmk5WFJFUmpXdWxfcmJUZHpyTzAzNzdERDdMUnp5dmoteDkyRW40VmpLUnZ3aU5zenc?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Doropo, l’autre mine d’or de ''classe mondiale'' prend forme",
+     "media": "Sika Finance",
+     "date": "2026-08-21",
+     "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWmwtODNMdTRrTFU2OUhoZkJZMVRkTUpCQ2RjZEtqVlNLRW1BcVB4dG40S3dEalJIQzBnQnpyQ3h4SWZYbmJYU1FWVlNsdmp1V19MMnZfVDNPOEdUR1hJM0xXWUhOSUZ0aEdhWXRHWldmT3dpbWx0XzFnWE9jUjdaRTdMN0ZvYmVtbTBqRWJOREd4aHkzOWtVRXRITWlNQlpHYzNUbUlSYVNzSHhvU0Zv?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Resolute attend 53 millions $ en pleine construction de la mine d’or Doropo",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-06-26",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZGh4Z0VTVVAwUy1DZl9qbGRBRlhoQXhjQjhkZ25YbjZzOC1qMklzdlVPa3lLRTBoeEdHZHdRSWJ6ZlluRFk0Y1JSeUZCSjc3d3pIRzI0NFlYbEx1c184QTFOOXhJcml4MWU1dG1La29GMWxDMU9rWG8tWXAxTU5KT1BvTG0zb0tGNlBvSE5OeTQzb0FCMXF3cW1hRS1ISUdoMks1NERwSEx5d3dJOTVqUHJkcnUwdHg4TjFmZ0tlYXpHaTZyUndWcWJZYnZJMUhiRjJEUjNrZmg3RmtoclUwbTRWMHk?oc=5"
+    }
+   ],
+   "nb_articles": 8,
+   "dernier_signal": "2026-11-12",
+   "score": 100,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Mine d'or de Doropo » (Doropo, Bouna). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 1
+  },
+  {
+   "id": "assafou",
+   "nom": "Mine d'or d'Assafou (projet Tanda)",
+   "secteur": "Mines",
+   "mo": "Endeavour Mining",
+   "attrib": "Non publié (appels d'offres clés lancés par Endeavour)",
+   "lieu": "Assafou, Tanda",
+   "region": "Gontougo",
+   "lat": 7.8,
+   "lon": -3.17,
+   "montant": "Plus de 700 milliards FCFA (1,2 milliard USD)",
+   "calendrier": "Construction approuvée fin 2026, 24 à 30 mois de chantier, première coulée au 1er semestre 2029",
+   "statut": "Décision de construire prise",
+   "src": "https://beninwebtv.bj/cote-ivoire-endeavour-projet-mine-assafou-tanda-700-milliards/",
+   "media": "Bénin Web TV (SIREXE 2026)",
+   "date": "2026-11-19",
+   "valeur": 5,
+   "urgence": "Haute",
+   "engins": "30 à 45 engins : 15 à 20 tombereaux rigides 90 à 140 t, 4 à 5 pelles, 4 bouteurs, 3 niveleuses, foreuses, chargeuses",
+   "location": "Moyenne : engins de terrassement pour la base vie, les routes d'accès et le barrage à résidus",
+   "pieces": "Très fort sur 10 ans d'exploitation",
+   "maint": "Contrat de disponibilité garantie sur la flotte de production",
+   "site": "Bouaké",
+   "distance_km": 205,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire-AIP/ SIREXE 2026 : Endeavour Mining lance « Vision Tanda » pour faire du projet aurifère d’Assafo-Dibibango un levier de développement du Gontougo - AIP - Agence Ivoirienne de Presse - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-11-21",
+     "lien": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZWtYQXhuVWlEbDFLR29FRFQwV0hudjZnam5XMlVTbmtZX1Z3b1M0c3JxVUdyMXNiak4yNTRyZ3c5SnVDRWxnc1hYTlYzNS1jcjZ6WGJycDFuWFRJUlVCS1NQV0RWY01lRWdoNHFuLU1sNFY4ZjFFWnJkSDZzaW05SXUxY2F4bTBBMUQxZ1BEY19hbVd5aTNRaTd1bS1WWUFZNmFOLUlDbzRZTHR1LVN2Qll5dlpyWjNpZU0tZlFOYXZsWXBvLXRVemlxVVU2YWE1dlVILUJUZVh3VUw4QkRScUd4cFNiVFg1cmNoOUtvRTJOQVhfZUFVZlA4OGZHY19Y?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Endeavour présente une mine d’or à plus de 700 milliards de FCFA à Tanda",
+     "media": "Bénin Web TV",
+     "date": "2026-11-20",
+     "lien": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHk0N1VPR3d3N2ptSzJXVW5mVFl5cHJsNW94WksyQXJVNmc2R3NHM19zYng2NHZBU0NJWTB5V2F2X1dNOGJCdGpxaTlqNzBsNDhndWZKZkVXcnZMaGZxeHdmRklDUFMwMzJmRXd1NHg5TGt2ZDRZSV9oUnpWdUNCMVJGWDREZ1FSQTBnTw?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : 700 milliards FCFA pour la mine d’Assafou, première coulée visée en 2029",
+     "media": "BENIN WEB TV",
+     "date": "2026-11-20",
+     "lien": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPXzJ0TVpGZWJXMlhDX2VfSTFIbThndUdtQWlQaTVwSGVhMlFUX3RrMXFtYXh4UFJGZm96Y29pc0t5NHZ1eE1MamRSUndsQnl3RkhwLXY4OTZJNGRDQVN4WF9FbGFLVUNrSUNDdmlHd01yMGIzVC1Na3Nra3c1UW9rSi1B?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : ce que l’État peut attendre de la future mine d’or Assafou",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-11-13",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTl9RSHJva25Ba2VaTE9JYzdLbVctLUUwVTNhQkFvNmtleERTNHIyQzV3NThIUUJDQk93WlRkQTFDSFJSWUVvRThobnhBUDhyN2xsdmQwX1BrOVA1V3BYVkJiTUc2TFVMcnJ3QXZlSDRoTEhiX2NtUk92U2ttX21nUEhRWTFYU3VESVFfbTRZYjl6U2lORXc5ZDROeHpjMUlJdnlka2JIaVplVmpGc1RWNTI0dnRtSWRLY3duczVCRmVqdDAxaXVmTjJVMGtDX1l6?oc=5"
+    },
+    {
+     "titre": "Endeavour Mining déploie sa Caravane ESG en Côte d’Ivoire pour présenter sa stratégie 2026-2030 (Communiqué) - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-10-12",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHpsRndObXNydDBJWGcxazhfaWlqLVBGSWRkd0JOTFVCMS1wX2hRbG05Sm9zT3hoOVFRcEZHVzJlWlVVMmNJNUtWVXZraVVJREdrNU43SEpKZFl0RUZGajA4eVdxWjRxM05rRmxYOVlIc05BQkxRNGJNWDNTSGpwc05sS3RFZ1hfcGxFckFMdHlKMFA5RHN0cG9lTE9WM3dCRjhtSlF6dU9jLU9rVGh2VXphdHdjZEZJb3JMaERiVXVNUlE?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : en 25 ans, Standard Chartered a mobilisé plus de 1,2 milliard d’euros de financements",
+     "media": "Financial Afrik",
+     "date": "2026-09-16",
+     "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORG9tQ0FpQlc3bEV2SkdFeEFPMGlGVDR4Y3ZhMzBrSkpleDhET255bjMwU2NZaEdacGVOdzNIYlVaZnJSRERtME1MbmFVNVM4TWVNUXNtQXIycFExUnlLSHhmT0FTU3h5VzBCRTk1b0dYREtDMHVabWpad25KSUphWHFvaGtFR1pqQWI4Q1duejZzbnM2c25mOXM2THN5RnlIdFJjNDZUVEhDWjZhVmh5N2hCdlZxRUw5dWYxZnRMbDMzVGthZk9kOGZUMWgydEVNY2hWNA?oc=5"
+    }
+   ],
+   "nb_articles": 11,
+   "dernier_signal": "2026-11-21",
+   "score": 100,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Mine d'or d'Assafou (projet Tanda) » (Assafou, Tanda). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 2
+  },
+  {
+   "id": "mankono",
+   "nom": "Route Mankono-Zuénoula (80 km)",
+   "secteur": "Routes",
+   "mo": "AGEROUTE",
+   "attrib": "Non attribué (démenti AGEROUTE du 28/11/2026)",
+   "lieu": "Mankono à Zuénoula",
+   "region": "Béré, Marahoué",
+   "lat": 7.75,
+   "lon": -6.12,
+   "montant": "Non publié",
+   "calendrier": "Sélection de l'entreprise en cours",
+   "statut": "Marché en cours d'attribution",
+   "src": "https://www.aip.ci/cote-divoire-aip-lageroute-dement-lattribution-du-marche-a-pfo-construction-pour-le-travaux-de-bitumage-de-laxe-mankono-zuenoula/",
+   "media": "AIP",
+   "date": "2026-11-30",
+   "valeur": 5,
+   "urgence": "Haute",
+   "engins": "25 à 35 engins pour 80 km : 3 à 4 niveleuses, 4 à 6 compacteurs, 3 bouteurs, 4 pelles, 4 chargeuses, 8 à 12 camions",
+   "location": "Très forte : les entreprises routières louent pour démarrer vite",
+   "pieces": "Moyen",
+   "maint": "Contrat de maintenance pour la durée du chantier",
+   "site": "Bouaké",
+   "distance_km": 120,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire-AIP/L’Ageroute dément l’attribution du marché à PFO Construction pour le travaux de bitumage de l’axe Mankono-Zuénoula - AIP - Agence Ivoirienne de Presse - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-11-30",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWlBqSTNWeDI1VFM2UzF6cGZxV0dWbnl0LXotMTVMM0VWWm80QUJVZ2NYUVZVQk8zaW1HYnFHVEoyT1dON2RlRU10UmhCbWZHNURadURaY1R6YUJ2bVRrMUJfYkUzQnN1a1RDNDU2bVZHT1lPZEFxd1FjdnY5QUllTkVNdFY5OF9fSmNSOFpkYVpuNUVWSjU1V28yekV6WTVHdFkxOEtvUzFLWDNibGtLX1lVVTBYc24xaWZZNTFVUXBNcTZzdVFyd0g3cHlYV0ZVd2hWbkpUSVRoNjFWZHNyTmxR?oc=5"
+    },
+    {
+     "titre": "Route Mankono-Zuénoula : l’Ageroute met fin aux spéculations sur l’entreprise chargée des travaux",
+     "media": "Ivoirematin",
+     "date": "2026-11-30",
+     "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVFllb29OcVVUWEpNWEpQVDlYOXZ5NS1MUlRlaV9xdFgwQkpBMVBRQm45Z0tXV0RFMFJjZ01LaHRrWV8wSTFkMG5DUWFibVFFXzhER3BoMmFEZjU0a2lnU0hfbG1yM3lJU1NaRWx5QWJtNW5YSUpUV2NzSlZ4VWFrWHZRYkhqRkZDRFZMMmNHZ3F1S0k1WkxtM1Y3VG5qN2JYSHQ5cGRPRF80b3oxOVZpanJGVU1RX1VjQkphNDhQbGZjVFcwRUhoZnBiZGwxUXJmclZJSmRpbXpnUEh6Ni1lOWZpUmt2VDQ?oc=5"
+    },
+    {
+     "titre": "Route Mankono-Zuénoula à bitumer : l’AGEROUTE dément toute attribution anticipée du marché",
+     "media": "Linfodrome",
+     "date": "2026-11-30",
+     "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUTMxbUE4ZkZkNHNIWG52VkxCTE4xZHhiQ1pVaUpmU2pvMWFMSl9xMVNxbF9MQlZ2bkw0emxqRTFVZFgyVkZ3QVhsYngyT1ZOZFBneTA3aDhja0RvU3VndV82bm9rcGFqSC1QdmJUaTMxRzNYYWxfT3F3eFJRd2FfNzVabUp4ejVVRE5OZ2VhYXR0cXRKcnEzdU5uX09nRlFwMkdRYXdvQWdPQzlTN2UwZndBZ2pZSTlHWDVBY05DSmJvOXBTZFBCZ1BPVQ?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Route Mankono-Zuénoula, l'AGEROUTE met fin aux spéculations sur PFO Construction",
+     "media": "koaci",
+     "date": "2026-11-29",
+     "lien": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPWlFHV3NjS2I2c2JKMTJlUUZLRkpyMk9INkNVU2VfQ3N3ZV9fMDhOc1FqZlk1cmR1TU1uX3RPcWZLS0c5eDlQZXlRTHNJbEZWZS0tMzZ1eG5wQl90S1Y2VFQyOXhjVWRFOWdYZThIX2k2YUV3MUtJWU41VlhlRE9xenp4R0U5VEJKb2JXUUtoemgwekRRV3R1YzlVb0ctRXZUeXFydjJObWNPdW5oTHByR3FROWxBeEFZakFsOG1PejZwc3gzaGE3VXZsX2V6OEt4bVA2ZW9VaExrblVMdDJLdWdOZDNJSGFxdks1T2lyTGVXYlQ2WHVQYw?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : le marché de la route Zuénoula-Mankono n’est pas encore attribué",
+     "media": "BENIN WEB TV",
+     "date": "2026-11-29",
+     "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ3dHdVdYckRGVEp0aWpqMjFFX3d4NzRZLVZyZ05Gb1lVRGhSV2Y0Ulc2RThRZWE5YkVfSVZDR002T2ZIOWpqbENOaWZKdmJnN1NpUG4wOHBXc09JNGlIQTZQajRTMi13QjVpTXpGeHRNb090cGp5ZEljOVNfN2VOVU1rZmhPUQ?oc=5"
+    },
+    {
+     "titre": "Route Mankono-Zuénoula : L’Ageroute dément toute attribution du marché à PFO Construction.",
+     "media": "afrik soir",
+     "date": "2026-11-29",
+     "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPekxCZ21FWGtWLW5SWi1rcU9LLVVnOFlxZ2NvMURHZl9Ca1V5c2V1LWptY0dMbUlhaFVqemdnOFV2VXgyNC13UDFYeC0ycmZPd0hIWVNuV0pQdTVlU3lTVWx0aVM1MUluSzE0bE5mYlM2ZEF4TEQ0MVc0clBXWmZxZzJSN3ByWEV4aEd1NmE3UkpuNG4wNEFXT3JSVklJb3lFSHJEOVpGRkNlUG12OHc?oc=5"
+    }
+   ],
+   "nb_articles": 6,
+   "dernier_signal": "2026-11-30",
+   "score": 100,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Route Mankono-Zuénoula (80 km) » (Mankono à Zuénoula). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 3
+  },
+  {
+   "id": "boundiali",
+   "nom": "Mine d'or de Boundiali",
+   "secteur": "Mines",
+   "mo": "Aurum Resources",
+   "attrib": "Non publié",
+   "lieu": "Boundiali",
+   "region": "Bagoué",
+   "lat": 9.52,
+   "lon": -6.49,
+   "montant": "Non publié dans la source",
+   "calendrier": "Travaux annoncés pour fin 2026, mine attendue d'ici 2028",
+   "statut": "Démarrage imminent",
+   "src": "https://www.agenceecofin.com/actualites-industries/0910-142283-cote-d-ivoire-4-200-emplois-attendus-avec-la-construction-de-la-future-mine-d-or-boundiali",
+   "media": "Agence Ecofin",
+   "date": "2026-10-09",
+   "valeur": 5,
+   "urgence": "Haute",
+   "engins": "20 à 30 engins : tombereaux rigides, pelles, bouteurs, niveleuses, chargeuses",
+   "location": "Forte au démarrage, avant la commande de la flotte définitive",
+   "pieces": "Fort une fois la flotte en service",
+   "maint": "Contrat de maintenance à proposer dès le choix de la flotte",
+   "site": "Bouaké",
+   "distance_km": 259,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire : un potentiel renforcé à 119 t soutient le pari de la future mine d’or Boundiali",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-10-28",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMUJsSFlobENWcU9yTTBubktEMFRYcFNfQ0Eyd0hvQXBfNzVSRHZJNzdQWjNLY3B1b05FVURqOHRSRWxmLTEyUmdidV92LW14QU5LRmUxQ19kbzJRcWlhTFViVnFObTY5WS1mVEFJYXFaQ1A3WDNuZmJ1X0sxYjltOEIzeWxIMUxlQVRCYy03LWpSWldJT1NoZXNuR2ZtQS1menZCVjB5b2R4WnBwZE1zTGVucE5HUDZKLVhYUzI3c2JjbW84MDhNWUV6RTV3eTJTb3NnWnExWUYweVNPR0owRmNHdDdIanRkbVZiVw?oc=5"
+    },
+    {
+     "titre": "Qui pilote Aurum Resources, propriétaire du nouveau projet d’or phare de Côte d’Ivoire ?",
+     "media": "africabusinessplus.com",
+     "date": "2026-10-15",
+     "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOb3I5QXY4cGZIZHYwMHhkSG5pNDhuWjRiZ0JxTmVjdzh4clI5dklZam5nQk10Z2g0ZGNpWDg4SWJaY3hfalY1OHh3a2RER2Q4WTUwbkhhdDFyTHp6WjVkN0hXaVVvblVfQnFFWGlPcjl5V1dVdnhKWTFpRUFrMU1LV2hPVVB6aFJhdlpSRzFVTlBBODZLdVRodlR0aGpNdW5uWnNkenl2MHhyaDhKYXFCZlNidlEyRE1PMy04b0RiUm8wSHN3MFkzMA?oc=5"
+    },
+    {
+     "titre": "Nord de la Côte d'Ivoire: découverte d'une importante mine d'or près de Boundiali",
+     "media": "RFI",
+     "date": "2026-10-10",
+     "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNLTd1RW9SVWVyVnpJNHNoME5ObDZYd0FybmllOFFHSVlka21ZVWJBWlVKUkJ4VE9Ybk1pakhvZGxyZGVjUm9SSk5Yc2dMRVhTc2Q0X2drN2I0REV4WjR1aWtLUVlHX0Z3eXNuV0diN19zU1RPaEYwc1B6WVRqdnl0dVNjUndjdjZpSUlCWWJNbjJJdE1vRmxZUzU3QWVGWTN0bERfWFpzbFJ6c1JzdFJEMjhlLTRmbFJwOXZqZWhCOXNJZHhkYk1hRnhxMEpSem8?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : 4 200 emplois attendus avec la construction de la future mine d’or Boundiali",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-10-09",
+     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZzBXZWJKYWFMVHU4UUJITWFSbkhzc1lkeVZhS21EaDUxMmNoLW1wVWZLdzM2SzJ3eF83bUUwakJvWW1yOEFuM1hIWWRnX1NldEZYTmlQUzV3VVluSVE2TWtSVUtXZFlDcllQQ2tMTFhCdk5rc3Q3c0JNQTlyQWtibXoyX1NxanQybGpSN1UzbGVLUENsQXVON1pNZVRWSnB1MUlrVW4wcDN6bTdyUlhOczNyWXhFVjFscFBOcUNYcWxtYlhYM25pOFhkNUFlTjJFdWhJMDl4WkV3WlpOaHYyLWxmbjJQU1A3?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : qui sont les trois recrues chargées de transformer Boundiali en mine d’or",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-06-18",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTTJCOHlPc1lFd2FMcERhUXd0Nl9hNndaZ29jWnV0NFpQRllwY0FqU0EybmZDaWFySkdySms2REVGclFSeDhQMkFWWG95SVZzbFMyMVRlN3Bzb3FDWS15VklNYTJabnFXNHExVk82Z2JuWEVWVEFpX0IxV1Q5MF9nSkpLQWtSNGg1RXhuRUJLTmFxTzZURnU1bkd4b0FrbVFsMnZnMVVyWERYclhEdmdqakhVUzNFcHJ6aFc3Rm9PbHczclJhcEgwMWcwaUlFV09TeXlEc0R1UTlfSXA1OHhMQVNVMkk?oc=5"
+    },
+    {
+     "titre": "Avec Boundiali, la Côte d’Ivoire attend une nouvelle mine d’or d’ici 2028",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-06-12",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcnUxU0c4QkdpaGk2X0dVelNCNWpCVGhLcm1fX3I2LWRabFh5ZzlZbXpBTkJVcUJnVVBKUHk1UmVVc2hzMFNQZE1DT3FwbkpiWi1VdmtKU3pueUo3WlkwT0wybDZqMzdnb0V1QTNVMVpHYWtWaDBESGNJV043YmJ1c2ppNUREYjdSZC1wZDlnQk13aFF1cGg4Qlc3dVdOVGQxUE1YZUp5bmdmemNXNFoweDFjR3ZiZFlGcFZpaExIbG9SXy04QWNJMUtXb0pzcUxj?oc=5"
+    }
+   ],
+   "nb_articles": 8,
+   "dernier_signal": "2026-10-28",
+   "score": 97,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Mine d'or de Boundiali » (Boundiali). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 4
+  },
+  {
+   "id": "seguela",
+   "nom": "Extension de la mine d'or de Séguéla (+30 %)",
+   "secteur": "Mines",
+   "mo": "Fortuna Mining",
+   "attrib": "Non publié",
+   "lieu": "Séguéla",
+   "region": "Worodougou",
+   "lat": 8.05,
+   "lon": -6.62,
+   "montant": "61 milliards FCFA",
+   "calendrier": "Extension approuvée le 29/07/2026, capacité portée de 1,75 à 2,3 millions de tonnes par an",
+   "statut": "Extension en cours",
+   "src": "https://www.sikafinance.com/marches/cote-d-ivoire-fortuna-mining-investit-61-milliards-fcfa-pour-augmenter-de-30-la-capacite-de-la-mine-d-or-de-seguela_63305",
+   "media": "Sika Finance",
+   "date": "2026-07-30",
+   "valeur": 4,
+   "urgence": "Haute",
+   "engins": "6 à 10 engins supplémentaires : tombereaux, une pelle, un bouteur, pour suivre la hausse de tonnage",
+   "location": "Moyenne : renfort ponctuel pendant les travaux de l'usine",
+   "pieces": "Fort : flotte existante qui travaille plus",
+   "maint": "Extension du contrat de maintenance existant",
+   "site": "Bouaké",
+   "distance_km": 180,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire : La mine d’or de Séguéla prévoit d’accroître sa production de plus de 2 tonnes d’ici 2028",
+     "media": "Sika Finance",
+     "date": "2026-11-05",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQS2Y3elJzM0dyYzRwN0VJSWR4WlhDZDZkSk5zdXBRWTR1SlFMcS1mbkNzYm4tWFJFemh4aF9QN2ViU2d4RTRreG9OalA1ZzdDOVBBVmJWRTlFeGZzUjJaU1pjOXlqV1FWUWlfZ2NLXzlCdUJyeTQ2a1M1MHRXa0FvUm5tVndLR2lzLXd4S0FTSkZkWTl0VU5nSXRBcmVqc1FkWE5wcnhuWElsenN2ZUlWVGpSSVpBZk5naElXN2xfdXlIVmtOa1NmOXJHbjVJOEo3SGVnYWFNRQ?oc=5"
+    },
+    {
+     "titre": "Or : malgré des défis, la mine Séguéla maintient sa cible de production de 2026 en Côte d’Ivoire",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-10-07",
+     "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOQ3dlQ25QMkloeVVzUVBmS1dtYTAxWFFlWElCWnhfeFc5R09VRTQ5MEE4Q09hajNkWTBGTFVNWFBkQWU0NDMxbzJXN2tDVHlzSGRIaTNpUGdINTBId1lxUDIxOFJKUjBGS21XWjhxRGQtMTRpdjczOGJhZVBDNkQyV05IRUgzT0VuVVEzUWxKNzM2YlFMMTJXN3hPcGVTQ0N1M2hEbHVnTnRyT1h0R2JaTmpZZFJMdWxTVFFxcGNSZDZCbkloY2Z1S3hLbVRuLUtGX0x3b2V3OVBpQmlNNjlqZ1hSYWdsYkJ6dTJpRA?oc=5"
+    },
+    {
+     "titre": "Infrastructure routière : le bitumage du tronçon Séguéla-Touba connecte la capitale de la région du Worodougou à celle de la région du Bafing",
+     "media": "Abidjan.net News",
+     "date": "2026-10-02",
+     "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQVFTeTRmS3RiTm1hQjVQRWFCTXpUcGpFWHVtcGJTWi0tenFoM0kzdE53Z0pNRzJnR0UzUXdsVWZHdmlWa1dESC1ZSzdxdC1XMVZVZEdxWVN4anZOSU1xcmhmb0xZbEl6bHR0RUYxenJzZ1NFbHFscWVJVnBqZkVQVDczd05xUHl0MllZSzh0dlgyZ1hMQUs3cDFTTFlCamhaRVFqWXlmRlZ0eVZRaW1xQkd1R2p3VFdoQXc0ZjRsak01N0tiT2hFdm5GMThoR2JVanAwRkVYbVdmQ1hFeEVjc2dydXlPRGF1SkxOTVpuOTZCa3BROFBXWXdGekFKOXhhREZ3UHRJVDhReWhE?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Fortuna Mining investit 61 milliards FCFA pour augmenter de 30 % la capacité de la mine d'or de Séguéla",
+     "media": "Sika Finance",
+     "date": "2026-07-30",
+     "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZ1dESDlNaUY1dmhRaHl5NFdTV09sd3ludTVEVy1VMXdkN3RVU1A1NzBLcnRaNlZoYnNLbGhlUDUwNHBUbEZGZERhVndLa1BaR3NCTHJVUnZsZ29yaFVLVW5OZFJDTFdBWjJQcWVCNXF5MFpqLTFxaktMNjVFMFRDZFhzdjhOVFI2YV9hejJIWXNMTFlvMTNzTklTQlJnaGtZRVg1NjQwUlBLdUh0aWRlWU5wYkE4Y2VoeGE3Ym1odzNNRzdlTy10aDFtSkF5cEkyT0xUN2xaWXJzVXlmR3pHOEdWMi1VWHBCNTRBYU9n?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : un projet de 100 millions $ en préparation pour étendre la mine d’or Séguéla",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-07-13",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWUtHNExfMHpkZHlGWmlVc0NfYkhSRm56cExMNUFHZ1MwYnVTejhvbnctZUx3SWRJcXc3ZUtUVEhiaEZiTWt3ai0xeEwySVRERWVBRGpNZkVWSXpDTDVadXMxMkxmS0d6bDBZaV85Z1pPT1BrMkNIcl9ac3FvcEV2ZWNoUDdrS29LNDBadzVkUVpOQW14dU45RTY5UldiNVRNYl91bzBJQW4tQ010VnY0MkRRaUc2NHN6QWVYbUhRYmJJQjl1RF9YNXUzMzk3bWpob1dTa2dIeUtEU2JNTXhkMXota1RwQQ?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : la production de la mine d’or Séguéla en hausse de 9 % à fin mars",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-04-10",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPM3VNT2EweXJhWS1NS3JwcHFIVHMzMXFMbFF3ei1tMUdmMjM4Z2JsVHhEMHBBQW0yUS00V2VnOGlXUWZidE5ZUi1USlFRQm4zUG5HR1Z4YW04YmY4SXNCU0ZIaC1TRkpNVTRWTXpFMTBKRnBFVGtRWUF4OWJfZGpsNW4zVXFmM3JOLTBuWVRnUnRoWF83c1Y1SlVMYW9CNG4zNkRqRjR4dFdyY3ZiTW5zODBhU0dibTdGZHhKSXlQYnJpQUk2T3FUSjc5b3Y5UG1GN2wtZkg3QQ?oc=5"
+    }
+   ],
+   "nb_articles": 6,
+   "dernier_signal": "2026-11-05",
+   "score": 86,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Extension de la mine d'or de Séguéla (+30 %) » (Séguéla). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 5
+  },
+  {
+   "id": "kone",
+   "nom": "Mine d'or de Koné (en production)",
+   "secteur": "Mines",
+   "mo": "Montage Gold",
+   "attrib": "Exploitant : Montage Gold",
+   "lieu": "Nord-ouest, région du Worodougou",
+   "region": "Worodougou",
+   "lat": 8.47,
+   "lon": -6.6,
+   "montant": "Plus de 500 milliards FCFA investis",
+   "calendrier": "Première coulée le 26/09/2026, inaugurée le 12/11/2026 ; 2e mine envisagée à Didiévi",
+   "statut": "En production",
+   "src": "https://www.socialnetlink.org/2026/11/13/mine-kone-montage-gold-cote-divoire-inauguration/",
+   "media": "Social Net Link",
+   "date": "2026-11-13",
+   "valeur": 4,
+   "urgence": "Moyenne",
+   "engins": "Flotte de production en place ; besoin de renfort à la montée en cadence (estimation : 4 à 8 engins)",
+   "location": "Faible",
+   "pieces": "Très fort : première année d'exploitation, pièces d'usure et pneus",
+   "maint": "Contrat de maintenance et suivi à distance de la flotte",
+   "site": "Bouaké",
+   "distance_km": 193,
+   "articles": [
+    {
+     "titre": "Côte d'Ivoire : la mine d'or de Koné inaugurée, le pays en route vers le podium ouest-africain",
+     "media": "Afrik",
+     "date": "2026-11-15",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWjJ3dVBYMUFvT05vZU01bHN4elFidFpBZmdMUk5xZlN4XzFNRmZCSk5TTGxmYmJCaXlwVjVoYy1TQTMzNzE0UlFzOXBxMzNHNXhTNU5LNFpGZHQ2eG96LVViNG9tMVhJSGxxbE41QzFTc2R2bTF6MGNlZkxSelBWRmk0cDFXTy1PWXpZSXRJRHhxX0NLNllrczN3alJ0MGxJYmg0am1RTGpmcEQwV3ZVc2ptcw?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire/Montage Gold Corporation: Dimensions de la 'mine d'or de Koné' présentée dorénavant comme la plus grande du pays",
+     "media": "Afriquinfos",
+     "date": "2026-11-13",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOS0syclNjWmdBcHQxYkV4OU9saDdlYkhTVkxjQ2tYZGRtX2FlZnYwZlpmZmxCX2N0eHZDajFTVWdZcVAwN2tlWW16NXJiNUUzYk1PNVpGOWw2dmNOdXVLdGp1bGZqLWcxbk41YW9BX3ZCSldickl1SXc0QjlNSHZ2WUcwTV9Xd2tYNEFqVV8zcDVPeld5Vk1MTlJGbmdFVTlHckE?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Montage Gold inaugure la mine d’or de Koné, un investissement de plus de 580 milliards FCFA",
+     "media": "Social Net Link",
+     "date": "2026-11-13",
+     "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSVlTMlQ5MnhSTG1tRGpycDVxM2RSbFVtRFFYN0dYZFRwbVR3b0JkM1FYQ0hza1lZdXU0WTBKZEJmc3IxdG5Ia0MtWVZEcnBWZVJjOHVKanFNSjdDS09QbzdhTmRILURYLXFNczUwSUQtcGZmMXAzdW5FQURQQTJVTms4VlI0cjJtTkpDazlNQlItNUw3?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : la mine de Koné inaugurée, près de 10 tonnes d’or par an attendues sur huit ans",
+     "media": "Mali Actu",
+     "date": "2026-11-13",
+     "lien": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1wNHlnbGE1TktVUzdPVjEyQ3RyVjFWM2sxdXkydXJ4N3lqaE9LbEN4N1JBd2xMMGw4d0o4Yi1TU0c2M1JZMUxqczFqcUJjOWZ5SGh4eV81NjRQTzAxcm93NjNmQ1lNYk1oR0hqTkNWeUx3V1Nyd0tfTkdn0gGCAUFVX3lxTE5PQmt5UmFHR21IY3NRbkJfc1RlREVwYnZabElCS002V3UxZW1qekxROVBjSDhHUXQ5TUFIeWxBTGswaGNkLU8tX2JIQ0pvQUwySVFyM01QZDVTYXlQZUdPWk5Xd3VyTTZBaHIwVC1PckcySjk5b05fWTJCQ1Q3a3FVOXc?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Montage Gold réalise la première coulée d’or de la mine de Koné, en avance sur le calendrier",
+     "media": "Sika Finance",
+     "date": "2026-09-28",
+     "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNc3M3N3RPSzl3LU5VRkxDZ21WRVZrNjhad3RxTzJacFpYZ2pVeC1BYy13VzhxanhrbDBvbXc0UXBHUXZNSVRJUW92cGMwYm9aSkxaVDdUeEhkY1hJZXZsa0RWQlF2ajN5bXlpUmlMUXA0MEMyYldDVHFaMkZCT3I5TVBfcDZDN2FITTdMbjdHVlNfa0RyN3dRYmlHckR1bDAxRndmWWZXMGp2YlhtS1ljd1RQNXNNNk81Vl95dWExZTFJNGxzeXMwVlhkdUtsaVdsMkhRM0plUVR5bmlOYnlj?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : première coulée d’or à la mine de Koné",
+     "media": "Financial Afrik",
+     "date": "2026-09-28",
+     "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNenFLWVJINmdULXFmTlIxYmRmUllrcXF2V3lXS0lyMFRyLW1wV3libFh3SjZsNkNvbFYzOHVQdWlNSjNrSTFJckozTjJFbWlOMWFJaGlIa0FKek9ITFFUOUVGQTZfcDZ0TW5wMzRyUFlnSENJZ2NmRUVNaTI4UWZsNUQtMkdReWJwNE5VaEVhejE3aEZFM05XekRTZ0tvRDl3M1hyeEl5cGg1cVctU0ZQUTY2aTIxUUh6?oc=5"
+    }
+   ],
+   "nb_articles": 13,
+   "dernier_signal": "2026-11-15",
+   "score": 80,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Mine d'or de Koné (en production) » (Nord-ouest, région du Worodougou). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 6
+  },
+  {
+   "id": "yaoure",
+   "nom": "Mine souterraine de Yaouré (CMA)",
+   "secteur": "Mines",
+   "mo": "Perseus Mining",
+   "attrib": "Entrepreneur souterrain mobilisé (nom non publié dans la source)",
+   "lieu": "Angovia, Bouaflé",
+   "region": "Marahoué",
+   "lat": 7.03,
+   "lon": -5.66,
+   "montant": "Non publié dans la source",
+   "calendrier": "Production commerciale souterraine prévue en mars 2027, exploitation jusqu'en 2037",
+   "statut": "En développement",
+   "src": "https://www.agenceecofin.com/actualites-industries/3007-140644-cote-d-ivoire-les-premices-de-l-exploitation-aurifere-souterraine-se-precisent-a-yaoure",
+   "media": "Agence Ecofin",
+   "date": "2026-07-30",
+   "valeur": 4,
+   "urgence": "Moyenne",
+   "engins": "Engins souterrains : 4 à 6 chargeuses souterraines, 4 à 6 camions souterrains, jumbos de foration",
+   "location": "Faible",
+   "pieces": "Fort",
+   "maint": "Contrat de maintenance pour la flotte souterraine",
+   "site": "Bouaké",
+   "distance_km": 101,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire : Perseus Mining, Air France, Port autonome d’Abidjan … ces entreprises qui ont réalisé les plus gros bénéfices en 2025",
+     "media": "Sika Finance",
+     "date": "2026-11-02",
+     "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNcmd0bmU4SXY2dEJWVzF6WU1ELWZrUjlxeVZMX1lJYmpjM2VmS2N0SFllQXdXcXNmeDlvWldFcHNMU05xbVgyOE4yZ2VSZ2V0ZUJ2VjdrSGM5XzNfQWpJN1V4NkIyWEdZb0w5WHFLWjF1Y2xVZ1dWQVdwVWlFV1JGYjhPb1JDZ0pqRlk3RDJOWWtPX1g1TzZyUTNxOFJETVBuT1NsV2h4b0VWRDFyVUpwZzJ4eXpkS01OWlk1ZE5DaHZYWlpEOXA4RFljc0pPcWZzTjZ0dlFXTGVvYlo3ZklsNF9NZnFTODVzWXNzajNLeEZRTHNkUFVqLUtnQQ?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire-AIP/ Perseus Mining remet des ouvrages et des équipements aux populations de Masséguéré - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-10-28",
+     "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSVhCLUlDTHdmUE5fQkYyYkpWZnh3enowUHlmMkxvY2UzUjByRHlsa19qd1lRcDFreG9TX3hYRTU3YURPS2J4UkU5QS00S3pwSWNZY1dDcXFGSE91NFVsZTNzWl9zLUZWcFM0bEpjcE1SRWIwWTY5TWx1dUYzbmphZmQ5em1yUHRrcXJ0M1N0NmhBbXhPUktZdmdjUkxTVWZ6TXlhdmE3QmlrbTU2clVXbmdzZkNmMkxYeTNj?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire-AIP/ 715 jeunes des villages impactés par Perseus Mining Yaouré reçoivent leurs attestations de formation - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-09-12",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQT1lrODBLX19xQ0lLb0xnYUdlallPX2FQSVIzYjBpd3hvV1FMRG9aclN1TEZvSWF2N2JOcUotbk9wZ0NrMnRZcVNnX2R4OFp5RXlqQ3BOek51ZlFvTmd3LTA2eS1yd3pRY0dkbHd0MEd3YVpkWWlRbUNUdnhJWVdlT0FjRjFNU2NRbkhTcEg3U1FuVThTVkUyOGtjRmFwRXF5YVMxeFJqUURKWDBZaVRlY01ZVDZGM1hGRzRwU3JxRk52bzYzWmRhZFQ5YWkzRU5jNDA4?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : les prémices de l’exploitation aurifère souterraine se précisent à Yaouré",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-07-30",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVGpoRkVhQ1g5Y2ZpNW5JbkN4SUNFUnczYTV4cThXMERpOTRPNG9ldUlMR3NfQ2dKbUhlLUlIWW9JY2ZmS1hESnRXMWZxZlpmZlpMRURmam52VllkU1JRRjh6SWFaN0p2c0tvY1F6anBoYnU1NW9DbV80R29GWTRBSU9IY3FMb0JmbGhpRWMtZXRxVGtVdHNDRERwRFRHVUZTbXJDMWhYZXlsMjVYUl9kaUxJNGFCU2hTUlJzM3BoYWw3NWs2QUxMQWZCUEhqWUxQRzBKcGswT2g4SUg0MHQ1NXRTSFY?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : 34 millions USD pour exploiter la mine d’or Yaouré au-delà de 2035",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-07-17",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV1BCam5oam5WYTBuaHNnRi1DMzU1T3psSG9xOGJGWWNDLVRoUFZELURsODdQWGNZQmlFTW9xT1l6MGNhdm1YcHRLYTN5VjdfckNCTmRMUXpHeVJFOGZXdFpqaDU3S1VvbzhHVDlyRVZQcjNiSGJQMk8xNVoydDVQNlczZ0k0cDlEZVRtSVd0XzBLNW5iNUdWN01Jc2RHODVkMmN3WGhlYzdfYldKcG5RaTZEWWtQTHNoYXlSNXRrWTRpYzZmUWFpM0I5SXMxWHRiOFUtTTB3RHdOZUE?oc=5"
+    },
+    {
+     "titre": "Perseus Mining s’ancre un peu plus en Côte d’Ivoire",
+     "media": "africabusinessplus.com",
+     "date": "2026-06-18",
+     "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFJYQjF3OXViX0ZiV29fbDQ4ZlljWURkUXhkU2lxZXJzYXVMVWxhc2x4Y3RPc2xGTUtfTzhoSUd2X0w4R21NQzhxN1VRMXYxZjIwMG1RcTVBNXcxOGdYZEFIQ2UyWjZ4VHpnMnNWOTNJem1Bb3pFVS1oalhoS3UyQnNFOVpGcmRxX1VJeDI1OEM1Q2hsNW4tVERnaw?oc=5"
+    }
+   ],
+   "nb_articles": 8,
+   "dernier_signal": "2026-11-02",
+   "score": 80,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Mine souterraine de Yaouré (CMA) » (Angovia, Bouaflé). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 7
+  },
+  {
+   "id": "songon",
+   "nom": "Centrale thermique de Songon (372 MW)",
+   "secteur": "Énergie",
+   "mo": "Songon Énergies, État de Côte d'Ivoire",
+   "attrib": "Non publié",
+   "lieu": "Songon",
+   "region": "Grand Abidjan",
+   "lat": 5.32,
+   "lon": -4.26,
+   "montant": "423 milliards FCFA",
+   "calendrier": "Accord de financement signé le 1er juin 2026",
+   "statut": "Financement bouclé",
+   "src": "https://energie.gouv.ci/actualite/centrale-thermique-de-songon-un-accord-de-financement-de-423-milliards-fcfa-signe-hier-6a2018c389171",
+   "media": "Ministère des Mines, du Pétrole et de l'Énergie",
+   "date": "2026-06-26",
+   "valeur": 4,
+   "urgence": "Haute",
+   "engins": "Terrassement : 8 à 12 engins (pelles, bouteurs, compacteurs, chargeuses) ; groupes électrogènes de chantier",
+   "location": "Forte pendant le génie civil",
+   "pieces": "Moyen",
+   "maint": "Groupes électrogènes et moteurs de secours de la centrale",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 21,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire : les filiales du groupe BCP contribuent au financement de la future centrale thermique de Songon Energies",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-06-12",
+     "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTDU4Wnh2YTQ2SFlHUzJWZ2lTNlVKZzkxeF9zaEZjRXNSbEFVbS00X04yOEgtaFk5a19BNkJCdUxySDhBajgxOE14Z2RhOU9oMUx1Q0ZiSEI4Z2RhOC1VbVZOLUh3ejZON2tCV2YyYjYzWXNDQWxaUWVjQUVnSzZrMU9TU2JEa2lNR2JPNTkweFMtdzItVEgxa0xzVlk4UkxJQ3plUEMwRWxSQnFLVmZETFB0REllaEl2aXB6UHU0UHYtN0dNMkF1TUpoRVhldEZUNUZDb0swcUFMaDNXeTlLdWhwcndwOFpTZHhnN0RxTXVwWlNkVUcyNnpfLUpIMHptWURxeUVxbGdPVlZuMHF4Z0d2UWs?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : plus de 423 milliards FCFA mobilisés pour la centrale électrique de Songon",
+     "media": "LSi Africa",
+     "date": "2026-06-02",
+     "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWJtakNpcVZtc1V4dEQ2cTREUEtKU2ZuMlhDZ2JTQkdwaVUzVTNaMGtIbzdpWmtTa2xJTGs4T1BjUTNmSjBuUDhEMHhRZlpKcVh6cmVCc1BUZmgzYWtLZ0tqWGZ1b1B6QkdNMko3WXJYOEZ1V0VKTlBKeTZLN216RHVLamJHME44ZlI1N1NHSE01d2lSa1dpLUdDREZzNVdE?oc=5"
+    },
+    {
+     "titre": "La Côte d’Ivoire lance le projet de la centrale thermique à cycle combiné de Songon d’une capacité de 372 MW",
+     "media": "Kessiya",
+     "date": "2026-06-02",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTVRsTVFSRXhyUEM3TEJkRzlMRDU0R0wzdmJJaVhnUFFKRHd3dEIxVDhBUnJsSGRFcXV6eTV1MlJYdFZhQWFNT3BsN1pyb21HcERSWHBNQ29keHhDV0hKSGZRLWRJY1haYlFJOWRZT01KM3ltVVJISVg1VEg5M21rcld4a20zZWxMUlF5anVVeG9IcnFKWXBkaEx2QVhZcHN1azVLRS13TE4wV0dCRjNVaTJlY3FqVU92R1JveUNLTjZqNnN3TmfSAcsBQVVfeXFMTUJhUnFTNVRwNUFLcXAtc1MzS2tZV1I4WU1FclcyZWhaVTFiamV1U0hiYkVNZThWSmVPdWwwLWJYX204X1MyTkZRSDhLM0FCc3h1dXFWbDRXblpfSU1WZVlybUl6SW1BREg1dmlDSG1Odm5DYzlnZ1NBeW1meGNpQkFvRFh5SWIyS1ZiY0RtWXNaUktSMTJESDVXWEg1VXRhTUl4YjF5RDhfT0xJSWtYLU1VcC0wbmNycWtCcHJKVkN4UV9TeEdZa2U5YUU?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Centrale thermique de Songon, l'État et ses partenaires s'engagent dans un investissement de plus de 423 milliards FCFA pour renforcer la puissance électrique ivoirienne",
+     "media": "Koaci",
+     "date": "2026-06-01",
+     "lien": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxQYVV1eFFRdG1aRVFjU1c4Y3lWeW55QWNZTnJ3enFtU1RKeUU1dnd5SXFucTh4eTVvcEh0dDdremlULU1NVlNCVlZUc3pONjJPX2htdWM5WlFieGdpLXF4bjl5S28tUzdLSnYwNkEwRFg1YW44dU9xTVVJMHkyaW8ydnp2UkI1aTJFTjdGUU9OaXIyV2l5Ym16V2NlTmpOTFF4eExrVTc4Ml9DRXpjM0w3QXp5c0M3dEFfS1JqZVlCbmRGck1qelNlZ0pWenNSWF8tOVNncVUwSXA5Y0lEazNQZ0lHNXZ2M25DbnY5VFEteGduNlJSamRrTjNMZ0NkVWFJN3hac0RUMEFYN1U0dVMxRXZxQ3RDT1JiWHBsajJuQVRFaVY4ZG5FY3BBWUpibmlabzlpS2dxUnpJbTh4eDBmSElBa0FpZU01QkNtS3cwUXYwYkhfWE1raUx6S2lld0hFLWV0WU5GX3d3Sm5CT1pwRzZZdUM?oc=5"
+    },
+    {
+     "titre": "Centrale de Songon : Un investissement de 423 milliards FCFA pour renforcer le réseau électrique ivoirien",
+     "media": "afrik soir",
+     "date": "2026-06-01",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObzItTUNqSHNfT04xVlRkeWJ0b2NyMTJzS3RPX0NNWFZtWko3Q2NvMHM2aWlhbzBlQ0JQblF0bFQyWS02OHRESVYtMm5ydkhZVmR5bUYxbkhtOEowX3FiTF9NelZBcGtfcmlHNTI1aFdWOGIteEE5VV9qaGFqckpTNW1qb3I1QlA4eV9GbF9VZmxNQ25oN3V4ZG55WFE3MTVPN3pvY2tnMjVwQmNheDR0RFJlMTBEbEMyajBlV3dUaDRtd1ho?oc=5"
+    }
+   ],
+   "nb_articles": 5,
+   "dernier_signal": "2026-06-26",
+   "score": 79,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Centrale thermique de Songon (372 MW) » (Songon). Pour le terrassement et l'énergie de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 8
+  },
+  {
+   "id": "echangeurs",
+   "nom": "Trois échangeurs du boulevard Germain Koffi Gadeau",
+   "secteur": "Routes",
+   "mo": "État de Côte d'Ivoire, coopération japonaise",
+   "attrib": "Non publié",
+   "lieu": "Cocody : École de police, Riviera Palmeraie, Riviera 3",
+   "region": "Grand Abidjan",
+   "lat": 5.37,
+   "lon": -3.96,
+   "montant": "48,4 milliards FCFA (don du Japon, phase 2)",
+   "calendrier": "Accord signé le 04/11/2026",
+   "statut": "Financement acquis",
+   "src": "https://www.agenceecofin.com/actualites-infrastructures/0611-143195-cote-d-ivoire-le-japon-mobilise-82-1-millions-pour-3-echangeurs-a-abidjan",
+   "media": "Agence Ecofin",
+   "date": "2026-11-06",
+   "valeur": 4,
+   "urgence": "Moyenne",
+   "engins": "10 à 15 engins compacts adaptés à la ville : mini pelles, chargeuses pelleteuses, compacteurs, chariots télescopiques",
+   "location": "Forte en milieu urbain",
+   "pieces": "Moyen",
+   "maint": "Contrat de chantier",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 13,
+   "articles": [
+    {
+     "titre": "Abidjan: avant même sa livraison, l’échangeur de l’école de Police suscite la satisfaction",
+     "media": "Le360 Afrique",
+     "date": "2026-11-21",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQzEtNUtBdFdvMTFfdHR6N05RV2NjdE1VVGRiMzk5T09sRGVkeVU1VlQ1WEF1ZWg3ejhpRG9iMXlJTHZFaGFVNEFsa2RLajVmZVVwUlFKWnk1NmJROGhXZU1tMGRyM0VlR1BXVDJ3R3h0SjA2YTFDWXdZNmtlYnJIR3NDMXAySDRnMHlNSFdFSWhDc2NERXlYY0RKRGNUUGFnM3lNNzBKZXFjamFfQS1QSFJYYUZJRmlvQjREdkxrSkc3a3k1emt4WWotVWRJUVg4VWV1aTlqQUJfZnd4S2VXa0ZR?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Travaux des échangeurs sur le BVD Coffi Gadeau, fermeture de la circulation des 02 sens dans la nuit du 18 au 19 novembre de minuit à 5h",
+     "media": "koaci",
+     "date": "2026-11-18",
+     "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNaEFxSGQta3BnT1RTVGw3dHZ4UlVWbi1scDl5MTR6bEhsQ3V4ZkMxcFdYZ0piRTE3Vjk4ODJEZkhVV0gwdUZyZ1R5bktYVndwb1BaREJKRzdDcW43OE02aG5LYXpBbW5URW9OeG13aENnQjFFMjlnRXd3em1hZ0tuazlSa0RMNDdqRlljb0gyUEJNb1JucGRSc3lVWVk4Z1gtM2UzUTJaOVJRYllGOGlBQTNaVnRvTEJWT0RvcDZNMFpTaWJTdG5jZVVIQmJ0d3IwV3Z1bklJRHhrSjdLekhiaTAwS29jSXVJd2swSlI5U2l1TUZlWV9VVmNUVUsyclNlNXJGTVQ2VjhmdUpscjEzZ2RQVS1TQUd6Wi1RVUZfSG5CVE5IanlJLTdwRFQ3QU1LMFhVcFNHcUxoRFF3Z2FlNWVMY2Q?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : le Japon mobilise 82,1 millions $ pour 3 échangeurs à Abidjan",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-11-06",
+     "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUllqeU90UkNsbFVSZ1NrR3RIR0JDS0hLR0ZWeXlVY0tmbU93dXlSbWd6S05WTEQxaDF1bXFERVlHeWl5c29OTFRQendRcGRoVk4xR2c4NnpaZFVmN19laW1Ja1h6S1Bic2xTZy05RTBUM1loRm5ZRkNjY0NXNUhhVVFGRU01RWVOVVlmWlc0VU1hSmw1Vlk0enh5TGc3aHJQbi1UODdCXzF5MXM1RFBfczFPYU1RTjdkcE5fcjdWVEFmZmtmVm5zMFNral9kWjc3LWh5N0xNN1g?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Infrastructures, accord entre Abidjan et Tokyo pour la réalisation de la deuxième phase du projet de construction de trois échangeurs",
+     "media": "koaci",
+     "date": "2026-11-05",
+     "lien": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPWVo2TWZXU0V2czZPUGgyNmFyVUg2cFFYSlNPRjdyTVIxcURpX1U4MnRTSHRiMUpPdlpFRlEzYXluNk5DZDlRVGhkVnJCX2tKT3ZPejJDd1JnYWFFeXpHMUxCM2txWXhaTWRJUTI5NWl4c1JmWWh5SmVWNnJQSGRwZGx6T2FjSF90Y0U0b1pkZUNnYUszd2dLYm5jNUlNUUhzNm92WXVvX25nc1FQckJjUUpKanBEZ2FvczJGdk9jQ2NkQWRVRzUtYWZkVENIWjNvSWs2YUhQOTJLbVN2bXV4cnNkejQzUmR5c3NfN3E2NFhtaXJCeU1BLW5oMkVPaE4wcF91TWwzNG45LVZzb3J0UFJRVk03d00zRk93RG9tNjV0LTN5WmM3NzNOcFN3UV9vN0YtUFVyS3J4Szc4VTR0WQ?oc=5"
+    },
+    {
+     "titre": "Abidjan: l’échangeur de l’École de police achevé à 70%",
+     "media": "Le360 Afrique",
+     "date": "2026-04-29",
+     "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbWlUamYyRjBkZVNGVlZGTDhQRG5fb0MzenlGWGg3Vl9jREF3NV9CRE1zQkk2NEFrMU91TnFiVnJzYWpaeERBSmJJNjlrMzNKNGlXQzhvTjF4SFJ5Z3FfcmdzUjZub1lKS0N1UmpSbllCNlprWDhMS1BVT3BLZmo3YjFMYldBQ084SUs5SWFVX2I0R2R2bG1tQzhTaE5UeTBTZjZkZ3VUc0pZaHZwVWRqTA?oc=5"
+    }
+   ],
+   "nb_articles": 5,
+   "dernier_signal": "2026-11-21",
+   "score": 79,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Trois échangeurs du boulevard Germain Koffi Gadeau » (Cocody : École de police, Riviera Palmeraie, Riviera 3). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 9
+  },
+  {
+   "id": "metro",
+   "nom": "Ligne 1 du métro d'Abidjan",
+   "secteur": "Ferroviaire",
+   "mo": "État de Côte d'Ivoire",
+   "attrib": "Non précisé dans la source lue",
+   "lieu": "Port-Bouët à Abobo",
+   "region": "Grand Abidjan",
+   "lat": 5.34,
+   "lon": -4.02,
+   "montant": "Non précisé dans la source lue",
+   "calendrier": "66 % d'avancement en novembre 2026, mise en service prévue en janvier 2029",
+   "statut": "En construction",
+   "src": "https://www.koaci.com/article/2026/11/11/cote-divoire/societe/cote-divoire-ligne-1-du-metro-dabidjan-mise-en-service-prevue-en-janvier-2029_202516.html",
+   "media": "Koaci",
+   "date": "2026-11-11",
+   "valeur": 4,
+   "urgence": "Moyenne",
+   "engins": "Engins compacts et de levage, groupes électrogènes ; renforts ponctuels",
+   "location": "Forte : renforts de courte durée",
+   "pieces": "Moyen",
+   "maint": "Groupes et engins des sous-traitants",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 6,
+   "articles": [
+    {
+     "titre": "Côte d'Ivoire : Ligne 1 du Métro d'Abidjan, les travaux de construction du Viaduc ferroviaire achevés",
+     "media": "Koaci",
+     "date": "2026-10-09",
+     "lien": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQUNGbm1HWXdhV0s0SHgtN0pEbndGRXlVbHl1VFhRbDZ4bUlMQzl4TFE1SVFKUzlBX193YVItaHR5Wmp2YjRRZHlSVkloYkhVMXVyYUNtZnF4Mk55bV93dFlpVGs1M2lEdlhjdld5YTVqVjFuZGZ1VlIzTVRoenpRNEZQT0IzNC16ckVDLWNhVmtWbDgzUWdNRkJtZGdZY1d2dVZTQ2JUUXBtSXZaMHVzQTJyUHhUUk1tUVl2Q1V5V0JPYlB0b0lBTzFOWXBnUDUxMzVBemxvSEhnTnE4OXNScXVJZ0lKRS11ZHV3cjJUVlVydDVtSktZUFlaa1hlU1k?oc=5"
+    },
+    {
+     "titre": "AGL Côte d’Ivoire achemine cinq locomotives de 332 tonnes pour le chantier du métro d’Abidjan",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-09-28",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQYUQycFRWZms5SXhVUERsMENyOE5yT0lUX0pVSTI3SjNLY05lSV9ScWU3bVNEOWlQb0J2TmdmZldzQkN1NGhvQWFOMTZFa3dJa0RfakVJWTRFSy1Qd3k3M2Q5WDM5SlhqWmk3ZnliR3VwM2FqeFZ1OHoxWDNIS2lnUWQ2cXdVYUJnSi1FaU04M184d05FS01KWmxhcHhtR21PMjI4aktFUnVDbWhxTlllaFZ2U0Q4VDlidmtNZ0VxY1ZxNW9zZ3YxdXF3NXpEOUNtUmtEbGk3d0R6TkxqaVlfdVdmWjRNVzFSc2JvUWg3cTJ0VTQ?oc=5"
+    },
+    {
+     "titre": "Le « métro d’Abidjan » n’est pas un cadeau de la France à la Côte d’Ivoire -",
+     "media": "Connectionivoirienne",
+     "date": "2026-09-20",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNXzk4U3FmNUxVMWJTaDRHcXhSTURSQ1VxM1pua21sbnFXYW8tVXFqUGpmeDVJV1Q2YVVQRXlwSk9ad1NNX2hzV1JJZ3dHMHB1MUNKSTVkbHppWWlIckRiTnlZdk5zZFI5YlJCTlF0NUt3MFA3NU9lWXdWbkxGRDdwX2lsTk5zRHNRUnExM1ktTDNSRHpja2ZET0YxdTkwU0wyOE91NkNXUkN6eGZGZkh6R2h3?oc=5"
+    },
+    {
+     "titre": "Abidjan : la rue des Caraïbes fermée trois mois pour le chantier du métro",
+     "media": "INFO.FR",
+     "date": "2026-07-15",
+     "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xY0E3Z3lscTlEdFZ5V3QyQWtaekZkVExkdU9UNUhpaXZGTXBsT3VzQ3hIdHB5MGY4bXVIU0pPYjB5Rk5VZ1UzVHhsOUpoTld1dDVCX2Z5czdKa0kyY3F6dS14YUVKdXJGX2RrdWZR?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Metro 1 d'Abidjan, visite d'inspection pour vérifier la conformité des aménagements réalisés au niveau du carrefour « Derrière Wharf » (Port-Bouët)",
+     "media": "koaci",
+     "date": "2026-06-03",
+     "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOU2dTckNCVUpBaE5NVDhDMXp2RUJQQmozWnpUdTVxN0t1dGQ0cFpRcU96dWlYSG5OY1pETXNwRkdVNnpYcHpEUE1vMXcyOXN5OE9wWE8xUUc5RkZEbV9FekVGUFNseGNDQWJyaXlqY19JNjBoY1BaTlhQQnhoVXJibUVlZHNSWVUtNzNIUE1ZNGx0aTNaU3hIc29NN0dfMDNoZ2RvckdlanlveUx0ZGVoWl9IUUNMaGhlVS1yWlA5bEhLdFBxSHdCcUxCampMOGhHeHpMb01pLXVzRlp5cnVCOEJnNjEtZEVmNTIyMFpTMVliUE52OWxOcUVBd2lkRTdzWTBaZzI2TXdnZnl1TXZIQ09LdTV3T0FubC0zTlRwLVNIdDFyU0l3dUNKbXBncEVkbUhYRzBFcjYwcWFid1k5c25Gb2MydHJn?oc=5"
+    }
+   ],
+   "nb_articles": 5,
+   "dernier_signal": "2026-11-11",
+   "score": 79,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Ligne 1 du métro d'Abidjan » (Port-Bouët à Abobo). Pour les renforts d'engins compacts et de levage, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 10
+  },
+  {
+   "id": "abidjan-lagos",
+   "nom": "Autoroute Abidjan-Lagos (section ivoirienne)",
+   "secteur": "Routes",
+   "mo": "CEDEAO, BAD et États du corridor",
+   "attrib": "Non attribué",
+   "lieu": "Abidjan vers la frontière ghanéenne",
+   "region": "Sud-Comoé",
+   "lat": 5.25,
+   "lon": -3.3,
+   "montant": "Financements en mobilisation",
+   "calendrier": "Mission de mobilisation des financements de la BAD en avril 2026",
+   "statut": "Financement en cours",
+   "src": "https://www.afdb.org/fr/news-and-events/press-releases/autoroute-abidjan-lagos-le-groupe-de-la-banque-africaine-de-developpement-et-ses-partenaires-en-mission-de-terrain-dans-les-cinq-pays-membres-du-corridor-routier-92755",
+   "media": "Banque africaine de développement",
+   "date": "2026-04-27",
+   "valeur": 5,
+   "urgence": "Veille",
+   "engins": "Très fort à terme : plusieurs dizaines d'engins par lot",
+   "location": "Forte",
+   "pieces": "Fort",
+   "maint": "Contrats par lot",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 86,
+   "articles": [
+    {
+     "titre": "Autoroute Abidjan-Lagos : le Groupe de la Banque africaine de développement et ses partenaires en mission de terrain dans les cinq pays membres du corridor routier",
+     "media": "African Development Bank Group",
+     "date": "2026-04-27",
+     "lien": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNUVB3S0dBTmVaLVAxYWgySDI3cUtDVjFFSW9TUDZjOUJlQ2hNeksyQXdMWFlwUjg4OGpSa0hOelVzd3dYNjliVlg1dkVwYmJ6TGNEalNpYlVHYkkwbkNlQjRvalhTVnVVNkI3ZW9LR044MlRFYWtzWEM2TVRqT3otNWlBVEVJTHVBSzVYTTI2QjBwZWNNZ1Y4QWlMZDVrZmpLMm9jaEFDaDMtU2ZZSl95R21xemZxUUk4a00yM2VZcjhQMnZKcnNFMEdlRlBIZC1XWWtaMUw0a3hJcVRHMnZpMFFMa21XdWtSeEhEOGpiQlZHVFY0RkZZWXhWRXEzSUs3WHR1blViM0U2RDFxTG5BblBjSDg1RHRfQmVudlZTck93WVhLaFg1SEthWnhYSG1USXlQUUNUalBnM0NKLWVPMVFseVM?oc=5"
+    }
+   ],
+   "nb_articles": 1,
+   "dernier_signal": "2026-04-27",
+   "score": 77,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Autoroute Abidjan-Lagos (section ivoirienne) » (Abidjan vers la frontière ghanéenne). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 11
+  },
+  {
+   "id": "yabayo",
+   "nom": "Route Yabayo-Buyo (60 km)",
+   "secteur": "Routes",
+   "mo": "État de Côte d'Ivoire (AGEROUTE)",
+   "attrib": "Non publié",
+   "lieu": "Yabayo à Buyo",
+   "region": "Nawa",
+   "lat": 6.1,
+   "lon": -6.8,
+   "montant": "30 milliards FCFA de la BOAD (financement partiel)",
+   "calendrier": "Prêt ratifié le 22/07/2026",
+   "statut": "Financement acquis",
+   "src": "https://news.abidjan.net/articles/748616/amenagement-et-bitumage-de-la-route-yabayo-buyo-la-boad-octroie-30-milliards-fcfa-de-financement-partiel-a-la-cote-divoire",
+   "media": "Abidjan.net",
+   "date": "2026-07-22",
+   "valeur": 4,
+   "urgence": "Haute",
+   "engins": "20 à 30 engins : niveleuses, compacteurs, bouteurs, pelles, chargeuses, camions",
+   "location": "Très forte",
+   "pieces": "Moyen",
+   "maint": "Contrat de chantier",
+   "site": "San Pedro",
+   "distance_km": 151,
+   "articles": [
+    {
+     "titre": "Aménagement et bitumage de la route Yabayo-Buyo : la BOAD octroie 30 milliards FCFA de financement partiel à la Côte d’Ivoire",
+     "media": "Abidjan.net News",
+     "date": "2026-07-23",
+     "lien": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPamY1aVcxVzZ0REhFOXFzeUl2RWt6TzVXQXppTHJOV3Z0emoxUG1EWktvUGJJRHVxWkpJbllQbHZ6SWlFWkZZSkY5cm4ySEJMTjNnUVBLMmFFR1hDTHg4MW8yTENHS0JfZVZZRU9UUURFYnBPV2NMUWNYdVZfVlFnOG9YMFRaYWxCSXdNMFlFd3JSUS1rRUdkSjd4NXdDek90Sjh0Y2VCMFJhVUZZaVM3eURxa2hfS3JRSVdldmh1alBkY3NXN2FZNjRRaHBWTm5xc0dvVW1XcktCU3dUamVWVkFiS0drcUM1WDJ1U2ZqS1N2aGt1cVE?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : 30 milliards FCFA de la BOAD pour le bitumage de la route Yabayo-Buyo",
+     "media": "Sika Finance",
+     "date": "2026-07-23",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSlZaUDkzbzNjMzhZVTN4VUFyN2REQkxENFBFQWVrZXM2dHZmb20wRC13WldRbERKTmhPci1RNm1heDhPSFdsNHlmM1Jmc0Z6LVhtbklfWlJlZGxEMkU0eHRtVHhKQkdlSW5yX3F4ODlJQmZGUnBkZHJiZGZVYzlIaVNjZHh2NW9TVEFhYTQ5a2wtNzY5YXhPQU9tZE1vU0R1UEVOc1RsWVN0NWpQVkQwaGl2WmhkMWpuN3ZOU1NfbTRITEk?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-07-23",
+   "score": 76,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Route Yabayo-Buyo (60 km) » (Yabayo à Buyo). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de San Pedro : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 12
+  },
+  {
+   "id": "port-sec",
+   "nom": "Port sec de Ferkessédougou",
+   "secteur": "Ports",
+   "mo": "Ministère des Transports",
+   "attrib": "Non précisé dans la source lue",
+   "lieu": "Ferkessédougou",
+   "region": "Tchologo",
+   "lat": 9.59,
+   "lon": -5.19,
+   "montant": "254 milliards FCFA",
+   "calendrier": "Plus de 30 % d'exécution au 28/08/2026, lancé en mai 2021",
+   "statut": "En construction",
+   "src": "https://www.sikafinance.com/marches/port-sec-de-ferkessedougou-5-ans-apres-son-lancement-ou-en-est-le-projet-a-254-milliards-fcfa-_64017",
+   "media": "Sika Finance",
+   "date": "2026-09-10",
+   "valeur": 4,
+   "urgence": "Moyenne",
+   "engins": "15 à 20 engins de terrassement puis engins de manutention de conteneurs à l'exploitation",
+   "location": "Moyenne",
+   "pieces": "Moyen",
+   "maint": "Manutention portuaire à l'exploitation",
+   "site": "Bouaké",
+   "distance_km": 212,
+   "articles": [
+    {
+     "titre": "Port sec de Ferkessédougou : 5 ans après son lancement, où en est le projet à 254 milliards FCFA ?",
+     "media": "Sika Finance",
+     "date": "2026-09-03",
+     "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT1JiTFNINXFmZlVzMVF2WWZTSThkeVFHMWNmQVFCRmxJei04RGFQRmtiT3A2Z00tclhEUXY0aUY1cWVxRmdCSkJ3dFpWdS1VZDRsQ2p6WHdKOXBzTHpGa25MUXozY1RmOVhkcmN6b2xuOThjTnNXdVI4UUFEM3JqYnRLSzhrSlQ2d0ZMMGdQVUZhTE1wMml3Qk5yVEc0ZDlHU0pUSFZHYTQ3TWcwZDRBYjItbGVkVE9EZHl1M2VkbUgxbTUyTDBMMWNKVlFWa3E5a1E?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Port sec de Ferké, le taux d'exécution des travaux dépasse aujourd'hui les 30 %, rappel de ses objectifs",
+     "media": "Koaci",
+     "date": "2026-08-30",
+     "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTnlPUmhaNS10d21uWUNkSTliOUxpOWRramdVVkdMWkxwNjR3WDZoVDNNTUxwcUN0R1N4alk3dzZ6d2JndW5nemp2bGNHTXlfck9WZFc1Y1JWQW1fcmJfcWQ3OWZRcW9xV3F6UzhxaDczR3RUdWZ4Um5Gakota3c1cEhHWTVzbUxvUWExMVFZNTA0YXhYMWtjZ1NRNnQzdjV0SmY3SFJLUm9zZzl0MGNocERuYlUtazc5SVlFMTZFR2w5dWJHMFc2T1lhdXVTMFZ1ZVpvYkMwSWF6bG92cTV5bUtlMHJSMGxQLTlBZ1I0RGtJUXdEbFpZampSbU1qSk1EVHZwcFVoVjFseGFTeWxQaE5oMWU?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : une centrale solaire de 52,4 MW inaugurée dans la région de Ferkessédougou",
+     "media": "Energies Media",
+     "date": "2026-07-05",
+     "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU0dLU2ZQMWhkeERWWWNzbm80eUVkV29xUDFiOGxhTGZGZE12eDNabERhbkh2b2pZaEh0eXhkZ2FQNnVwTnFoMlBydV8xTkFqSEdKOFhzZWNDbTlnNUNzeEtFMHN1WE5yLTZfSWQzbVhGbDR3RGxjVGxNYjd1QjMyNF9YWG1Da1BIaXdEU0lka18tQk5XWXFjRUZpYXQwYnZqSVlXUGVCMkNIREYwU3lVQ1JGelU?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Mise en service de la centrale solaire de Sokoro 2 à Ferké, d’un coût de 41 milliards FCFA",
+     "media": "Sika Finance",
+     "date": "2026-07-04",
+     "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOOXBwTE1WcHppWW1mWVJLTG5PcXdDQlFBdkhOcG1PSVFqVHo3MEMtc1hxcHhhRVRjMTBMWHpmRnJwRGtLdVZYYllrWWdWVzJmTEcta2d5WWtibUY3MkdVRmhIdzFZZC1jbVFtUklzUkJzVDA5OUN6RlYwaUhvOXlpRGJJX2R2SDlBQVRNUVRVdHhUaXluVklSalZBNEU5WUFiWUtHWDJqMmI3dVBrMG5lX2RCelk5VC15a01aR1ZnbE83bk9GSjRKS1FhUDI5RHFqYU0wQ2Z6NDBfRFk?oc=5"
+    },
+    {
+     "titre": "Ce sera le second pays d'Afrique avec un train à grande vitesse: la Côte d'Ivoire annonce une future ligne ferroviaire de 640 kilomètres entre Abidjan et Ferkessédougou",
+     "media": "BFM",
+     "date": "2026-06-10",
+     "lien": "https://news.google.com/rss/articles/CBMigANBVV95cUxNNUdBZXNzVXV0X1dQRXV6Y2hQRE84dFh0em1MZjJrYVVldDlWWmlva1BLYzhPal9pQ2VuUkhzODYxd1piaU5WTjFkRExrZmdQemJsb01YSTZndVZRejUtZml0ZmlMY3M3UjBPaWo1ZUhkUW5TRE52VkdSQ1JudTB2V3oxRmdkeGhNWnpLSXNobnNzNkZlOTBQeXpZZmhpeTV1WWpkWkVEYzF6Qm1LUXdlb09SdkM2RHN4SG81OGZnVVdSdHZ6SmI0dXhDVGFoTzlGYVJrZjRNVEhqeVBIMlZ4R1NTRm9GTE9FYTNYc0xUWTYxSExiZk81TDNYaTlVa2xYUDZTTVBrcFJOd2FJVkMyaU5PbjJOYkxEbTNUNnJ4dlVKanNFTWVwTV9EekppOGpzQ083UlBUS19DMVVnT1JvU1BzSlV1NzRJM2trVUpmeFZ6aUttZVpSSFZKNWY1U1NscUVDWUh0cnoxNnFBZVVhSmZYQm9oVzhUOEhlWkY2d2s?oc=5"
+    }
+   ],
+   "nb_articles": 5,
+   "dernier_signal": "2026-09-10",
+   "score": 76,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Port sec de Ferkessédougou » (Ferkessédougou). Pour le terrassement et la manutention, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 13
+  },
+  {
+   "id": "sanpedro-centrale",
+   "nom": "Centrale électrique de San Pedro (40 MW)",
+   "secteur": "Énergie",
+   "mo": "État de Côte d'Ivoire",
+   "attrib": "Sonelgaz (Algérie)",
+   "lieu": "San Pedro",
+   "region": "San-Pédro",
+   "lat": 4.76,
+   "lon": -6.65,
+   "montant": "Non publié",
+   "calendrier": "Turbines parties d'Alger le 26/11/2026, mise en service annoncée au 1er trimestre 2027",
+   "statut": "Montage en cours",
+   "src": "https://www.aip.ci/cote-divoire-aip-la-centrale-de-40-mw-de-san-pedro-annoncee-pour-le-premier-trimestre-2027-ministre/",
+   "media": "AIP",
+   "date": "2026-11-18",
+   "valeur": 3,
+   "urgence": "Haute",
+   "engins": "Levage et manutention : chariots élévateurs, chargeuses, 2 à 3 engins de terrassement",
+   "location": "Forte : besoin court et immédiat au déchargement des turbines",
+   "pieces": "Faible",
+   "maint": "Groupes électrogènes de secours",
+   "site": "San Pedro",
+   "distance_km": 2,
+   "articles": [
+    {
+     "titre": "« Étape historique » : Sonelgaz expédie sa première centrale électrique vers la Côte d’Ivoire",
+     "media": "Algerie360",
+     "date": "2026-11-28",
+     "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzZjR1JscWhmV2VVVDF6OHliLU55d2tYeXB4cV9pMXRJa0pfRXo4VzRzQ3dua3JLQ3Y4QjBieTJQZmtyVllCZ3E1V1VEOVNVVzBKUnJaekkxcmNXbUZIMEdRMFJISjJGa2tSTjhwWTFod3Fuc1h5YU9QV3RFMHNDTGVDanc?oc=5"
+    },
+    {
+     "titre": "Sonelgaz en Côte d’Ivoire : l’Algérie mise sur l’exportation de son ingénierie énergétique",
+     "media": "Webmanagercenter",
+     "date": "2026-11-27",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNWtKcUlEU2E4U2hEc2dUb25zTHl6Unh1RXlqRFBweDA4eElsbE01NmdTVjFPLUNSTExTZ2lvVF8yVGdiTWEyMEl1UnVHWEVoQjA4b1lQQUJydV9lTHBmWEJtTmJVaTRmNHl0bkU2V1ktVmticXE4Yy1YSXI3SXNQMDcxeHlzcE4tTnJGZ190TjdsWndYN3JFNGEtcmtETUY0XzNKWVRabnNScnhrXzVEaEtidHljekFnY0xhVTJLWEVKNjBfWjRWZlkweEJqRF9kWXhn?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : l'Algérie annonce l'envoi de deux turbines pour la future centrale de San Pedro",
+     "media": "La Nouvelle Tribune",
+     "date": "2026-11-27",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOTNnMEw2UlM2OFZYWVhrQmpGa29QdjNZSUppWS1yVXdtOEtsNVg1MUk1YjRvZTN1OWF6X0FILUFWSjBiem5fcnpyNHJXc0hCM19DY3ZRWWVmR2Z3dTFFREVGRXFjbFAxX0ZkbEx5ZXhYUlR2X2Z5U2hOVWJLM2ZwNnRZdTlzZnQyZHNLY2VUYlB0SzdEMnNjVzVaSVJrMU03MldLOGJPc19EbGJTMHE2ZjV2cnNkRlBGcmlTTTBFWWtrODFEVHRPTnBn?oc=5"
+    },
+    {
+     "titre": "Électricité : Sonelgaz expédie des équipements pour une centrale de 40 MW en Côte d’Ivoire",
+     "media": "Maghreb Émergent",
+     "date": "2026-11-27",
+     "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX3lmY2pXRWdlamxSMFRnSWNJN21PbnpWd2pGaXVIRlIzSTNNWWJwZWczbkhHX2NIcDNZd2xoTG1jVmdWVWpFb3NWbC1GM3NMZlhDWUFrQVVRRVdfM2tRUDRHeGJaQUdxblgycHdkUDloWElGdk1EQ2NJLVRYQjdpc0FsQ1o1ODM2QzhGQXZpWHNCSE1TSW41dExpeWRaN3hSWFhaaVBRbXBTVTZ5NThFQVFxMHRzN2k4YzdrZA?oc=5"
+    },
+    {
+     "titre": "Sonelgaz International exporte des équipements pour la réalisation d’une centrale électrique en Côte d’Ivoire",
+     "media": "الإذاعة الجزائرية |",
+     "date": "2026-11-25",
+     "lien": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zSTgtWldoQk1fMF9CUzJwMFdzZ29pSTB0QWNZWnBhU2RpNUJQdURsRDFoLWZtLWpZaFdKdlZsbHczLThsMEVpM3JOLU9ZdzM1a3FwOV9n?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Sonelgaz signe un premier contrat à 87 millions d’euros avec CI-Energies",
+     "media": "africabusinessplus.com",
+     "date": "2026-11-19",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSjc4Y3BNc1F5S0NiMUZyRThfeXpkX2prLUhDbFpIM3hVcWlIblVGSWdiWGtNaGxBdVRUYnBvci1ZUlRySnFqdVpKa0hiWDB5UzRXOUR1c0JlZUJBdmhxOV9uLUxpN002bnN6UktsQ2UxcDlnUzdRWFQ3aUtLUzQyby1PTmh3TVlpUkxpRDZZNWdqY19DQjRvX3hET2lKenU4clZaZnlEdWcxa1NjN25HVDdhWWxHMlR2clFrb21SbWRnRFNfUzUzRUNn?oc=5"
+    }
+   ],
+   "nb_articles": 10,
+   "dernier_signal": "2026-11-28",
+   "score": 72,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Centrale électrique de San Pedro (40 MW) » (San Pedro). Pour le terrassement et l'énergie de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de San Pedro : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 14
+  },
+  {
+   "id": "sixieme-pont",
+   "nom": "6e pont d'Abidjan (Abatta à Koumassi et Port-Bouët)",
+   "secteur": "Routes",
+   "mo": "État de Côte d'Ivoire",
+   "attrib": "Socoprim pressentie face à CCECC",
+   "lieu": "Abatta, Koumassi, Port-Bouët",
+   "region": "Grand Abidjan",
+   "lat": 5.3,
+   "lon": -3.93,
+   "montant": "200 milliards FCFA",
+   "calendrier": "Constructeur pressenti en août 2026, démarrage à confirmer",
+   "statut": "Attribution en cours",
+   "src": "https://www.sikafinance.com/marches/cote-divoire-le-6e-pont-dabidjan-se-precise_63837",
+   "media": "Sika Finance",
+   "date": "2026-08-26",
+   "valeur": 4,
+   "urgence": "Moyenne",
+   "engins": "12 à 18 engins : pelles, chargeuses, compacteurs, chariots télescopiques, groupes électrogènes",
+   "location": "Forte",
+   "pieces": "Moyen",
+   "maint": "Contrat de chantier",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 17,
+   "articles": [
+    {
+     "titre": "Abidjan lance son 6e pont à 200 milliards de FCFA",
+     "media": "Africtelegraph",
+     "date": "2026-08-28",
+     "lien": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeEJlTmU5dy1WbjhoUHhHRU1VS0lzeHpVSkw2OGR3S3psOUhWRFhiUEpHM1BSOGlGQWVwVE5McVhYRS1oeVp0d2xJWHgzbFlPYTVfR0JreEFNVUlfVHNQdDJDNWNYUnBkTldBSjZab0VmN2p4RFEyWmR2WGVOZ1hfVThEOV9tTWxJX1E?oc=5"
+    },
+    {
+     "titre": "6e pont d’Abidjan : le constructeur choisi, le chantier se rapproche",
+     "media": "Linfodrome",
+     "date": "2026-08-26",
+     "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSEpFOEVCRjQ2M3RVcFVQM2pRclpRbUFNR2dac1BiWU4tbVVkN0ZBUUZLUGFKaktPd1JwT2otdDRjdUtKOEZNdmFxbldBMnJOdUFWZEZsVTI5T1RiV2FyX2ZZQkExdUlza3lfM2ZnbktlUXczUWN2bTJVRWF1QWJXTElaNnZMcWNSamRNUWp5TmpwY2FrVnFia3pZSXpPZ1RYM0RHZVkxekRFQV9J?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : La construction du 6e pont d'Abidjan va coûter 200 milliards de FCFA",
+     "media": "Linfodrome",
+     "date": "2026-08-26",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSFJhM3JsazBmTmNwVUZLZTc4SnhxUTRoWFlJR0FhcTI1Rk5peWN5eVhnZy13dmJmWG1IcjhIUUZkNE9IY0FXNlJvVm1na0Rab3hrclM3Z0MzODBtd3VCNllHTkJpX1huajJxSm5HLXBEcDZ4MFlkZXFwdUU3elFIaXBPVUp3aHljdjlhWnVMZHplaVlFQWw4SG43Vkl6dkQxRUZhVVNBSmlnbjhlTEk4QXpneXFaeFM4UFRIY2RyeXRvVGc?oc=5"
+    },
+    {
+     "titre": "Sixième pont d’Abidjan : la Côte d’Ivoire s’est-elle plantée en optant pour les chinois de la CCECC ?",
+     "media": "Connectionivoirienne",
+     "date": "2026-08-20",
+     "lien": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKWXRPRE16VHo5YjhHcEJxaXY2UWdaSzI2U0tqNG1IcWI5MzVzbGcyMjZ2SFhZbXFVMmxxUWdleGJHWlZrX3J3SEhGZDlfUVRLREgyWU15Qm5PeEhJU0xzTA?oc=5"
+    }
+   ],
+   "nb_articles": 4,
+   "dernier_signal": "2026-08-28",
+   "score": 72,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « 6e pont d'Abidjan (Abatta à Koumassi et Port-Bouët) » (Abatta, Koumassi, Port-Bouët). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 15
+  },
+  {
+   "id": "cavally",
+   "nom": "Pont sur le Cavally à Prollo (Côte d'Ivoire, Liberia)",
+   "secteur": "Routes",
+   "mo": "CEDEAO, AGEROUTE",
+   "attrib": "SCEGC Ltd (supervision AIM Consultants)",
+   "lieu": "Prollo, Tabou",
+   "region": "San-Pédro",
+   "lat": 4.7,
+   "lon": -7.53,
+   "montant": "Non publié",
+   "calendrier": "Retards côté ivoirien (crue, approvisionnement en matériel), visite CEDEAO du 27 au 29/10/2026",
+   "statut": "En construction, en retard",
+   "src": "https://www.linfodrome.com/economie/127193-travaux-du-pont-cavally-la-cedeao-en-cote-d-ivoire-participe-au-suivi-de-ce-projet-d-integration-regionale",
+   "media": "Linfodrome",
+   "date": "2026-11-03",
+   "valeur": 3,
+   "urgence": "Haute",
+   "engins": "4 à 8 engins : pelle, chargeuse, grue mobile, groupes électrogènes, pompes",
+   "location": "Forte : le chantier manque de matériel côté ivoirien",
+   "pieces": "Moyen",
+   "maint": "Assistance atelier depuis San Pedro",
+   "site": "San Pedro",
+   "distance_km": 99,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire-Liberia : La CEDEAO veut accélérer les travaux du pont sur le Cavally, malgré les obstacles",
+     "media": "7INFO.CI",
+     "date": "2026-11-03",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOFA3bGV1ZGxia1hLQ2JXVDVEVmxJZmhkT2J5bHNIU1R6eDZnQmNETkZISjcxRmd0SndWdGNmY0NKemNQclVXMlVKOElaNkNtYmU3OWF2Mm1NNVJVU3huTlZOZVRmT3hkSVBhbERSVWljRG9RSlpjd1JuTmh2V0FNS2VHek5XNWhVajNPVk16d0RxZXBYVXFKbjA1aUlVZGNkejJ6ZzZQNXZOdUw5a1NsWFYxTHJ0eHpzdjVmRTlCbFhWaFhG?oc=5"
+    },
+    {
+     "titre": "Travaux du Pont Cavally : La CEDEAO en Côte d'Ivoire participe au suivi de ce projet d'intégration régionale",
+     "media": "Linfodrome",
+     "date": "2026-11-03",
+     "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVElwNzc3aWpfSDRwQWkwaXctbXBla1Ffcm1OM3kwR0EwaFZ5eXJkQzlVVXpTTFU5cTVNQ29XSkxyeFlZSFVoMzNtZVZoU2k2UWFjU0JLWXAtZTRwWk54NTZ3aFR5VmRIY19PWXpRc1Q3RXE3SVZmenB1ckNuYWl5ZVFQQV9KcGdaR2VQVllZSkNjX3g3SkRReDROaVlfUDFNdElHZUxOZzN2MWFWLTJsZ25QOXdfa0Y0X0ZfSE9PcXBHZHB4aUlETVpWR2k?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire-AIP/ Toulepleu : un nouveau pont sur le Cavally ouvert à la circulation - AIP - Agence Ivoirienne de Presse - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-09-06",
+     "lien": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRXdEMjIybTRUSDJTa0FWQWh2cUhDamR6dUNiQmFQZFItR0l6UU44aF9MTHJEWTFzRXNMZFdpVGRUWDhjMDNKQkxmc2plSEtyaDZ1NTRwQUNUU2pKQVkxYTNIZFd0M2Q2blRiRzRXRXdGMzNUcHBmWjVCa0ZDZUJSQjFBVHpXOWltdkZwNVowRjlLaG1odXdzWnJ0dVFtODJVZDU4?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : À Toulépleu, le nouveau pont de Sahibly enjambe désormais le fleuve Cavally (Ouest)",
+     "media": "koaci",
+     "date": "2026-09-04",
+     "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOM1hGTEMtS3VEUzhHRlNaOUlxX05FdWN4WGhkQ3N3cUNfWkRPRlhzQTFYMV8yYzE1RWk1QzE5SWRoaFo1WjRHMXBDVF9MWkNTVU9WNWRieGFOaDlSMUwweEcwRnJ6c1BwOTlNQmI2Y05kN0RrU2VkXy12R3FQbzc0Q2FmcWQzRi1DaFhZNmRPbUp5eWtKYWhGR2tXOTRDa2M2dHdhZGdmV2Fnc2JmcHlONzBGOGlHOXMyMDNFaWJtSDNYTi0yR1ZXZldmemRVVkY1RkpSNnRGZnduNVJ5clpOdGZmMFVyRjBpVDlpVVBKNXFTb1lNcGJGYnpjVQ?oc=5"
+    },
+    {
+     "titre": "côte d’Ivoire-AIP/ Les populations de Sahibly soulagées par la construction d’un pont-passerelle sur le fleuve Cavally - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-06-11",
+     "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPS3NjWGVFWnY0a3kycU9xNEJSMTZFeFRwUHBQa2UyY1l2bWRlcWhFN3NsM0JkQ29FUE9VN0dwbW54ZUgtakZta2paUU9KV3ptQVlSOXI1Wmo2TzF5TkdpeUFyZm12cjVFb1VkVV9zdXVVSVpJbXliUDVfVmhBRi1VWGlON0VkNlcwanVySnFzSndWY2tQMWlPWWVmdm81MlRvRmozbi12cmJHMFVMTlIxUzhSdGtGbUtaRVpZcWlHX3RxUkxzdDNqU3dEUkpfWXBL?oc=5"
+    }
+   ],
+   "nb_articles": 5,
+   "dernier_signal": "2026-11-03",
+   "score": 71,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Pont sur le Cavally à Prollo (Côte d'Ivoire, Liberia) » (Prollo, Tabou). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de San Pedro : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 16
+  },
+  {
+   "id": "afema",
+   "nom": "Mine d'or d'Afema",
+   "secteur": "Mines",
+   "mo": "Turaco Gold",
+   "attrib": "Non publié",
+   "lieu": "Afema, Aboisso",
+   "region": "Sud-Comoé",
+   "lat": 5.55,
+   "lon": -3.05,
+   "montant": "Non publié dans la source",
+   "calendrier": "Étude définitive au 2e trimestre 2027, première production visée en 2029",
+   "statut": "Études",
+   "src": "https://www.ecofinagency.com/news-industry/1706-56546-australian-miner-turaco-targets-2029-launch-for-new-gold-mine-in-cote-d-ivoire",
+   "media": "Ecofin Agency",
+   "date": "2026-06-17",
+   "valeur": 4,
+   "urgence": "Veille",
+   "engins": "20 à 30 engins à terme (mine à ciel ouvert), foreuses dès la phase d'étude",
+   "location": "Faible avant 2027",
+   "pieces": "Fort à partir de 2029",
+   "maint": "À proposer dans l'étude définitive",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 116,
+   "articles": [
+    {
+     "titre": "Afema : Turaco veut lever 92 millions $ dans sa course vers une mine d’or en Côte d’Ivoire",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-10-29",
+     "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZmYzOWtRRmlUeUdBTkxvNG5NSTc3Y0FpaW1zWFBaVzN4V1VuRzRxVTM2YVc5aGVuVXRNbjhBNHVfVFRpejBFbnVYelhaLWVrSlgtbUZmTE40emtjVTVXV0J6TUlIdE50QktnODdQd1FwWVUzZ290Ym1jcUdsWDBIRGRmZkFlamV3UjFKbU1nR1NrcVNIWklFcXFMWlRGVUFTMkJRdWVKY0tWZ09LVGduZGhwRHJud1RvaUtXOF9BaEpBM1dEbXlGVGMybkJ2elFQSUhzUFpnY1VRV0U4T0NpNFlUUQ?oc=5"
+    },
+    {
+     "titre": "Afema : de la petite mine des années 90 à un projet industriel de 144 t d’or en Côte d’Ivoire",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-09-01",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRzJBOER6VVNSWjRVeFp3M0tkd0g1Q01waElwX0dsekVGRDdZMjg0QTFyVzlUeHFvZXJKcnEzRV9JR3FuVEZnR2cxV0pZcUhneTJRMUpCUFRyWlZ0N3lhbjd6cTh2TjdUUWx2Y3NYV0ZQenVPYkdzZENraXp6NGc2LWc0V1ZwMExFMV9YUXhoOGFGU05Hc1JnVkdSdXhuU2w2VXQ3akVwR3V0V1duYjFJd2dnQUFXeWRFaS1NaWJJQ0hmSFRudWZqMDFNelQ3Ry0yRmpGR2Zmc3JVRDRYdG5VcC1rb0N4Qmo0LUE?oc=5"
+    },
+    {
+     "titre": "Warren King, l’ingénieur nommé pour conduire la future mine d’or Afema en Côte d’Ivoire",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-07-21",
+     "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaHBlRjYydS1XaUVXeXFPXy1fejFLWGszYzJYckxtTTBnZlVTeGppbHpfOFJtNEU4cVczUkxET2R0c2oxTWl2ZFRQOUVjNDBoX1hWbmo2N0FrRzJrZEUtZGZHdGdhb2dfbzhoQmNhRFMyWE13SGhlVm80UXI3dVp1RFFZOWhGVXJPZko5cEFPMC1QYnh2RFFlUkZ6MWd6dTI4ZklrMnpvWkJsS0Y5RjJMZG04RGdweXEzY0FyUmV1TzI3aE5HY05pTFQxWlBObHFOeFE5TmtB?oc=5"
+    },
+    {
+     "titre": "En Côte d’Ivoire, l’australien Turaco prévoit une nouvelle mine d’or pour 2029",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-06-17",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSTAxNkdoUjRnQ3VSVGVFOVU1OG41MjZkM2lkelNGamVpWnJtemI3VnRRWHBxTC1qMlBNajJJcDhfWGZpbmlvMlVCN1dhRVlRV0FsUGpMOHNCdnNaTnVWdWJlcWxIYTI1V1dfRTJvOFlHR2tUY2JxSWZTSVlscFB1dzJEc2tPVG41NWNtV0NJZV9qTTVHcXFwTERJQ0ozSlduRksyTmVvMU5uMDdESE9xY0dEeng3Wmtwd3lsRkt6ZlFqNGRjb3lpdUNUOE43cmJsNXFmaTdETQ?oc=5"
+    }
+   ],
+   "nb_articles": 4,
+   "dernier_signal": "2026-10-29",
+   "score": 69,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Mine d'or d'Afema » (Afema, Aboisso). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 17
+  },
+  {
+   "id": "hambol-eau",
+   "nom": "Eau potable du Hambol",
+   "secteur": "Eau",
+   "mo": "ONEP",
+   "attrib": "CHEC (China Harbour Engineering Company)",
+   "lieu": "Katiola",
+   "region": "Hambol",
+   "lat": 8.14,
+   "lon": -5.1,
+   "montant": "11,6 milliards FCFA",
+   "calendrier": "Marché attribué en octobre 2026",
+   "statut": "Attribué",
+   "src": "https://www.batirici.ci/infrastructures-hydrauliques-chec-devance-nge-et-eiffage-pour-un-contrat-strategique-de-116-milliards-fcfa-dans-le-hambol/",
+   "media": "Batirici",
+   "date": "2026-10-06",
+   "valeur": 3,
+   "urgence": "Haute",
+   "engins": "6 à 10 engins : pelles pour tranchées, chargeuses pelleteuses, compacteurs, groupes",
+   "location": "Forte",
+   "pieces": "Moyen",
+   "maint": "Contrat de chantier",
+   "site": "Bouaké",
+   "distance_km": 51,
+   "articles": [
+    {
+     "titre": "Côte d'Ivoire : Le Poro et le Hambol bénéficient de la phase pilote du projet de construction de latrines, des centres de santé ruraux et des écoles primaires publiques",
+     "media": "koaci",
+     "date": "2026-11-15",
+     "lien": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQZDRuSmlkbzk5TVBzVVlfazNVODc1ZzhxcjIwSm1qVmppb0Nka1Z1cUxlR05fUEM2UDNQRXduUzIyYjFtVG9lMXpSRldtYlZraTg3X291N0Q4QnJfaC14bTctWHdFNjdORDNKUFB1dWNuTGJqOXN5Z3BpTnhhdlhjdjV4TEtzUzRaVmJQLUotRWF4cFlETVdIbExmU01MV0l4OVJBekxIZnBWY2dtYlpyRDVMZWM2YzRfeEZsTHpQTGdMRUJtOS1kWnVmWmdnVlgxUV8wMGVDQkctRjBPa3BSbDRwSEFYNHJQR2R6STdXRWRtLVhVUkpyQWIwd2pwUFlFeVIwSGc5YV96R1R3dUNMaTNObDNUN1Y4TVJFTHk4X1FCdFRINS1KcGtRMTk0R0VuUzUwQUxQMWY1VEVZUmdIVFJ3RkFRTS1lcGROb2FuVVlVam12MV9ob3Vn?oc=5"
+    },
+    {
+     "titre": "Opposé à NGE et Eiffage, CHEC s’empare d’un chantier stratégique dans l’eau en Côte d’Ivoire",
+     "media": "africabusinessplus.com",
+     "date": "2026-10-06",
+     "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdnkxS3FGNzh1ZklKaThfaWlIX3RpNGh4a0p0eWlZSXU5VHoxZUNINXJUazV2Qm9MUjRxSXNkdHdNNHhPUHZtUkdtWFd4OGxuN1JfZ3UyZkRMSjliREJVSWM4TTNSeVBXZjhRd2E0Y2Nxd29JaFY4NDNfS2RlQUFDbjk5UktVSEh0N0Zqc2pTQ0hhWlF4bE5EODBuam9hSmVDbG52ZXhaY0ttMnk1OTVac3Azd2x5Mk1SN2ZleUR2TkF6a1FfLW0zYzY4Z3Ftdw?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-11-15",
+   "score": 68,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Eau potable du Hambol » (Katiola). Pour les tranchées et la pose de réseaux, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 18
+  },
+  {
+   "id": "tongon-solaire",
+   "nom": "Centrale solaire de Tongon (52 MWc)",
+   "secteur": "Énergie",
+   "mo": "Ministère des Mines, du Pétrole et de l'Énergie",
+   "attrib": "Non publié dans la source",
+   "lieu": "M'Bengué",
+   "region": "Poro",
+   "lat": 10.05,
+   "lon": -5.88,
+   "montant": "33 milliards FCFA",
+   "calendrier": "Travaux lancés le 23/10/2026, mise en service au plus tard mi-2028",
+   "statut": "En construction",
+   "src": "https://www.aip.ci/cote-divoire-aip-la-centrale-solaire-de-tongon-mobilise-33-milliards-de-fcfa-et-prevoit-500-emplois-locaux/",
+   "media": "AIP",
+   "date": "2026-10-24",
+   "valeur": 3,
+   "urgence": "Haute",
+   "engins": "6 à 10 engins : niveleuses, compacteurs, chargeuses, petites pelles pour pistes et fondations",
+   "location": "Forte : chantier court",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Bouaké",
+   "distance_km": 279,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire-AIP/La centrale solaire de Tongon mobilise 33 milliards de FCFA et prévoit 500 emplois locaux - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-10-24",
+     "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSW91dktBQ2VUMml5YUFzV3k1dVRYLW1TLUh6ODdwTDN5NzJSOEpjOURTNVpUMS1mcU5VeXA4enR6OUMxY2ZlQ1NYdXFKVmtEWnZ4UHNET0Q0Y05BbTRnNnN2bTNlcHNycklyRUg2TDR0ODVzY0k4QVhpeVNVbHI4MDh6czNoLWU0SHFTck9OMVNGRFVjalJmdFJ0emxLdHloMVR5WGVNRi12YXZ6X3I3dW9lRUJUZ0lMdGdhTDJSckVfangy?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire: Tongon, 33 milliards FCFA pour une centrale solaire de 52 MWc, 500 emplois locaux promis, mise en service au plus tard à la mi-2028",
+     "media": "koaci",
+     "date": "2026-10-23",
+     "lien": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPb1lTUWZDMW8zNEhsdDhwR2JiT2lkSElYRnVsMDllS1pmWHNONHBOX3BrM2RYNGoxT05rV0NNeE9vY19rZTlNbXd2dG1RX19HcUxJSDhOeWQ3TVIwMXUzVUdfWDdIcmFhemNIZDZnLW4yLXNsZGM0RVRLS0xxeE9tT1NrbHB5LUhROTVPVWV5cmhDSDc3cXlHc2JfTGZLSHpBV01fRC1tMUhPT1VBWHRmLWdtZDRzOENPRTF6ZVctRWotVVdvV09ycDlraWxIQ0NiTDAzWllocUxyTXh6VmdGTTBzQlkySE9tb1htRHE0UVNKZDJMbmFFWDVBWGZ5aGlQdFRmRnVMMGFtQWlSX0hpM3dBVzZOa2UxY3RTanlTZEFzYlNoZElTQ216eVFsOW0zaUJERVJRZlJDYWc?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-10-24",
+   "score": 65,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Centrale solaire de Tongon (52 MWc) » (M'Bengué). Pour le terrassement et l'énergie de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 19
+  },
+  {
+   "id": "binguebougou",
+   "nom": "Centrale solaire de Binguébougou (50 MWc)",
+   "secteur": "Énergie",
+   "mo": "AMEA Power",
+   "attrib": "Non publié",
+   "lieu": "Binguébougou, Korhogo",
+   "region": "Poro",
+   "lat": 9.4,
+   "lon": -5.55,
+   "montant": "Non publié",
+   "calendrier": "Première pierre le 24/10/2026",
+   "statut": "En construction",
+   "src": "https://www.koaci.com/article/2026/10/25/cote-divoire/environement/cote-divoire-binguebougou-sangafowa-lance-les-travaux-de-construction-dune-centrale-solaire-de-50-mwc-au-service-de-plus-de-300-000-personnes-dans-le-poro_201964.html",
+   "media": "Koaci",
+   "date": "2026-10-25",
+   "valeur": 3,
+   "urgence": "Haute",
+   "engins": "6 à 10 engins : niveleuses, compacteurs, chargeuses, petites pelles",
+   "location": "Forte",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Bouaké",
+   "distance_km": 199,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire : dix ans après, les travaux démarrent sur le projet solaire de Binguébougou",
+     "media": "AGENCE ECOFIN",
+     "date": "2026-10-26",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeFRCSFlPQ2tsQ3BKYjgzdEdLWFJkV1hKWmp3Zzl0ZWpIcmFFdG9qU2IyTnNXRWJ0cllUQzAyUHAyWkhmSm1hbTRLdDh5dV90QkQxOUU5NHRuc2FmQUVJSG9aLWZfR25nRWxLX19BaFdieEZ4bjY4NUNHc1R3RmgtNXkzNlY4UDB6anRXTTViZS1TUHJlcVdsRTBuYzZUM0NMN2NSbGpqcjVJbkg0eDZxTTRWWHkyUVpkYUgzZHg4SU5zR0hhZEN1LU1BeTBvNmhVdmZpNUJpRkJaMmxObzIyRExOMXg?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Binguébougou, Sangafowa lance les travaux de construction d'une centrale solaire de 50 MWc au service de plus de 300 000 personnes dans le Poro",
+     "media": "koaci",
+     "date": "2026-10-25",
+     "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOYzFXTEdtb3VxLUxPbTBZMjJMWlhUNUg2UEdvZ3ZxZXFreGh5MXlncElJWnA3SjhwOHZZb2lIbFJaZlY0aUVXaWIxWkJoM1VfSndmblZ3dXdROFlQc3VxOHV3S0ZhOGZsNkhfelc0Q1EyYk4zNXpHWUdVZ2g3YnFrUm5LY0E4UlJXeF9FN2VFUDg4V0tQM2F1RE91ZzdHcUp3MTVXY0pqdU1zQzlvSlNDVURpRkF2dVdpMjdzR3BKN0VzcjlCZzd6YTlFVFp2bER3LUtFMmhWdkdMTElvV3pyWlhtWFhuR1FHVzFHbFpTYnVPYnBBSDRtM2ZOWjN5QndPcXM2Q05sV2FGVDBhRUFWTXBteHc1MGhWMEZ1R0Z0WGNCUXFPSE1IQWFrTlFURHdscXNGWG5OMVNmajcyNzd4Skc5cHR2YnZ0VUNNQndtbnRrMlE?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-10-26",
+   "score": 65,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Centrale solaire de Binguébougou (50 MWc) » (Binguébougou, Korhogo). Pour le terrassement et l'énergie de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 20
+  },
+  {
+   "id": "bouake-logements",
+   "nom": "1 520 logements sociaux d'Ahougnansou",
+   "secteur": "BTP",
+   "mo": "État (programme 25 000 logements), BOAD",
+   "attrib": "Non publié",
+   "lieu": "Ahougnansou, Bouaké",
+   "region": "Gbêkê",
+   "lat": 7.66,
+   "lon": -5.03,
+   "montant": "Non publié",
+   "calendrier": "Travaux lancés le 16/10/2026",
+   "statut": "En construction",
+   "src": "https://connectionivoirienne.net/2026/10/17/programme-de-25-000-logements-a-bouake-1520-unites-seront-construites-sur-le-site-dahougnansou-le-pm-mambe-pousse-les-chantiers/",
+   "media": "Connectionivoirienne",
+   "date": "2026-10-17",
+   "valeur": 3,
+   "urgence": "Haute",
+   "engins": "8 à 12 engins : chargeuses pelleteuses, compacteurs, mini pelles, chariots télescopiques",
+   "location": "Forte",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Bouaké",
+   "distance_km": 3,
+   "articles": [
+    {
+     "titre": "Logement social : Beugré Mambé lance un chantier de 1 520 appartements à Bouaké",
+     "media": "afrik soir",
+     "date": "2026-10-17",
+     "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQmRZcjZtYU1Rb0gzRzZFekpLeWNLYk1aem52Y0hrbHZHVVBXY01ZUnk1TnFicG55RlUzRWdnVTVOdVZVVWNtVnlydFMxN2tHQWZsMnBUSDAtVlpKYkRSR3VSLUFHakpiWUxjSG8yVXhYcXJwSzhpN0lEcmpxX2xqX1p0aTVWcm53THhxWDNmbTlfRGxNb2VrSWRWZFI2Z0JHeUE?oc=5"
+    },
+    {
+     "titre": "Programme de 25.000 logements / A Bouaké 1520 unités seront construites sur le site d’Ahougnansou 2 extension",
+     "media": "Connectionivoirienne",
+     "date": "2026-10-17",
+     "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPcEFpbkFyR3phVzh5QVNtaGpQZ2ZHTVE5MXczS1JlNXN5VzhIS1JKWG9kMkFUdXo5dndkLUlldDRqbDU0WDRqZlJOMnJUanVFWXVWdU9hdEpGdmo2RmlpRXctV3BBY0Yybkdhd1RoZzVyOEVRcE9mWmZrTlB2LXowUTRtbDloekkzeXdTT0laeFB6aVBkTTdIYjVXMF9HeGI3YXBoTkZkXzh4bDZhOWFyS2JKRGo2Zlp4ZUNicG1TTGh5X3U2N0lJdlo5VG1VOTZOV1hMWVJySXJWLUlqS01ueTlBTVRodFRnQjJrZjdBMUI0aUJvc1hQOUZYWS1IOGN6aGc?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-10-17",
+   "score": 65,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « 1 520 logements sociaux d'Ahougnansou » (Ahougnansou, Bouaké). Pour les engins compacts de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 21
+  },
+  {
+   "id": "nickel",
+   "nom": "Mines de nickel de Foungbesso et Moyango",
+   "secteur": "Mines",
+   "mo": "Compagnie Minière du Bafing (Polynickel)",
+   "attrib": "Exploitant : CMB",
+   "lieu": "Foungbesso",
+   "region": "Bafing",
+   "lat": 8.28,
+   "lon": -7.68,
+   "montant": "26 millions d'euros de la BERD",
+   "calendrier": "Financement long terme accordé en juin 2026",
+   "statut": "En exploitation et développement",
+   "src": "https://www.latribune.fr/article/afrique/20739459174565/minerais-critiques-la-berd-accorde-26-millions-d-euros-a-des-projets-de-nickel-en-cote-d-ivoire",
+   "media": "La Tribune",
+   "date": "2026-06-30",
+   "valeur": 3,
+   "urgence": "Moyenne",
+   "engins": "8 à 15 engins : pelles, tombereaux articulés, chargeuses",
+   "location": "Moyenne",
+   "pieces": "Moyen",
+   "maint": "Contrat de maintenance à proposer",
+   "site": "Bouaké",
+   "distance_km": 299,
+   "articles": [
+    {
+     "titre": "Or, cuivre et nickel : la Côte d’Ivoire accorde six nouveaux permis miniers",
+     "media": "LSi Africa",
+     "date": "2026-10-15",
+     "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdDR6TUo0VnNyUDZXMzZQS045NUNzYm10SktBMDI5RWFBUGU4VnM4UlNmYXh0NzNYUzBFemxKd0o0SlVVSkhFYUNkNXN5YkdlRi1KRTh1bTBib012Z0w0RXg0Y1BtN3dQRFpJOGdxU19tdC1uYzh1OFl3aktJNlRMbzRrT3ZGMUk5UzhZNUhwOXN6RTE1dG1HMEtuYlQxazN2eFhPLUd0bE1nN0FseUZtWC01bUJJQQ?oc=5"
+    },
+    {
+     "titre": "Infrastructure routière : le bitumage du tronçon Séguéla-Touba connecte la capitale de la région du Worodougou à celle de la région du Bafing",
+     "media": "Abidjan.net News",
+     "date": "2026-10-02",
+     "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQVFTeTRmS3RiTm1hQjVQRWFCTXpUcGpFWHVtcGJTWi0tenFoM0kzdE53Z0pNRzJnR0UzUXdsVWZHdmlWa1dESC1ZSzdxdC1XMVZVZEdxWVN4anZOSU1xcmhmb0xZbEl6bHR0RUYxenJzZ1NFbHFscWVJVnBqZkVQVDczd05xUHl0MllZSzh0dlgyZ1hMQUs3cDFTTFlCamhaRVFqWXlmRlZ0eVZRaW1xQkd1R2p3VFdoQXc0ZjRsak01N0tiT2hFdm5GMThoR2JVanAwRkVYbVdmQ1hFeEVjc2dydXlPRGF1SkxOTVpuOTZCa3BROFBXWXdGekFKOXhhREZ3UHRJVDhReWhE?oc=5"
+    },
+    {
+     "titre": "Bafing : La BERD injecte 30 millions de dollars dans le nickel ivoirien",
+     "media": "Linfodrome",
+     "date": "2026-07-01",
+     "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSlpsWmVESnlyQ25nUGRrLWh5NlVZRS01eEdRRlkxLUxJX2hMTDY4b1NZTG9fazdCRjgtSXhlSmhGbS1tMFZXb29tYm55c290WVVQOWJOZTU1NVZzSkYtT2R6LU1ZX2tJRC1KS09ySXk5VTY2NkNkLW1IdTNzVzd2NndaLW44Q3JpaEhNaGVjcmRuelo3QV82TVNvLU5Ucm9LSk5vVXVWZGZPbU9iVlhKTmRn?oc=5"
+    },
+    {
+     "titre": "Minerais critiques : la BERD accorde 26 millions d’euros à des projets de nickel en Côte d’Ivoire",
+     "media": "La Tribune",
+     "date": "2026-06-29",
+     "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdFVvV0JFbzh4NUJZU2pUWmdNdXdzdUNlRFcwRjVYTHdqT2pJUFlyYVFjRjZJMDlCdzhSZDc4clBuVF9yX2g1YjQ1SE1qTzBNREJBejgtUE9DaV84emtPRFk0bE9pY3FsS3ByUkFhaTFXYV9UNk5Tc1JKV0w0blJPWFpLcnFza1ExZ2c5b01ndTAzY0RldTllWDJSano4OS04WUM2dmY0cVRCZGdvS0NwYWEzUXl6amc0bDBWRWFqeU9YSVB6bm9nVzVaLS1tS1NmTmV6NHFEU3plUnM3YTM3cFFPZkg2dw?oc=5"
+    }
+   ],
+   "nb_articles": 4,
+   "dernier_signal": "2026-10-15",
+   "score": 61,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Mines de nickel de Foungbesso et Moyango » (Foungbesso). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 22
+  },
+  {
+   "id": "green-city",
+   "nom": "Green City de Bingerville (6 800 logements)",
+   "secteur": "BTP",
+   "mo": "Promoteur Addoha",
+   "attrib": "Addoha",
+   "lieu": "Bingerville",
+   "region": "Grand Abidjan",
+   "lat": 5.36,
+   "lon": -3.89,
+   "montant": "Non publié",
+   "calendrier": "Chantier visité par le ministre le 30/09/2026",
+   "statut": "En construction",
+   "src": "https://www.koaci.com/article/2026/09/30/cote-divoire/societe/cote-divoire-bingerville-un-projet-prevoit-la-realisation-de-plus-de-6-800-logements-sociaux-voici-letat-davancement-des-travaux_201128.html",
+   "media": "Koaci",
+   "date": "2026-09-30",
+   "valeur": 3,
+   "urgence": "Moyenne",
+   "engins": "10 à 15 engins : chargeuses pelleteuses, compacteurs, chariots télescopiques, mini pelles",
+   "location": "Forte",
+   "pieces": "Moyen",
+   "maint": "Contrat de flotte",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 21,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire. 20 programmes à 1.336,7 milliards de FCFA: le Marocain Addoha se bâtit une solide réputation de constructeur de logements. Témoignages.",
+     "media": "Le360 Afrique",
+     "date": "2026-10-17",
+     "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbklJTncyMlFwMUZ0TGlnT0UzV29YM09CWExHWk45OTRyVzJzaEFoMjBBVHRES3p5N2R0amI5VFV2dGJiU25MWkZvV2UyZWRadEl4alNwekx0dTF5MkktQnBfckQ2Mm5VVWc2U0x2TDQwQldNTXJGQjdXYW8tdThxaVktVmFiVWVsR1k0bHRtX3Vxd3BodUJoSXdxcnJlZkxkV2RlZ1Q1MUpiSHFJQWp2YWxuM2dMTnc5SXprVUp3T2pqQ25FcGtyV1VRamRPUTJSTFQtZzhRTC1YZjh1QXRyY0RkWG16UVJf?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Bingerville, un projet prévoit la réalisation de plus de 6 800 logements sociaux, voici l'état d'avancement des travaux",
+     "media": "koaci",
+     "date": "2026-09-30",
+     "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPaHJvUjBqeHNxSzZOT2RyYk9QLWN0UmpzUkxjN3BOSjZ1VWotV1kyY1BfbkQwT0dKdlVRVENwZmtzYWM4cGxGZlpWWG5haFF0b0VCNVlGOFUxMmE5c3JKMHhNNE4tcjR3ZHBNczJoSzRmREgydWtTVGx2WUdKUk9tc0tHZDlFYU9VZHNoT3Y0VFg1cWtBeFVNQWhndWlXalhUYng2ZUxSbF9hTG1EZE9aUWNCZERTOFlBeWVrX1RHTkVLU0dNeWxuTEZoYjFNTTVPQVA2M0JGZjdvSWpFc0doNlpENTN6MnhVZmNLOWt2Q19qSEpwX0NFZ2F0emZkakJDQjEyeHpGaUdYLWw5Z0lqZE1sUWFqT0RxZlk1V2pzM19MVlJXMkF5bzFn?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-10-17",
+   "score": 59,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Green City de Bingerville (6 800 logements) » (Bingerville). Pour les engins compacts de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 23
+  },
+  {
+   "id": "port-sp",
+   "nom": "Port de San Pedro : quai Ouest 1 et voie industrielle",
+   "secteur": "Ports",
+   "mo": "Port Autonome de San Pedro",
+   "attrib": "Non publié",
+   "lieu": "San Pedro",
+   "region": "San-Pédro",
+   "lat": 4.74,
+   "lon": -6.62,
+   "montant": "Non publié",
+   "calendrier": "Projets présentés à la communauté portuaire le 27/08/2026",
+   "statut": "Travaux engagés",
+   "src": "https://www.aip.ci/cote-divoire-aip-port-de-san-pedro-deux-chantiers-au-coeur-des-echanges-de-la-communaute-portuaire/",
+   "media": "AIP",
+   "date": "2026-08-30",
+   "valeur": 3,
+   "urgence": "Moyenne",
+   "engins": "6 à 10 engins : finisseur, compacteurs, chargeuses, pelle",
+   "location": "Forte",
+   "pieces": "Moyen",
+   "maint": "Engins de manutention du port",
+   "site": "San Pedro",
+   "distance_km": 2,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire-AIP/ Port de San Pedro: deux chantiers au cœur des échanges de la Communauté portuaire - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-08-30",
+     "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTkpSUUVJTFRUZHg2a2dtRU92dzZ1cjd0OHBHak1LdDRjVGR3alM4M2ZIb0twbW9XU3ZoWWJOYWdHZ1lEajlBM2xubk5mZF9MbEd3YVFEYm1QZEZKaUpvNFJjd1Bwd2I5bERpNkVFTXhKeTBrRnNFVDh4Wm5TREdkUHZ4ekxCUGxZRHhNQVFyM3dxaVd2cFAtTk9JNnRPbFJlbGRVb0VBMkw2N28yQUJacDd5MGpPODRpWFE?oc=5"
+    }
+   ],
+   "nb_articles": 1,
+   "dernier_signal": "2026-08-30",
+   "score": 55,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Port de San Pedro : quai Ouest 1 et voie industrielle » (San Pedro). Pour le terrassement et la manutention, Neemba Côte d'Ivoire peut vous accompagner depuis son site de San Pedro : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 24
+  },
+  {
+   "id": "tiassale-pont",
+   "nom": "Nouveau pont de Tiassalé sur le Bandama",
+   "secteur": "Routes",
+   "mo": "État de Côte d'Ivoire",
+   "attrib": "Non attribué",
+   "lieu": "Tiassalé",
+   "region": "Agnéby-Tiassa",
+   "lat": 5.9,
+   "lon": -4.83,
+   "montant": "Non publié",
+   "calendrier": "Étude d'impact ouverte le 12/11/2026",
+   "statut": "Études",
+   "src": "https://www.aip.ci/cote-divoire-aip-les-populations-de-tiassale-invitees-a-donner-leur-avis-sur-limpact-socio-environnemental-des-travaux-du-nouveau-pont/",
+   "media": "AIP",
+   "date": "2026-11-14",
+   "valeur": 3,
+   "urgence": "Veille",
+   "engins": "8 à 12 engins à terme",
+   "location": "Moyenne",
+   "pieces": "Moyen",
+   "maint": "Contrat de chantier",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 105,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire-AIP/ Les populations de Tiassalé invitées à donner leur avis sur l’impact socio-environnemental des travaux du nouveau pont - AIP - Agence Ivoirienne de Presse - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-11-14",
+     "lien": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPOVd4UFFoQnloRklTSGdCQkVxZjZJQmk5YUVETGxZVDZMWERMUjU1ajlmaTFaTmxjVExDVjdnVXNfUWs2d1R6djVBSk16TXRZSUJZN0ZlNm5FMFpFSldyand6V3JiMXIzSU5LV1ZYYXdneW9RZkFCakNIRXF4dUtNTFNSQnc5eEs1a2VMSXlwUWtOTnhmeEFIeDNLblBwZnZQRzFpbUFCZDhtU004Z1BhdEMyRnVfRzdGWFA4M25DellnNER4TTZ2azl6Nk9tQXltNFAxRGxtUm84Qy1xQ0ZRdGg2RTV4VG8tSmc?oc=5"
+    }
+   ],
+   "nb_articles": 1,
+   "dernier_signal": "2026-11-14",
+   "score": 55,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Nouveau pont de Tiassalé sur le Bandama » (Tiassalé). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 25
+  },
+  {
+   "id": "niakara",
+   "nom": "Voirie de Niakara (axe Niakara-Tortiya)",
+   "secteur": "Routes",
+   "mo": "État de Côte d'Ivoire",
+   "attrib": "Non précisé dans la source lue",
+   "lieu": "Niakara",
+   "region": "Hambol",
+   "lat": 8.66,
+   "lon": -5.29,
+   "montant": "Non publié",
+   "calendrier": "Chantier de 5 km démarré le 12/11/2026",
+   "statut": "En construction",
+   "src": "https://www.aip.ci/cote-divoire-aip-debut-des-travaux-du-bitumage-de-cinq-kilometres-de-voirie-urbaine-a-niakara/",
+   "media": "AIP",
+   "date": "2026-11-15",
+   "valeur": 2,
+   "urgence": "Haute",
+   "engins": "5 à 8 engins : niveleuse, compacteurs, chargeuse, pelle",
+   "location": "Forte",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Bouaké",
+   "distance_km": 112,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire-AIP/ Début des travaux du bitumage de cinq kilomètres de voirie urbaine à Niakara - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-11-15",
+     "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSjgtdmhZNzhvQS1famYzMEFBQWkwMTh3Q1EtZDJoNGVlYU8xYWo3RGlkVjE0cTltWXNYdkdmSUQ4RHVXVXRuMDVsSGFkR2NEcUpOQllpa2h3Z1E4cEl4TGJzUkxrVVY2OTQ4dUo4TU5CbzNJeTNubVljdUxMTlJGUmxUS2t2bUlycW5vZXFjaWdGdUFVNjdiYUJHeklGY0FLT2hrNlFHdVpuRXJNNmZxWElkdw?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire-AIP/ Le maire Pierre Koné constate l’avancement des travaux de réhabilitation de la retenue d’eau à Niakara - AIP - Agence Ivoirienne de Presse - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-07-03",
+     "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOam9qTUdUTlBYZll3VklvWmxDc3VkLXhkR3VtbGZTUzNkYjcweW1waHdzYUpfbzdIZUpLbHVxQW5USEtjelF3NERIMmdiODR6am4yZzhod3VlckNoVEhLMjcxdm81TU5ZWndCeTBPVGNoLWRyOVM5ZGJpaF9iWHIzUDF2dXhiZ1hWaVl2SDU1V01xLThDNlRjd2p4dVg2S1hPdE1XSGFUSFYta1RxbDhRYzFuTXlxTE12cExoNktsVVF5RWNURFU3NGFvTFFqS1dlc0o4?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-11-15",
+   "score": 54,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Voirie de Niakara (axe Niakara-Tortiya) » (Niakara). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 26
+  },
+  {
+   "id": "yamoussoukro-logements",
+   "nom": "420 logements sociaux de Yamoussoukro",
+   "secteur": "BTP",
+   "mo": "État (programme 25 000 logements)",
+   "attrib": "Non publié",
+   "lieu": "Yamoussoukro",
+   "region": "Yamoussoukro",
+   "lat": 6.82,
+   "lon": -5.28,
+   "montant": "Non publié",
+   "calendrier": "Travaux lancés le 01/10/2026",
+   "statut": "En construction",
+   "src": "https://www.aip.ci/cote-divoire-aip-le-premier-ministre-lance-les-travaux-de-construction-de-420-logements-sociaux-a-yamoussoukro/",
+   "media": "AIP",
+   "date": "2026-10-01",
+   "valeur": 2,
+   "urgence": "Moyenne",
+   "engins": "4 à 6 engins compacts",
+   "location": "Forte",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Bouaké",
+   "distance_km": 101,
+   "articles": [
+    {
+     "titre": "Côte d’Ivoire : L'Etat lance un programme de 420 logements sociaux soutenu par la BOAD",
+     "media": "Sika Finance",
+     "date": "2026-10-06",
+     "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdTRkaC0xemFrNVpqelpHWnMtVktZZG9LZWk5eGhKcUU0TEt1T1lXbzlHS2JndVZaSTRtYXIwaFVFWmlhWDNLeHc5cldGM3hLbWtickkzalFBVDF5c0ZMRWxRRmRkZk1RTEJZelg5T2lNUGk4ZDdhUW5yYldtejFZZlU2aEkwYklNb1Qtdy16LUNkWURUczFMb0RkMlAyTGR5SGQwN294NklJOGh5cmhJZVk1MjJmYkUxc0VEQUF5SDZBa1U?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Yamoussoukro, Beugré Mambé donne le coup d'envoi aux 420 logements sociaux, la course à la propriété est ouverte",
+     "media": "koaci",
+     "date": "2026-10-02",
+     "lien": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPV1VaRzl4ZFpCeG5wR3Ruc3NiRmpacW1nVVhTNWQ1LVV2WGpmRUMwMkJpdS05dkJzRm1uZkJXWlBKMEg4M3lFZWVUQ3VIenJsSTFZcWRVYXJPVG9jR0NJbS13SXI2Z3F0Sms4VFUxMFpJdVpqbENrZkZ4ZDM0M2NfUmN1ek9TVkdDTko0aGUtdVdiSHFQM1I1WmZSRDVlRVZpa0pNRHN2MVRDTFFBTm4yQVBTVDQ1a1ZlODczeXhYMkdEeXVMU2dTckpRUHNnazRDNDd6Y3pGMGE3TFJoRTlST3JmZU0zakpXaXdQN1JoS3htMXdOMXViUFhXSGRsdFpDZzZSb2RVRlR4WmhneDNsTVFSZnh0M3VjakhDWmpPNDZRMGNM?oc=5"
+    },
+    {
+     "titre": "Côte d'Ivoire : Le gouvernement lance les travaux de 420 logements sociaux et économiques à Yamoussoukro",
+     "media": "afrik soir",
+     "date": "2026-10-02",
+     "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUFVvV1JkX1BQTTYwbUxrZmF0YXdqc3pDdm5jRXJuLTR6MDRvOUp4bDFZdlZQNUNiaXJQdVR0NS1abkRIUUVMZ2JlS1M3dDh0cnp3bjA1XzB6dlFHTXg4cHhfMkFMRE45eGFwV1Bod2J6Z0o2Q19HTEljNFpKT2JtVTdfZWY3Z19TWlVOd3FNUWZSZmhfUmZiOTkta2NTQVJmMjBhRTRzdl9md1dxRE1LejVZTVNET0M4MHdRZmJxbU1PUQ?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire-AIP/ Le Premier ministre lance les travaux de construction de 420 logements sociaux à Yamoussoukro - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-10-01",
+     "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLVZENlVCejVSVlRJRk1mTF80SGFfdS1tT2NKUjBfZnJCcGYxNmRLbmJRUFJTbjg4NHZaVDZaOFV6WWNodmZkTmI0T1hSQWU5VWlweFpoRTJ2Zk8tLVRPVzZCaEx2eXFzN1B3Qk9yLWdSTEFfRDJJYnk3WVQ0dWJNdFBCSlVvSWg4UkFXQzJOMjBwQkNZQ2pMY2NYRXFHZmd5RnZDVUhJTVgwWlRLMzZNUmRGY25yU2tpV1Y1SUpQZFRBSV8tR3EzQTlR?oc=5"
+    }
+   ],
+   "nb_articles": 4,
+   "dernier_signal": "2026-10-06",
+   "score": 47,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « 420 logements sociaux de Yamoussoukro » (Yamoussoukro). Pour les engins compacts de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 27
+  },
+  {
+   "id": "permis",
+   "nom": "Quatre nouveaux permis de recherche d'or",
+   "secteur": "Mines",
+   "mo": "Kofamex International, West Africa Mineral Resources CI",
+   "attrib": "Titulaires des permis",
+   "lieu": "Mankono, Bouaké, Daoukro, Korhogo",
+   "region": "Plusieurs régions",
+   "lat": 8.7,
+   "lon": -5.7,
+   "montant": "Non publié",
+   "calendrier": "Permis attribués en Conseil des ministres le 03/06/2026",
+   "statut": "Exploration",
+   "src": "https://www.presidence.ci/communiques-ministres/communique-du-conseil-des-ministres-du-mercredi-03-juin-2026/",
+   "media": "Présidence de la République",
+   "date": "2026-06-03",
+   "valeur": 2,
+   "urgence": "Moyenne",
+   "engins": "1 à 3 engins par permis : chargeuse pelleteuse, petite pelle, groupes électrogènes",
+   "location": "Forte : l'exploration loue plus qu'elle n'achète",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Bouaké",
+   "distance_km": 134,
+   "articles": [
+    {
+     "titre": "La Côte d'Ivoire accorde six nouveaux permis de recherche minière",
+     "media": "Dabafinance",
+     "date": "2026-10-15",
+     "lien": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPb29fN1VuRjlvaVFwYmRoNWpYNHdhMWx5eVdmeUZCd2daNkhWWE44YS0waU5xaDlyTHZvZnkyR2RqMHBlUW83cFEwZ2Qyb2o0OFFGbk02Nkd3RC1SMXdiY25hUDFRcWpVYWJNMXdqdTVLQmtBZjZTVmdxY3M5UVVsNHEyb0JEbTMwb3F4RU91UGR2RjJtQWFNVXNYMWhzUElRRXQ1V0IyZEJnOUh3YjVYQ1Q3ZkprT2NRXzR3SFNR?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : Le gouvernement attribue 3 nouveaux permis de recherche aurifère à Avesoro et Barrick Gold",
+     "media": "Sika Finance",
+     "date": "2026-08-06",
+     "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQlBBVGlra1lxMW1EYUFEaEtfSlhOTVpTMVdzMVFFcVRpdVVMeUktaUpaZ2N1MVV4MXNkbnk2eU5jUXRnVlE3cnlzeEJ6N1VHSGN5Z1g0UlAxSmxtVWpPdVVqYWpxbmlxNEFlOVRYRURrWHdxN1ljYTNXcktCR0xBd3lEWk9xQXBwY3BoOXVlQWkycnhjUUNMa0tLQ0xsTnd1dmVadWpESFFKVW1yNkFsSnJyaWZGRDhGS1czamtOT2t4Wm5vLTM3U19XeTh0WjhRdDFJNkt5b09adC1aZVE?oc=5"
+    },
+    {
+     "titre": "Côte d’Ivoire : 4 nouveaux permis de recherche aurifère accordés pour renforcer l’attractivité du secteur minier",
+     "media": "Sika Finance",
+     "date": "2026-06-05",
+     "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNZGFLSzBjYkNONW51WE9YNUtuRVo5M0hSbVc4cExQRnZ0bVVlR0RoV0ZnaVNkVG5zYUIwLVdlSHpyd251UExLSzFxNEVWTWlaVHVhWVd4cm5zY2NDdHhzR3N5YnZlQzNpeEE3TkdJUGZnaGdOWHRRQmU5dXBkakoyR3R6NVJKTU0wbWZzQjQ5dHN4ZUJ6N3FwbUNxYUluMmI2T3NLeTk4SldNcnlmenFsWnkzMW1jQ0x0anJCN3VhWU5ERS1vQmpubzE2QWZBNEN0ZVBHTURMX19FRDA1NDVodHBUMzc?oc=5"
+    }
+   ],
+   "nb_articles": 3,
+   "dernier_signal": "2026-10-15",
+   "score": 46,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Quatre nouveaux permis de recherche d'or » (Mankono, Bouaké, Daoukro, Korhogo). Pour la flotte de production et sa disponibilité, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 28
+  },
+  {
+   "id": "minignan",
+   "nom": "Ouvrages routiers du Folon",
+   "secteur": "Routes",
+   "mo": "AGEROUTE",
+   "attrib": "Non attribué",
+   "lieu": "Minignan",
+   "region": "Folon",
+   "lat": 9.99,
+   "lon": -7.84,
+   "montant": "Non publié",
+   "calendrier": "Consultation des riverains le 11/09/2026, avant travaux",
+   "statut": "Préparation",
+   "src": "https://www.aip.ci/cote-divoire-aip-a-minignan-lageroute-mene-des-consultations-en-prelude-a-des-travaux-de-construction-douvrages-publiques-dans-la-region-du-folon/",
+   "media": "AIP",
+   "date": "2026-09-12",
+   "valeur": 2,
+   "urgence": "Veille",
+   "engins": "Selon le marché (à préciser à l'appel d'offres)",
+   "location": "Moyenne",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Bouaké",
+   "distance_km": 401,
+   "articles": [
+    {
+     "titre": "A Minignan, l’Ageroute mène des consultations en prélude à des travaux de construction d’ouvrages publiques dans la région du Folon - AIP",
+     "media": "AIP - Agence Ivoirienne de Presse",
+     "date": "2026-09-12",
+     "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUk9yTDBmVjh0b3ptMDk4MGFTMXFZT3FPUllRaXNITHpxeW1ESFBFUE5jWlFhenktLWpJV0kxOW1PSmt0WWFYcEVmYkFJZmFpYVVlLUs2TFNmLWprXzJFakNsUDVuLVVRNVNQTTZrVV93NWRmeGJFTTJmcEl0dG1hQTZTQ05ya3Zub1hFVWVFeEFuS185cmtFRTlZV25qLXRxWGRxdThoQlkxREZkSTE0dzF1NjFaeTdFRTdXbVFESGxLU2JadVVlS19ZM2xqcjItS0NSOWFvYlotam4wN1JIWGpn0gHqAUFVX3lxTE5PcWo0NDFRZ3hSZmY0cjNuamlWbTNyRXpMNGRUb3RoeTlodGVjR1g0WU8zX0luWXFEdE5NZDJTTkNDcTNYQk1qanppbERReC01OVpPSTRzczZ5b1pUYUtOLTJlVWs1LVp2T2lVWklqQzEtR1llcHdJUnpjX1VvcUZVcU9YRWdqSV96X3V2ZUFMU1Z3NzVpTUJVa1RBUEozMVREWXY1Q0JXQzJxbW5jRUhBS21rRmVmeDNzcGN5elE4OUFwUUVoTXZMVHFuWWdaWEoyZGRQZEVkSW90SXBvemFzNjdrODV6UU1iUQ?oc=5"
+    }
+   ],
+   "nb_articles": 1,
+   "dernier_signal": "2026-09-12",
+   "score": 38,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Ouvrages routiers du Folon » (Minignan). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Bouaké : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 29
+  },
+  {
+   "id": "singrobo",
+   "nom": "Barrage hydroélectrique de Singrobo-Ahouaty",
+   "secteur": "Énergie",
+   "mo": "IHE (producteur privé)",
+   "attrib": "Eiffage (conception construction)",
+   "lieu": "Singrobo, Taabo",
+   "region": "Agnéby-Tiassa",
+   "lat": 6.23,
+   "lon": -5.03,
+   "montant": "110 millions d'euros (part Eiffage)",
+   "calendrier": "Chantier quasi achevé mais bloqué, inauguration reportée à 2027",
+   "statut": "Bloqué",
+   "src": "https://connectionivoirienne.net/2026/11/13/blocage-sur-la-finition-du-barrage-de-singrobo-ahouaty-le-mecontentement-des-dieux/",
+   "media": "Connectionivoirienne",
+   "date": "2026-11-13",
+   "valeur": 1,
+   "urgence": "Veille",
+   "engins": "Faible : finitions",
+   "location": "Faible",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 145,
+   "articles": [
+    {
+     "titre": "Blocage sur la finition du barrage de Singrobo-Ahouaty : le mécontentement des \" dieux \" ? -",
+     "media": "Connectionivoirienne",
+     "date": "2026-11-13",
+     "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjB3d3VNZTJPY2RkTkZSOHl4OXFUbEhKZEc0aHV3eVlvVi1wNmlNU3QyTFFYdzRaaVpZd2JVdXZxaTN2T3lDd2xjdUR3RTNHcGZiTHN5bzQ4U2VacEJZM1lyaEZaeHpZYlA1bXVUYklVMkl5UGs2bHdUeFBFMW5LdHhteURDVXpKN0Z0QnBqeGIzX2ZxS3JrR2VaQllUMDZSYnFOLWN2dm1RTzlMZnA5dXhKWVMyaDNuOUFXSGtVZDd0WGNKUEE?oc=5"
+    },
+    {
+     "titre": "Singrobo-Ahouaty : l’État ivoirien face au blocage du premier barrage hydroélectrique privé du pays",
+     "media": "Connectionivoirienne",
+     "date": "2026-09-15",
+     "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQSHNOQzAwaHQ2TVhnb2J4MDhiRVpMeEVZbkNleWRfTnRzM2pIcVRZQXBsMU1qZE1kbGxOWU5nT0EzWU1kR3VwX05CUXpwemJMdmpMN2hPQ3JDVDc0RlBqVHVkQ1FtSlNpdVMydmFtVVlrU0hlaGtIdE5rSzF1N1h0SnRGQVAwSEV4TkQ2ZDlid3QxTEQ5X1p5eTMwbVE0c2dVd3BEUVc2Tl9sTnlXclRHMlBsWVlzamp3T2s0eG5MX195MlZHZHBPOV9DR0p1YlVlUEg1WTFJNA?oc=5"
+    }
+   ],
+   "nb_articles": 2,
+   "dernier_signal": "2026-11-13",
+   "score": 28,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Barrage hydroélectrique de Singrobo-Ahouaty » (Singrobo, Taabo). Pour le terrassement et l'énergie de chantier, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 30
+  },
+  {
+   "id": "toumanguie",
+   "nom": "Pont de Toumanguié (Roa)",
+   "secteur": "Routes",
+   "mo": "État de Côte d'Ivoire",
+   "attrib": "Non précisé dans la source lue",
+   "lieu": "Adiaké, Aboisso",
+   "region": "Sud-Comoé",
+   "lat": 5.35,
+   "lon": -3.2,
+   "montant": "Non publié",
+   "calendrier": "Livraison annoncée fin décembre 2026",
+   "statut": "Fin de chantier",
+   "src": "https://www.koaci.com/article/2026/10/08/cote-divoire/societe/cote-divoire-adiake-letat-davancement-du-chantier-de-construction-du-pont-de-toumanguie_201395.html",
+   "media": "Koaci",
+   "date": "2026-10-08",
+   "valeur": 1,
+   "urgence": "Veille",
+   "engins": "Faible : fin de chantier",
+   "location": "Faible",
+   "pieces": "Faible",
+   "maint": "Faible",
+   "site": "Abidjan (Yopougon)",
+   "distance_km": 97,
+   "articles": [
+    {
+     "titre": "Côte d'Ivoire : Adiaké, l'état d'avancement du chantier de construction du pont de Toumanguié",
+     "media": "koaci",
+     "date": "2026-10-08",
+     "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPdGUxN0YtdDMzZ3JJN25BNldsQVdrRWN4d2ZjeUpmV3NJRm5WcEF2WVhSQVVWLXQ5YllGUDlZbU94VDJmTi16VEZSZ1ZBdkdPNHBqWXdsdDNZOERudVZmNGthdnBETVhxUnAwRW9YZzZWLTBLZmR6OFpxMV9NQ0EwTjlVQVE5Wm9ndk1nZGUxS3JjLTViejJSSHZaLTRUajVtY1U2Q1d2aDZQT3dVQnBGc0l6S0hqRC04VzFIeVJoNUh3eDNIdkNwUmhkSHN3UEV0NXJUdE5zUmdUWkZFZ3pibVVwcURKSUt3V2ZvdG1uUVRwV00?oc=5"
+    }
+   ],
+   "nb_articles": 1,
+   "dernier_signal": "2026-10-08",
+   "score": 24,
+   "message": "Bonjour,\n\nNous avons suivi l'annonce concernant le projet « Pont de Toumanguié (Roa) » (Adiaké, Aboisso). Pour le terrassement et la chaussée, Neemba Côte d'Ivoire peut vous accompagner depuis son site de Abidjan : engins neufs ou d'occasion certifiés, location pour démarrer sans attendre, pièces disponibles localement et contrat de maintenance avec suivi à distance de la flotte.\n\nSeriez-vous disponible pour un échange de 20 minutes la semaine prochaine afin de regarder vos besoins en engins pour ce chantier ?\n\nBien cordialement,\n[Prénom Nom], Neemba Côte d'Ivoire",
+   "rang": 31
+  }
+ ],
+ "nb_projets": 31,
+ "signaux_a_qualifier": [
+  {
+   "secteur_requete": "Énergie",
+   "titre": "L’Algérie livre une centrale électrique de 40 MW à la Côte d’Ivoire",
+   "media": "MAGHREB EMERGENT",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaU1oQ3BlTU01WndYNkNGM2ZjYVFCRUQ1cTVqYVZYQVZpZUpybFN3UUxTUi1SR0JWa0RqR05CVktrUzZuRTdnWkRocUw0UWRYNmVZYlNuV2Q3OVA1el9ibnh2M194TmFkRDNBbHQ5dWFXU0hnUzhJaW5QVEplcDdvalFNMi02b0RnM2RQREgwenlBeWRRUjl4aDRVelB0bGc?oc=5",
+   "date": "2026-11-29",
+   "requete": "barrage hydroélectrique Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire-AIP/ Yacouba Diarra invite les jeunes à se former aux métiers de l’industrie minière - AIP",
+   "media": "AIP - Agence Ivoirienne de Presse",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFdqYzM5dkRXWTZmUklfcmlqX2dUZHJDTk5oN2t1X2VHcnJUZzZSbEtMbDE5c28wUlExTGt0bnJSeUhhTXVjaWhmNkY5V1FENG5fNWNBZHRLTUJteFl4V2Z6VmNKOEZyQWxnbENKV1hDZHg2Z1hWeXR2cUVOVWR3T2xTdXE4UkpWay1JWklnVzdlaG1YWDNFMHdkN2xTQ3o4b1lGT0R3RGJKWC1lU1ZJWmNIYlJOdw?oc=5",
+   "date": "2026-11-28",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Côte d'Ivoire : Les travaux de revêtement des routes reliant Odienné aux frontières malienne et guinéenne affichent un taux d'avancement de 99,05",
+   "media": "koaci",
+   "lien": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOdWRyaFc5QkRoUzBCZFh5SUVIVlBZRWV2bTB3V2IyWUVmREp2UnVfdW4waUFnM3RYdXBweGswUko0UE12dWtzTTNIWGJvQUdwUy1COVBCZlFZeE15cWx5YzY5UFJvQ2Q1U0tPUDN0SUF0c005UVpLbU1VSnpYMmlmaGpJeTBTVnNaRnJBUHFLc29SNTU1azdYV0QtcVhyRVhMWmd0bmZ5NUlfcXFURFpxa2VsWHRhaWRLZGhKWFZLcXNNYkVqNGlLRFlGN3RjMC1QSFdoZ1BobGYyWVNsV2d1QjlZcXBQX0FudTBwY1VVdFlnbjhhS3JzRFRGMjItV3R0ZnoyeFJmS1c0RnRxbGd1dFhETmZ5YVpTaTJqaDdveFdSdHRjd0NGQ0luVGJvczQ5ZkNQOWlXMFRfdw?oc=5",
+   "date": "2026-11-27",
+   "requete": "bitumage route Côte d'Ivoire lancement travaux"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Réalisation d’une centrale électrique en Côte d’Ivoire : Les équipements exportés à partir du port d’Alger",
+   "media": "Le Jeune Indépendant",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNT1Jna2hpTWpDZnpQZVJPN1EybncxSUVFUE5QaFpmcHZ6Rlg4SE9yVDUtS0Z0bXZxVEN6WXNJaFJiaVdiZFNyRmtYVUxHdGJfM0NVakd6SGtid0I4RnF3cUE5bXhLcmtXaVAtYVVFMHIyb1pHTkxLV19LTEpJWTZNaHNlRHA3MDVOQUdQNzZxY0Jybk5idlFwMUVlTU15VmFNZUV2OWYxV0NaM1JnLXFXSnk5ZksxVkpseUpQT2RPbkkwUkk1SXFnN3ZHeDNfdzVNNWc?oc=5",
+   "date": "2026-11-27",
+   "requete": "centrale électrique Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Dépôt pétrolier de Kribi : l’ivoirien Proseen décroche un marché de supervision de 2,61 milliards de FCFA",
+   "media": "Investir au Cameroun",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPM3R2ODdnVHlvTGlqU0FSSWZ0TnlQUW9kSEdmcjlUcXhNUDQ3LXQzamFYaUpjeFRlMGtPSWpXaWdTNWotdUgtcWh6Y2tCdlE4ZUROLVdxTXFxb01jOTYwdDRUYVRTdG5MWVFJV241M3I1aG5OSG52TThnRENQclliVThjLWkzcGRxckZRcWoxYXVyQ0gzR3VRNkdBMWNjVXVXV0RheTZsTHFQVmxScUUtdU0xS1R5YVBMbFJjdlQ0bHc3QnhsMThscy1hNnh4NWxsOXlWNzFUT2VIWFRyeUF4aS1NTkdTSnMyOXJ5NFhn?oc=5",
+   "date": "2026-11-27",
+   "requete": "centrale électrique Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "L'Ivoirien Yacouba Diarra prend la tête de l’organisation patronale du secteur minier ouest africain",
+   "media": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeUg3bEVwS1BHWHdhTVJGMWRHSlVwQzdEaloybXZoYnVmM0Jad09YR1dTS1VqaTAxOTQ4dEYyTlFFX21tVVdYVEY5Z0pxYUp3WUhCWkVHU0s2bHEzNlFLWVZQNF81OWUwcGJSclphcDJmVnBQRHdQS0VnSzZ4Qm9ySWNUWm1qbTRpWmd5UlBtWE9jUnRJWE1UVms0X2Nsdjlpd3FvVDhrLUI0WjFPSmhpQi1hX0FJdE5ILVFmUTBLWll0X0lmLUcwWXpqcWUtWGVHNllqcS12Um0?oc=5",
+   "date": "2026-11-26",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : les minerais critiques gagnent aussi du terrain dans l’exploration minière",
+   "media": "AGENCE ECOFIN",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTC1YbDI0UV9GeHVqeTlxU19TdmlKY0JnbEZteW5zTThYZGJPV2F1SmJLRld0WmxMd2RxWXExY0ZKdkNxc1V1Y3cyeFV6YmplejItekFzMG15d1JEb1o5UnZQbXVDR3A3U1NYLUtPZGxOYzVBT25nSDFyQXBvREhaTjY1UVRkUUlXUlhQWkVPYURfVXdGbm0xUGYtN2dlZVNLb0tXUTIyUVF3UjFnRnlFZXRaUnhUb19xc19NYVV3SXo4aGt6MktabGhyVFNDMFc3ZFlMaHlrTUZsa2xUdkpJZHNYRldpUQ?oc=5",
+   "date": "2026-11-26",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : réforme du BTS, justice, mines, énergie et santé au menu du Conseil des ministres du 25 novembre 2026",
+   "media": "Connectionivoirienne",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPc0pNcHhpNXpTTmxwOWh3YnR0OXlYczhuUkhVeWl0UXRXUnE3dE5ManJiQTlpcnMyX1BvQVh1LWVHc0UwYXZrLS04VzlQWk1hNExhU2kteXhDb0pWZjZONG9EUDBZSDdiSV8wY1dkdlRmLUhtRlhDNm1tV19vWVpmUUZpSHhnUXFManNSd1Z1RGlESENBOV9XS216bzRsWHpHWjQ2Y2t2bldOeEd3T3NpbGFvczNTOTNpQjhhQzlQQThsa0VuMl9WandBVjdQYzhWM1hxR09FQVpvOHRIemN3MlB1UnRLUnFRZ3dHVQ?oc=5",
+   "date": "2026-11-26",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Financement",
+   "titre": "Côte d’Ivoire : la BERD lance son programme de financement des PME",
+   "media": "Bénin Web TV",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPeTdOeG1jekxYUkpFRTJDVTVtN1FILXJldVNBVE1KMTVLQWNjdlc5dnVrM0lNZzI5cjhCWFF4eFNScVRQRUhyOVlFMWNlZHlHQ1FpU2VEWmRUWlJTWl81amZ0MU84Y3YwcldTeFZXek1RWjcyWmx3MUpkTWExcUhGZm9udHlfTHM?oc=5",
+   "date": "2026-11-25",
+   "requete": "Banque africaine de développement Côte d'Ivoire route financement"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Minerais critiques : Abidjan, Dakar et Abuja face au défi industriel",
+   "media": "Africtelegraph",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcFp0T2pkTmgxTlV1V2VJWDZ3a1hXT2E3N1dYbUdydVFPUlRLcmpuaWpMSFBRWXVaU2ZnNEZGWmZhT0NkVU9lVmxBcUhySXVSaGRHSlgxY2M5WjhfUlpqMDJrdy1lQkx6blRuQ2pERGpsR0RJdnlOOE1ScExyNnlORWRTRld1aktudHlSWXNnbDBMUEdCVVVTano2a0FZaXM?oc=5",
+   "date": "2026-11-24",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Sénégal, Côte d’Ivoire et Nigeria : peu de minerais transformés localement pour l’IA",
+   "media": "Senego.com",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUk0tbTJBVlZvX2duTW54aVFXUVZOYlpqTzB4T1VjdzRPZ3RhdDRBNkJHNkxGRS1HbnNfVlM5UFNOeXdIS1dzRWFzWjRwb0VvNkt0TTNWR0tHLUNZdzJUUDJNb0oxQ0pFbnZzYmhCanJaSTgzbWVWRHVud0lpY1NfUmczbm9sRE1vdjhyNElYWmJJX0F3UDV4NTBSU1d0OVBpbElkTnpNMFN4YU44OWJNTg?oc=5",
+   "date": "2026-11-24",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Burkina Faso : 61 km de route à bitumer jusqu’à la frontière ivoirienne",
+   "media": "Bénin Web TV",
+   "lien": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNU1jWG56clVDLWNvU0ZHN0oweUtCNHk2ckNFdzl2Z3hlcWxsU3FWRlVWckNXbEwyNmtjV09WS0Y5eFExMTBJVFlaa0RpZnIyaHFyX3A4U2FpRkFPUTZnWTBaSE55QnE4ZWY0WEV5QzFMZW91UFNXN0hnaGJIYXlyWERGN2JEUU0?oc=5",
+   "date": "2026-11-23",
+   "requete": "bitumage route Côte d'Ivoire lancement travaux"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d'Ivoire • Nouvelle bataille pour le contrôle de la mine de bauxite de Bongouanou",
+   "media": "Africa Intelligence",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdU9KaTAyRlJYRXJXSmdUOUQ3SFJieFE5YkkxMVhkS2taVk9uZGFRV2dJOFZwek9BckhZaWtQS09pVzhmS1U0ek8wUDQ5bnhWelFpNWJBa0hkdFpoc0dxeDUxTjNLQW5qaHNKMGVVb3BpN1BaX0U1QjJfb2tlLU1BY2NieXBabEwwSm95WlhzUGFFSW4xMUZ5Wm15TWpjU042UXdWN21yNTg0TjVXQzlXTm0tSG9tR2g4TXM0c21QTXlWU3p6RHNtSm5vSV9iZnFnSGlrT25XT0o3NWs?oc=5",
+   "date": "2026-11-23",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : Moumouni Bictogo plaide pour un terminal minéralier et la transformation locale de la bauxite",
+   "media": "Abidjan.net News",
+   "lien": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQZThQSkY4VnM4Q1F6TFZJYVNTdzdkSnJNMXRyYlNmeERjbU5tUnV4cWVkM0NBaGVhSlpTZHNSbkI4dUdna0pkOVVYdU0yNE5TVEVYT3ZoWml5c25PUlFxYmRudHJYMnZGajdMUHpuQnM1Y3c3ZzgwWVZkWUdhVjNvUnpzRVB2R2huYnMzTGlfa0pERDN5NnFFeV9iS1RmdHJRbzR0eDlQbDR5RWxMVGN2Q3Q1bkxTUkgxRXA2VWhzS29Lc05mUEtQV0lnclpCa0cyU0ozeU9IV0xvWHNsWURraw?oc=5",
+   "date": "2026-11-23",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : un terminal minéralier de 250 millions de dollars attend un décret",
+   "media": "Bénin Web TV",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQT0FEZjhiUlc3c2VpaUdqcXl1YWR1STVPSFBjUENCMFVyVGkzenFZWkRXY1VEbnBPMjQ2RGI4YlVVQUlsVXJ5UjVYV1RseE9LdjFNY3VleDFzQzZJdXl0LTNKZ0Z3QTh2U1JLZUFpRjlpaXZzVklBclN6VWY1M19CNmo5WlJRM0xibFBR?oc=5",
+   "date": "2026-11-23",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "‎Burkina : Le Ministre de la construction de la patrie lance les travaux de bitumage de la route Batié-Kpuéré-frontière ivoirienne - leFaso.net",
+   "media": "leFaso.net - L'actualité au Burkina Faso",
+   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1UMGNXMWhxQjNxVF9zSnJsRDJTTks5cnNGWndMRWN3dFM2MGhLbUNmdG5xRXVwV0xYclNKQ0tlTkJOVTYyazlpVWlGT29uNEQ5OEJj?oc=5",
+   "date": "2026-11-22",
+   "requete": "bitumage route Côte d'Ivoire lancement travaux"
+  },
+  {
+   "secteur_requete": "Ports",
+   "titre": "Le parcours du ministre Yacouba Sié à la tête du Port d’Abidjan reçoit une nouvelle reconnaissance internationale",
+   "media": "Linfodrome",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOaV95REJ6LVMzcWt1eFVwUS1ZaFdrZmVqMGJwRVRRQTZVM1FHNXl2REhrQXcyOEtVazJfQ2RmNmp2OGpITl8yVjJuSVI0Zy1FNTFKMHlLWGRfQ2liRmhadFpQM3hCZlFaODhiOWZ6Ym1Uc0NNWUl0MGZoa0hoQXdLZE9pd3hBeW9wMVhYTnhaOV85eVZtb3ZGX0M2U3pzZm1JV1Z1Qm1melE0emN6THFrNHFqaUtybG5vb21WOTlaY2U4dlBaemNiSE8zOHFTdWtrMXpwdmEzVXo4Y1o2blJFeGI0RkdWaVY4dVdFUg?oc=5",
+   "date": "2026-11-21",
+   "requete": "port autonome Abidjan travaux terminal"
+  },
+  {
+   "secteur_requete": "Ports",
+   "titre": "Agpaoc Awards 2026 / Yacouba Hien Sié, l’homme qui a réinventé le Port d’Abidjan honoré à Malabo",
+   "media": "Connectionivoirienne",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSUhrbnpFWE04TVppYXBGTjMwc2cyaWxwNnpfaDh1RGJkMDZFeEN4WVNRa2QyUGJJMU00V3JFaVg2TVU1SDFCcDlmT0dhYk9WTWFGV1ZaQXhZOHNOVXprWU5UWnFEbXRpMGNoWDFTWGY3VmNPUDVlTzlDOVhvLUlpQUVVR2V1dEk0Qk54TWYzSkdiNmxWaThfY0lUSEhzZGZ0UnBQZEpWa1dCVjBlTmMwamt5cFRwTkVwRlF0OUZ2WEJ0YlBCOW1DZ05uS0RlN0dzcFE?oc=5",
+   "date": "2026-11-21",
+   "requete": "port autonome Abidjan travaux terminal"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d'Ivoire Le nouveau projet fiscal du gouvernement provoque une fronde chez les miniers",
+   "media": "Africa Intelligence",
+   "lien": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUEwwazQzTlVYdF9NVlNSQ1c1WE9udHF4NE5zTXRZWEllRTJMVUFYSDctUVNYLWJRc0tRdUVtYWxvcUdITUZmekgtMjUwa3A4MmFTZTdBbnpXbUkxamdxdkoxdmtSYWt5TmFJdVdmMFdfVnBldEVaZzZGOFc0Q282dVdxRloxaW03MkZzSFdtQzgweTlON2VTUkI4RDZtNDE2cDZLcmtBMHppNHdCel9JcVEzbUtHZ0NJSF9EalU0VlpqME1nQ3VTWGtSWE1tQlFGTHljV2lORW9TNHZSUG5RWGtCWE4?oc=5",
+   "date": "2026-11-20",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Or ivoirien : AFG Bank veut que la mine se finance à Abidjan",
+   "media": "Abidjan.net News",
+   "lien": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2x3TGpCVkJXZDVmM0Y0MEVYcUpJNlQ3bHZheEQ4dnMydmhvSnduZWhGeURIdkFUY0ZDQ1N0ajNLbGRfbzZoU3B2YU9EdGJtTVdxTVZtZUU2eHFpZHJlaDBXOG9XVGhUWmpEQmIwODEyWWxUX3p2aVFXODAySzY1czJXWUZKS3E1N2ltbmU1aXhVZ2R3SGk3cm5ocmJBXzRV?oc=5",
+   "date": "2026-11-20",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Côte d'Ivoire : Port-Bouët, travaux sur la contre-allée de la voie express au carrefour du phare-rond-point Anani, perturbations de la circulation pendant un mois",
+   "media": "koaci",
+   "lien": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNNGxmSnJrVnR1bEZXQmVDSHhPVTF3b3RvNjBxMTJuekxNODk2eV9VdFRjUzJTR3FkTjM3NVVldExuWlU5UXJEaG1PdkJxbC1tZDUwSVpfQXF2RHlYRWVkSEFxSXUxZDdZV3VDUHNTLTdjb3RscGIxQno0NHAzeTF5RV8yMUN0ajlBcDBMc2JsTXRxREF3czl6RE5XOXg1WTVYTUxHZGxzTnVDVHlQbTVOUThKNlhMa19NclIwZFVxa3RrRS1PVWVPTEtEQzBNUEczWHRVZ1ZCY05iWi1xb0RqS1FrVEdGbXRYXzYxN1NnbWtNYWtDanVuZ3o3eHRkVVpfOElyY3JfeWxVNUcxNl9jVm1ZblNMcWlkbF9mSmNFaXpIU3pEaERrMHJ6MHA2Z2tJUHBhZHhtWlRYc0NMOExPTE13TmV2SzJZb09VR21qdm8?oc=5",
+   "date": "2026-11-19",
+   "requete": "autoroute Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Mines : la stratégie XXL de la Côte d’Ivoire pour devenir le prochain eldorado africain",
+   "media": "Jeune Afrique",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdmVKcUVNRVVKYU5iamdQLVhwVVJPYVlJTE1nbVdTdWh6Y3c1bHV2QzFuSGIwY0hPOHpnZ1NkZDhfWDJnaWdzeE9hODlVLWJ2Q3NPeEwzMEgzdkFvQnY1NF9YVGhqdjZReUJPNTZTdXZJU3BtbFEwQzVjMXZybFJrcXlrMEU2d3Zmbjc2NktWZG90Ul95VmE2ZG1udjhpUE94cTk1OGg0aENoWHJOWDRITk1mN00zc0xYRjVEV24zWFNMQ1lVSUtsYjZ4djM1QjRnUllBZ0lvcml4Ymc?oc=5",
+   "date": "2026-11-19",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Mines-agriculture : la Côte d’Ivoire et le Botswana concrétisent leur alliance stratégique à Abidjan",
+   "media": "Capmad",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNU5jVHNrMWJuUU1wU0RVOThSV3VTcG43Ri1Sd0xJSTFJTGxheWhwY2IteEE5bHA4Y1ZYRERNQ3RvTV95MlhuUDBMMHl3dmozdmQ2U2lSajlXUjNRdG44R0lZRzF1eXctWXktRFVFaW95WS1PLXJvbVdJLXpJQWgzV0p3ZF9lZFpQOWUyaUJ6VmdwUEhVQTNBQlpxRkJ0Q2NhcEpPdGxsSjRZbDhGMlZmbVZRUzlqc0JTNnRiOThLWGdvMnVZY0lR?oc=5",
+   "date": "2026-11-18",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d’Ivoire-Algérie : un partenariat énergétique autour d'une centrale de 40 MW",
+   "media": "africaradio.com",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZFVrS21iQnRXb3hoMzZnV0pqNGpYLWdBcTNfdzdyRHFPZTFtTjJJaVIycDNDN3FkZlVWN2JoNjhrVFVmQU5tY1h1dkFkaWNNaGdnVzRjUDBpTHQ4V0lNcUFBUllTVGNnNlB3Vm5xS0pDWEdhT21wSEcyMlBWRzlRYlhqWGZwb1lDMWNrdUNTdlBCVXpMM2dmYmVYYkFXVWQ1cDZJRl9IV2tOR1FlU2xyQTVSLUN1NjdheDVQMkVzU3YtZw?oc=5",
+   "date": "2026-11-18",
+   "requete": "centrale électrique Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d'Ivoire : Après l'inauguration de la centrale thermique d'Atinkou (Jacqueville), huit entreprises réclament près de 3 milliards FCFA de factures impayées",
+   "media": "koaci",
+   "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNMVg5Sk5WVFpRSGZTakczS2VIMjBNQ3h6VzlTWUNyM3FMNXdPY2I5UGRrOUd5Q1o4TnhKYVVrRlBFVXlTdXotc3lIY0tQY05lZjNjX2tKcE5meUVvbXNhcGl3RVhYMFdMQXUwRUlyM2JrLXE5dk40Q3QxWmNsclZmeVAxVlZoX0EtMXI1VWhfdTF0NHNfTy11UkpUNE44MjBubXFXdFZhNWEySzVWcnNvbFVUZFlwcWpsaGRrQ1Yzc1BQV2ZUOG8zNFJmVXhpQXd4RE5paHVjVUlPVFN6TzRFem9YcWZCcGFoemlYTi1iUzdhdXNhVWdJWVo4MDEwbTl5X0NRc0tGczMzS0hVNm9QSU83ekk4UEVDejc3azAwRWJpaEtaTDBIRFltU1ZvSE42Z1cxR3NtU2o5cG9tVWJWZ3NvczZsMWRt?oc=5",
+   "date": "2026-11-18",
+   "requete": "centrale électrique Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Côte d'Ivoire : Axe Bouaké-Katiola, des habitants d'un village s'opposent au nouveau parcours du projet d'autoroute, motif invoqué",
+   "media": "koaci",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPcFJqSGdHZmhySGl2TXFXSjlFekpjYWcyRVk3NjNYbzcyNFA5XzFEOTlkbnJOd1ZJNTJpcmVFREVGaUk0Vkd1TkZuMmFlamtyN1cwV3hkVGtrczBGR2t4NzQ1b3dLNXVTT0ZsTmhtcHdJRXR6WHc0YlhPLWhOYTZxdk53MElHZVp5dktndjFUbXgwWW5tV1pLQkdPdW5GWm9qb0hwRWIwNG13WWtnZERxLVBkUlVMQWFDMm13UVRiNHh5QzlhM24xVjdmSk9VNlpJZ08zdVdYOFdwT0NXOFYycGZSYkNReTdOeWIyUUpNMWNvbVJMT3lmdmNVM1p0UGstMURIRTd4VW1EVG01OTJBdDBQUTJ1X1kzSy1TbUNRazJuQQ?oc=5",
+   "date": "2026-11-17",
+   "requete": "autoroute Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Bouaké/Prolongement de l’autoroute du Nord : Les populations de Yobouékro inquiètes",
+   "media": "FratMat",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLWs2amxwdVFjZldVWjlSVnZVSFBOa3ZDRlkxcUVqZFktdmpETl9aOHU1M1Bwc0FtWUF0TjhOdVktYTdxV1pmdklTRXZkY0tGM29fSU1oWXA5NXZocHh6WVQxc2R6X0U5OFU1SVhyZVZnSGpyQTlUOGpBdlN3czdFV285SVowV1VFR1RaZC1mUHpDd0VOVnhHVWp2SEhaMDlVVjhuVmZMZFVFemVSQ2FXTWpCR01EdkduYkJSMEgzSV9WRTU3Ry04?oc=5",
+   "date": "2026-11-17",
+   "requete": "autoroute Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d’Ivoire : Des entreprises ivoiriennes réclament à TSK, ''une entreprise espagnole'' le paiement de plusieurs milliards de FCFA de factures impayées",
+   "media": "Abidjan.net News",
+   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMlRZMTNvQ2p5blRPRHpIbHNDT2x1UGNOVmd5ZnRXNXlzMm9oMUlFb2x5SUFkYmpfbW5xcjdGaUdWNkV0S0RISmFDTktsdkRPLVZfVTFXSDJld2VaY1VFQ181WHRldFhNSzJBUnpOTWUxUjNSZml0ZnBwTXNLSUZDRHB6cHVubThNQ09QQ1pUOU1oOVRFMTdlUDZINXNaenBVTkxQSG9Pd3RHbnpQTXFjb2E0R0FlblFVZ05jY0JuUzlmOEZXeUZyZEJ3WURuNHQ0eE1nVTIzTVBqQXh5NWU2OEJEXzl5ZHQ1cFpoMkpES2NYaHo2aGtvRHRZek1aV3h2d3p3RHZLOU9FTldwX3k4Z093b2o?oc=5",
+   "date": "2026-11-17",
+   "requete": "centrale électrique Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Chambres des mines de la CEDEAO : un Ivoirien bientôt aux commandes",
+   "media": "Africtelegraph",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONm9xSUhkTEo5dnpvZlpYd2VnSWxOVWpLSzVtX2ZtTlRtV0hJRDNua1RtNU41LVBYWDU2YloyZ1M1LWhvMHZCaUhRaHBoY2VzRzhLYU53QzBSREdTTTVaa0lxczMxV2s1RHpjWERkTWV3SUtiMXNISmFNUE4xQTdkSkdpeEw3cUlYRWxKRXluTzR3LXNWUHh4NFhKZTd4d1U?oc=5",
+   "date": "2026-11-15",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Inauguration de la mine Koné : un jalon historique pour la Côte d’Ivoire",
+   "media": "African Media Agency",
+   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOV3dnWm9udEhhS0E2Q0tieUMwYnZQaXR0N3VGRUpsX0Vjb1RCVlZubTFUQ1I4SWFFZjdXTjJQMm5sUVJNeEU2Ulg3SjBCRjBwZFNUcHVCb3pDcjNrT05rVGprQnMzN2RqZjdUY0x1SVU1U1dwWlJCLUwzX3hsckc1WkpTRmdSOWdXLXM4Y1lGWGtUN3h5MFA4VE9YRmhkelRraEk5QUp4SHBhc1I5YlE?oc=5",
+   "date": "2026-11-13",
+   "requete": "Montage Gold Koné"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "La Côte d’Ivoire inaugure Koné, un géant minier ouest africain qui vise dix tonnes d’or par an",
+   "media": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdDBUVWJUMk9idUxKTS1HSDlDYlZjb040UjhmRDZXTl9GRkNoVEdUR2F6VTh5d1dBMG9tVF9uVXFWZ3I3OFc2di1BZkdRUkNobUxvdDdBMGhFemlwcnh0cHJqSzRFb04wak9xYUxXT0trVXNXa01TVFRYRjVhWHYtQ2dINFdpa1VmdGp3czdER2JrYWZXc082MVhvenJIaU9QVUhvdXMteFhva2RXa3Q5OEZSN3VCcFBZOXB4ZEo0VlhDZmhWcC1jeDBuNFZodw?oc=5",
+   "date": "2026-11-13",
+   "requete": "Montage Gold Koné"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : la mine Koné inaugurée, 4 milliards FCFA par an annoncés pour les riverains",
+   "media": "Bénin Web TV",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeDFDb3dSWS1RM2lkSllnSmltbkFVcTNyM2RHVnY5dUk3ZWhIY2JsWmItbGw0ckVUZzdoMEQ3MEpWYVI1eV9rZFBhS0hJWmwzUWxYbEQ3elZkX1Y3dTlTUTFKQjRyb0tBTTRTR3R5Xy0tYkZDV2h0WWdqd0JtVm5PQWo3S0FkN0dYZlh3OW9YRXlXSFVRdHNVY1JpSlpGZ0kzbmRrV2JqaVhqVlZmOXZF?oc=5",
+   "date": "2026-11-13",
+   "requete": "Montage Gold Koné"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : 580 milliards de FCFA pour lancer Koné, la plus grande mine d’or du pays",
+   "media": "Financial Afrik",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdklzU19EUkRmZ1FNcjVvakNEdzNLWGREWTRYMEdUQlJDZEJRakVCMW8yUHdmVEozcno5bXY3RzllNmI3MmhpYmIxa054TncxUUJMU0V3T19TLS05cGZPd3BwVTVFVGpZTXlVb0YwY3d5MzVsZ181emdHUllnZmFfT3hFQm9DSjZuUlduTUlsYzVxZExtUV8za2JHWG05ZlQwWldyU2QzUmg0ZWE1dlgzNlcya3FQbXR5UUxZaWNkYklvYlNr?oc=5",
+   "date": "2026-11-13",
+   "requete": "Côte d'Ivoire nouvelle mine première coulée d'or"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "La Côte d’Ivoire inaugure la plus grande mine d’or du pays à Fadiadougou",
+   "media": "La Nouvelle Tribune",
+   "lien": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeUlYeTFMMGNnNWg2VmRkbXhuUXFQZ1dkWEllYWdibFhlQS1mcEhEb0NzbWktckR4WVNNckZtMTdXLXJLWnRGQk41NmluSWIxX0Y1S2F6Q2h0ZzdSZXFLdkxPek5NUjdmRW15MV9HR01OeUhjMk9YR1hjV1JZVEVQZk43QTRKbTUtdFJmWTJmY3hMWjgwSjQ2TFpsVlpRNUI4Q0trdGhnYnVrQzROcS1j?oc=5",
+   "date": "2026-11-13",
+   "requete": "Côte d'Ivoire nouvelle mine première coulée d'or"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Mine d’or Koné : Téné Birahima Ouattara inaugure la plus grande mine d’or de Côte d’Ivoire",
+   "media": "Linfodrome",
+   "lien": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSXk1Nkw1bUtRUzNoZUYxV3NVV0FmMWgxYTFVNjA5Y0k0QTctQ0dNS1R4YTZCYjNNSldONS03T0U4VFZ2NmpnZXV5MEFZMzBwejJMSHZOOEhFMjdCUEhQd2VfR3RoQ3FRZjJrYi1VMjJrRTc4eWhNcExyQWdVS0xia2ZlX2xTOU1xd2V2bFd6VjU4Z25aTDNpZWVOR25fMGdJVElRbGQzUkgwV3F6TUtieGItbEhjdG04ZnhDeTE4dWtGUnhEV2NZa1BySQ?oc=5",
+   "date": "2026-11-12",
+   "requete": "Montage Gold Koné"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d'Ivoire : Kani, Téné Birahima Ouattara inaugure la plus grande mine d'or avec une production annuelle de10 tonnes et 4 milliards FCFA pour les communautés",
+   "media": "koaci",
+   "lien": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUTY0YndIQmVrTURwZHNiMkJpTnpGREh6NFRjWnBKUGJlQ3Q0LVBRdUhKQVZ6cU1TUlpMd0R1aXpfd2F2OWg4OVBPRTFRckFBVWZGSWliXzhFdVFlUktRZ091LS1WaVE1OEJwUEdNOXZvN2czQWh3Q2RuWTAtbDRNMElrVVNYWnQxbjNhNEs4cXk1ZHAtYXlDbUhQUzFROF92cDk0enVBaFJ5UmNjZWNCVFJXeDBYdHVtVE1NT0RNdTBJbElQZkZmY2VlbFNISjY5aEw4VUtBUENsUGlEek5TWmlsQWFyZUVid0dzZ2VHaUhxa0VrUXdMZE0yUkJvTTdkSnp0WEh1cnZUaGFGbDc2MjJTRm9BQ3lnb3NLdWVzZE92VGQtemk3X2w2OG1WY0dBWXlKdUxESlhLLV9KME1XV2tQdWxDWEgtb2hvWmNvOA?oc=5",
+   "date": "2026-11-12",
+   "requete": "Côte d'Ivoire nouvelle mine première coulée d'or"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Hydrocarbures : Vaalco vise un premier forage sur le bloc ivoirien CI-705 d’ici 2028",
+   "media": "AGENCE ECOFIN",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbXdENlNMdEtybTFBMGoyRTZXbHl6NlFmTWpBSmVpeG9weE9xX0xRak5WNVBEMFNORTNFMDVkcnVMWGtsdHZlSTgtR1BwcmxQcEZsQTUyVHVub3NxdkJpWFJLbi13clJKRXZRN1FWaGZfb0RQWC00bGVwUTVhM3ljOVNkS2JnMFNfRmVjb2NDRjNtOUc1T0Qzd01DQjhNUHQzRWVKcGVUdlB2d01obWl3bzNQZUZLZU9uVWpHU2ZXTV9BYnN2eTNJZHBUNE5ZeVMtcWVwRjkzQXV1SUthVFE?oc=5",
+   "date": "2026-11-10",
+   "requete": "autoroute Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d’Ivoire: inauguration de la plus grande centrale à biomasse d’Afrique de l’Ouest",
+   "media": "Le360 Afrique",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYW5HLWJyQlFUZTlJMm9IZFpXaE1DdEEyYUgzYURzOXJqSmw0Vm5MMTlQZ2tpeVNDVWd5WEVFZ1dDdXgySXZNdlhiSzhMNTRVbWtsZlhobXpjVkVkNkkteHFnZ3Y1eHlSRS1IMWJObjdMSXAtalYzd3NkeUxpNTNweTRLakhVMXF0U2dTZmNKc1JmRDFzTWxzQ25scTA4MkpGYjIwZGtJWUZWVVdMa0RUT041dHJlUHlqbXdnd2RYb2VGYkIzLXcyeTdYMjQ4V1Fsa29XbXA4ZWRXbDU3?oc=5",
+   "date": "2026-11-09",
+   "requete": "centrale électrique Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : quelle place pour les capitaux locaux dans le financement des nouvelles mines d’or",
+   "media": "AGENCE ECOFIN",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTWxGVzVnQ0Q1UWRPR051emg3UnI0bjdVb0FZaGVLdUVseW8wMGM5cGJTUkYtcVpOb3N1dk5kcEtfc0VrcjRIY1dzeG5mUVVSSzdTeGdpNUhwRWtxS016UGdyMHh5T3BSNVdDa2NhMzIwRV9aZTh4NEU1TjBnMUoyOGVxd1JYWnNPU0dEeVhNY1FmRFZySHhnaDFIdk9qUmxQMUtsc0xsdUdWTFUzREV4TmU0SGRVV0daVmRESkxFdHlXRHZNaEV0VGw2ZDNSbHZQdnhlVllKWC1sRXZVcTdtVl9R?oc=5",
+   "date": "2026-11-07",
+   "requete": "mine d'or Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d’Ivoire : Esca, Polytechnique, Travaux publics… Les puissants réseaux des grandes écoles",
+   "media": "Jeune Afrique",
+   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVzcyTllhU1VwT2t0bGgxUjJWSko0N0Z0RUJfYzgyZWFibFoyY3hJTFRuTkJ0ZlZ6U1NVbnhRRkRjN2NyeTN6ZVVNOUc3Q0pzaF9xUUF1YVkxY214LUg0dGM1T1EyRXNFcTJWd2RsbzR3Q2lvTy1qRDBieUJvRUlJZkM4N1dodzd1Y1VJTjlkbjhoQ0NENEx6YkQ0dVotNjR2QmY4a2d3N0xoV09uZXd4blp2c3JsbU5jOWlMSTAwR1hYZGRodmZiYzBJbUFUbTA1bFE?oc=5",
+   "date": "2026-11-05",
+   "requete": "barrage hydroélectrique Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Côte d’Ivoire-AIP/ 55 agents du FER et de l’AGEROUTE distingués par la médaille d’honneur du Travail - AIP",
+   "media": "AIP - Agence Ivoirienne de Presse",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3o4ZmJLSjJWSzhUNXJpZUxFOFVKSWJ5b0t4eWRDaUZEcExINzI0MEtNRWZRWW5lcXR4VlJ6UFZrVTAtdGZ1WWJtVHJzLXAzcF9lbGFoSnZCOHdMWEc4Ri1EZlk5dVM4XzF6STc0OE5KZE4xZjJ4UXpqOXlQVWtPS2JPS0hja0pjWHJ2TTlHd0Z5ZUZZNV90NlZYM0l6Y0U2aVJNWVJoTHpkM29BN08wZXNCQVAwQzl3Z2Z0dUlZNF8?oc=5",
+   "date": "2026-11-04",
+   "requete": "AGEROUTE travaux route Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Suisse, Afrique du Sud, Turquie… : où vont les exportations d’or de la Côte d’Ivoire ?",
+   "media": "AGENCE ECOFIN",
+   "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR0RWRWdyem1va21sQk1OVW9IRmdGNDR0YkFRTDhoYU5wbklTQndDWWMyYWxHeG5FOXFza1RIQ0ZaVEdOb0xwVGlCRDFzVDZZLUdQMDl1ajlHeTl5VEFsSDNMNzM3U3NEcXVxRWpxQ3ZtMHdodWxTYVVOVi1kaWNXa295RXFUNjdMQjVIbmZuWV9mNlUzYThqQnZCX2g3TGQ0aGI0ajVMWFlLZy0tVTZ1alg2YTBpczdsby04ME9ZdTRJaFNxakc0Wk8zNk54MGpoekxudGZ1U0M?oc=5",
+   "date": "2026-11-04",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Le FER et l’AGEROUTE célèbrent 25 ans d’engagement au service des routes de Côte d’Ivoire (Communiqué) - AIP",
+   "media": "AIP - Agence Ivoirienne de Presse",
+   "lien": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGJ0VmU4R1JVN09lUG5YQlVnVVNIdHdDall0eEdLVXdrQVFyWk9vcnJqa0lCVjBZWjlOOF9rNV9pOHZnMV80aktkeHlZVno4cGR3Qm5IbHMzalJfMzNzNHlQZWJ0Vk0wTVdNZURSUFh0TXl4akZCSHBwNGxiVjVjY1NNemZKT2pIc29zN2pxNThsUzFYeU5DT3UtWmpwNVZDaGFVSEhKbEVfdw?oc=5",
+   "date": "2026-10-28",
+   "requete": "AGEROUTE travaux route Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Or : dans l’ombre des gisements établis, le pari de nouveaux investisseurs en Côte d’Ivoire",
+   "media": "AGENCE ECOFIN",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNjhDa3lQWGNSVHZyRzRDR3RvLV9WWUg5Q1ZlTkU0UUpKZ0lYVVdCaVpjOGRNS1ZpR3VvaUtYT19LSmJxQnQyaEhrcUxmemFJUUQ0aEZDY3ZxOE1nb0JxWXZ5ZTJuSHFVcnVGY0phNFdBRWkxXzF1VnZiRmJXUFFRWVMyalJMWUE3X2tGTEwxc2xrb3FNbzhoVUZNenQ2RjF5d3NEZjJGSlQ2N2pyTWxsTGYtRW1WaWJfXzdxYjlHaFFZODlqWjBXSGtPVU9YRG1lTWwtT0cwUDJDYmdqczNRN1lqQkZMdw?oc=5",
+   "date": "2026-10-27",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : Le canadien Waraba Gold offre 2 milliards FCFA pour 80 % d’un permis aurifère à Tengrela",
+   "media": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQN2hORHNfNHpMT1JVNFdjbDVWM3M4TF9KaUxDQ19fczRnZEFlZXU2MUVnTHpvZXBuT0dmd0VlZmNXdkVPSG1nUndTUkY3V1ItS3Y5RVJ3LUtDUjFsRzFtNmRSdDVWVHpQVFFtSURXT2RHUEJiRDg2LUZzUkV4eFVSaHBIWlNvckZhdXY5NXpDdnJmNWtQZk03bzFpSkhiVnhfMjY5ZXRGNkdibEUzN3Ric0NLM3JaWWdLSTgyMWx2YkkzRUFySnJPRnhCRFBDMjl3ckswMkxLZw?oc=5",
+   "date": "2026-10-27",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Financement",
+   "titre": "Budget 2027 de la Côte d’Ivoire: le professeur Prao Yao Séraphin analyse les ambitions, les risques et les défis de la mobilisation des recettes fiscales",
+   "media": "Connectionivoirienne",
+   "lien": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNN3NuYjBlZjRwS1NiSUNaZDQzUHZEWE9ZUFNKUTc1Ni1pbDJVWW1Ub3NELXUzQUxnQk5pM0Y3OVUwOFFOdHdoYnRiVEdSWllzNGljNTZyeWVWVU1OQ2NVbHlBREFNM0IzXzdLVzV2SHo3NGFYR3hWWWJkNE9CY0I3eVAtVEtOTlp5aHI4c2dJZVRIWEJyZ0JzTHdBcXlrQ2tReTBPRHUwNVY0VU1acTY3UlpIUDRTMUM0UHpRU1dSbEZGaXVrRnJXYV9KUllfeTdCNjhYdURFQ3FERVZtSVUwWng3QXliOGxWMWU2Mlkyc3A1RzlSWGZwQ2dMajkwUFppNVVMOWhselNoM0JiZFZmeExyWl9wMGs4RzduOWhidlA?oc=5",
+   "date": "2026-10-27",
+   "requete": "Banque mondiale Côte d'Ivoire projet infrastructures financement"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : la mine d’Ity remet plus de 80 millions FCFA d’équipements de salubrité à 18 villages hôtes",
+   "media": "Abidjan.net News",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdnNxTEdHUS1sMkVSUTdwTnEybW9TREFSM2dGeUw2MV80LUZCNTFXSXJlNm85TXJEMUE4RHpVV2NyWlB5WkxhcVdmbHhrMGViSEJNRkJCR3pJV3NzUEZNQUZVbmJLSUlEVTdLLThIdFUzdmFDNmtxZmRORXowRzlqZUhSZUJLOG1HY3hKUHJYNE9USkdzQXRwWkdNYzg3UlIybnUtTnVueW0wUm5XMkhvLUpPbThqaDJvTFU0M2Nyel9vWG02V3J3UUpNM3VqeFlMS2dYd2RGaGZOMXM?oc=5",
+   "date": "2026-10-26",
+   "requete": "Endeavour Côte d'Ivoire mine"
+  },
+  {
+   "secteur_requete": "Agro-industrie",
+   "titre": "Côte d’Ivoire : un projet de centrale solaire de 50 MWc lancé à Lonankaha",
+   "media": "Energies Media",
+   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNck1JeDZCSUZVY0RGcHNMeGVyMmhBSHFpUl9jb1ZXXzctLUtBU2s4N2xZd1FrVFdMcmhvNk9YRXFBVFlLLUVDT0Z4c2hiZW5FUlpVNEQ1X2dMNkhkZTlKVFFPQ3RhZEZuLXlDX1RWMnE4eU1GT3ZZVlZLeEpBTGUyVUphNjQ4clgzMnNzX18tLVJQSDQ2eWQ4VWJ3UVhDN0U?oc=5",
+   "date": "2026-10-26",
+   "requete": "Côte d'Ivoire usine construction première pierre"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d’Ivoire: vers la réalisation d’une nouvelle Centrale solaire de 52 MWc dans le nord",
+   "media": "Le360 Afrique",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNamhJR1BiajBsdXgzSU9yZ3ZMYkIzWEhEU2lfSi1Rc3dmUFNSNm1wb2NfWEl4SVVUYUJxY3JHQkFLT0g2N0xETkpaQmpLTEladGxZV0pNd1UyUkhsa0lFWWVua2JJVFRGbVpjMU5qT1o4SnZBbzFCRnU5b1I1YVZzRkxIck5Ub1dBQkZiM2JiNjRsTzBrUTMzSGRQUVk3amU3aUl2MGhRbTNyendhNnpPZzA3emNPb0cxbEVDRmk2X3JWNUxGa0tFRC1kUEF5ZkZMTkljbTREYTFiT19TSm1PQlJB?oc=5",
+   "date": "2026-10-25",
+   "requete": "centrale solaire Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d’Ivoire : Mamadou Sangafowa Coulibaly lance les travaux de la centrale solaire de Katiola de 50 MWc",
+   "media": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcDNOT0IzamoyQnpwWEdCdEt0LU1mRzhIc2lZdXhwV3p5eWNoa2xfRldpOFJ2MlNjMXVkZ1R1UEdHVWVDd3VIeGJQeDF4djctRFhCc0U4Y3NXNmttMU4zVkRmX2czVUFYQWFEQ1JwUkpXS0pCel85bkxkeGJraTlobER2UjEtTzZKWldueWZmOEZ0SVlyYmN1MlF3a0R5WHFGOS1CSDU4cDVyWlV1X1NDUHN0WTlBWGhzQ2hTbVNpdU1ZcWgxNmFONjQ2TjJ6SE9EakdPNUUxc3haSFd2?oc=5",
+   "date": "2026-10-23",
+   "requete": "centrale électrique Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Énergie",
+   "titre": "Côte d'Ivoire : Katiola, Sangafowa-Coulibaly lance une centrale solaire de 50 MWc et exige des emplois pour les jeunes locaux",
+   "media": "koaci",
+   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPa3lrYVEzcGwteUx6bENMWkZLMnA2ODRJVFZNaTlBd1E1VWdPTjUtVlZ0c3lZMXItRTlBU2NyRmlQVVBkQkhOQ0VlNmdrUzRiQXV3QU93bTZaYnRKNGFPNl9Qa3k2VGtBcEN1eDNRaVhzLUFDRmFXRXlqUTRsaWRuZUtGLVR6MzFyaDdJa092YTFraTJnZ1NQdElEZVBuNUR2M25KdXp0VGdJeEk1TDNmSEl0RzZxc3k3Qk1FLU83MkdoUDUtckZFR0tDa0liZGcyREYwTEh6ZVJJaVYyaGctanBrMENudlhXdkQwWWk5eEZxM0FEeXFjVV90ZlNWVVcyd3UwWG0yTldtUzhKS0NJOTl4RDY2Z2JKV3pXcGxmbjdSYU1NaGc?oc=5",
+   "date": "2026-10-22",
+   "requete": "centrale solaire Côte d'Ivoire construction"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire : L’australien Eminence Minerals se positionne sur 5 projets aurif",
+   "media": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPejJBdkd1ZlBUMGNOWDFlTlcwT0ZESXRaUzhHUS1naGRhNkh6MEhMdWRUeWo4cV9YanlYeGJqXzF5S0ZnQWpCOEdfMWsxZXNpUXk1Ykc5eEtFd2s2dktZNk4xUDhFUzdaRTZOY1VlOGYweFdzRFZ0emh3NGdWemtKdVR6MnpvOUlmU25uSkp5NUxkajNnUWgyTS1LQjEyYXpMTWQ0UkhOejFNQ0VvazBjVW9UN3pQczFpYzFXOW5DdTM4TFNNcU5DV0pQMVdJLVVoZUYxUmNXLXU5UHJ3eHZFN3E0U1pKN2xiMGFCRTBR?oc=5",
+   "date": "2026-10-19",
+   "requete": "Perseus Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d’Ivoire-AIP/ La société R2M du Moronou récompense les meilleurs élèves de 13 villages riverains de la mine de bauxite de Bénéné - AIP - Agence Ivoirienne de Presse - AIP",
+   "media": "AIP - Agence Ivoirienne de Presse",
+   "lien": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeWpfWC11d2g3Tk5KS3lxRHdraGlHR1RaYk5LVTVPNUh3RWptSHZpazBuTmh6dWExa0N5d2lfMTVzT3BHdEg3dFV6SnRwU2tDeVhLN201eWlONVRXY2xqZ0swVzMzVGR0bjY1RVRkTHJidGQxMkJQYmxXVTR4Y2NLXzdsZmpCX0lrRWlxdTFoMmpqYTdVdnlXSDdSOEhoUzJUMWU5WUtES2tScW12SFdzYXRSNzVQdW1fejhBUlFNcFZ6cVNxVlJtWFYzU3c5WkJOWUhEVW5HaEJndUZ5eVVSM1ZEazd4UQ?oc=5",
+   "date": "2026-10-15",
+   "requete": "Côte d'Ivoire mine lithium OR manganèse OR nickel OR bauxite"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Mines : de la Côte d’Ivoire en Namibie, focus sur le business africain du britannique Appian",
+   "media": "AGENCE ECOFIN",
+   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSTNFeVVBdkR4TEszYVl3bW1BTWNmUUx6blYyQXIwanB1Z1FmVThFTTFEZ1lkeU0tWXhVNFlOMFh1YmVSRmVLeUFGa0taLUUtZ1dWN3hwV1puNWlmekhWX29vVm9mSERHbUtQTTcwcnRBX0FZQTBtYkFxelR2bjdWU0k4XzgxWDd6ZzRvNUd2bE44WFJKVlZYdXpmdHNPUjdhU1JwMlJScG1SVjF0MWxwWWIyY2xLRjU3bGdiNUNNa1VRaFQySVRBSFhVcHJwN29Va3BzU3dGbV92eXY0THZlRlV1VGtHRnc?oc=5",
+   "date": "2026-10-14",
+   "requete": "Fortuna Mining Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Agro-industrie",
+   "titre": "Côte d’Ivoire : la plus grande usine de transformation du karité et du soja inaugurée à Bouaké",
+   "media": "Kessiya",
+   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUE1KNmhhRnZwbEd1Ry1Cc2ozYzhyMVF5eHhBaW92akE1WUxlSFJBYXlJSU1iVjJTcHhQaEhJbzkxTDYycTZHVVQ0XzZLWFpuckttQ0ZxMkN3bHJIVFBvbUE0ZHpBUUQwUVJBRVU0UUwyZlFlNmljcmhTRnVuLTNGZm16Y2d1ZTBnQjQyc3JyWkNHVlQ2ZE1JYk9GYXRsbUdDVERycHNQakFqUDZyV3JnQWhB0gG3AUFVX3lxTE12dTY4Q0daTjZWVmpMckEwS2xJa0h3LVZtdWdVM3Q3WFRXcThDUVVRS3VIc2tDT1dRc292dXRTY3lNZXZvXzZvYVNXLXQtZ1M2ZTJpZXNRRUZzNktrQ09mXzB5OXJTdS1kb0ZOMDRMMGI2MDVxT0RrWHBSZF91YUtqeEhUaklEblBQU2MyQXp6NElCZFEtRnB4RnpyRkl6VTdOVFR2WmE0elNqbXdwbWFpZV9uV3JGVQ?oc=5",
+   "date": "2026-10-13",
+   "requete": "Côte d'Ivoire usine construction première pierre"
+  },
+  {
+   "secteur_requete": "Agro-industrie",
+   "titre": "Inauguration de l’usine Beta Veg Oil: Bouaké accueille la plus grande unité d'extraction par solvant de karité et de soja en Côte d'Ivoire",
+   "media": "FratMat",
+   "lien": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPbkdJX19iT3lMa2M0OU91cmhZbzZrV2s2R19vTzhPU0dOM2NUSnV2NVBtcjJsN2xJaEstanpQclQzaGh3cU5lYWo2aDFwc2ZlSU9sRGgwRmtGdGoxeS1iREJCWTR6dnJDd1NfXzBMb1BfOG1OY01rZUhORVZXZGpqYVpMV1FvQkpKaEVsdEptcGdKUGhiQzdCWWFfUXFyMkJyb0pidU80eHBBWEpJZW9XWGZfZTRBS05UdDhIWHJyb2ltMVR5aXRCTjdackNnY0tOSGxUU3BXNmMxSUtkaF9keUNYRFlEd1ZQRVVHXzRIWThaLThyVlZvWWpiS0EzakRya1J2OC04eHRKcHlKcEJ4Nk9B?oc=5",
+   "date": "2026-10-12",
+   "requete": "Côte d'Ivoire usine construction première pierre"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Côte d’Ivoire-AIP/ Le ministre Adama Diawara visite des travaux de réhabilitation à l’Université de Korhogo - AIP",
+   "media": "AIP - Agence Ivoirienne de Presse",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObjBfbHRyRlZBR2lxRUlFck9ZS1JQMWdoLUQ3bHpQVGtnZ2pCVUxiUFpqY0xiY01tbDAtMjRmemlaMnhHXy1scm44MHpFMGVlbHRUeDZhT2swZlRJc3ZCc3BhUjNOdTJRby1pZWtjQjlybVktRnJmb2NZZXJmUnFmeEtJRzJFY0lrNFNpS0JMZEVEdVlETUZyOW1FY3BteG44dVY2TFdZakp4akZ6UldJaGRCempia3EwdGVseFdDc05Idw?oc=5",
+   "date": "2026-10-09",
+   "requete": "autoroute Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "Mines",
+   "titre": "Côte d'Ivoire : Le PDCI se réjouit des actions contre l'orpaillage illégal, mais réclame un audit exhaustif des permis d'exploitation déjà délivrés",
+   "media": "koaci",
+   "lien": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNMkZFSGR0blExdm1qSU1nOHBSNWFkNTRucHNVZG10UzNTbHZ4ZzVBWkpWemdRbFFVZ3NOQUE5b0lDa3dlaUJrNGFZVXFzcHpvNi1HVWp6MlRVVDZ5TFBtYWdkNzFyaFpETWNheGdjM3hlZy0tQ045VTM2WTVjUUNLSzQ1Z3hKamxKSExfUHVaQ1JCTnRxYU9DMEVENzFSZjg1WFhSV29pZGx6OVJvN0JsMy02RmNkdG5sQzVjczUwRWc1OERBZ0FvQUxqd0FVbzlHenJEMERZdUs0anZidi0ycXR1Q2tmTVlyVzlWNTdUWXpaV0Robmoxa1lPS2dEV2JtY0pHWmNnZ3JwVnYzMXNGZU5kbTFtTVpaLU9wRUNmUjZCVTZTSFhTMHlsOGoyNFNJMmpIZjFwMHBRLXRTN0E?oc=5",
+   "date": "2026-10-07",
+   "requete": "permis d'exploitation minière Côte d'Ivoire"
+  },
+  {
+   "secteur_requete": "Routes",
+   "titre": "Autoroutes Abidjan–Lagos & Abidjan–Dakar : Des leviers stratégiques pour transfo",
+   "media": "Sika Finance",
+   "lien": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPUFdzaDRYdFR6bV9BMkhDd2xpVU1CWVNNRl85UlVEcVBydTYwaTFMN0FPQU9FSGhtVU1aQnFDWTFVb244OE5lVDk2R2tTV3FJNU1tcnF1TVBIN1o3ZjhIOHBFN252SWNWZVZHeFdvUExfM284V3o2bE1OSWhqV1BRek1SSk8tUVFQSVBEVE8xa3paOGdHZDhGRkIzYnBkNzRUd1dMUEdzWHlzT0JkTUlHQU1NLU5fUjd3cXloa09MUUlYaHNRNkEyak5MMTFqb0x3VzJkd2p0Z2k1WWFKYVd6aERzUExFRWp0VHFwZzlFcmRIdWdpbmFrWDVueGpPN0V1bGo4RkF6ajRyNDdFa3hB?oc=5",
+   "date": "2026-10-03",
+   "requete": "autoroute Côte d'Ivoire travaux"
+  },
+  {
+   "secteur_requete": "BTP",
+   "titre": "Côte d’Ivoire : le besoin en logements urbains pourrait atteindre 827 753 unités d’ici 2030",
+   "media": "BENIN WEB TV",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUdDSGw2R1VvSURPOElLSThvSEwwRTU5M2lQMnhIbklzVkQwY3pPZVk0TkwtT3pCYVRoSVlwaVRNYWQyZjJHc1NfSkZLVUVrNmswcTYzOWZQWmYyaEloVDFaWnpSWVhteDVYWGxpdVBHZUsxZGFjRFV1UFhUZ3NRMWc0bElfcUczNXlGYURJZU9QTzlNaDNjWHJocFd6V1NJMkw2c3lhNEF2cVBWZ2Nqbg?oc=5",
+   "date": "2026-10-03",
+   "requete": "Côte d'Ivoire logements sociaux chantier"
+  }
+ ],
+ "nb_signaux_a_qualifier": 151,
+ "sites": {
+  "Abidjan (Yopougon)": [
+   5.335,
+   -4.075
+  ],
+  "San Pedro": [
+   4.748,
+   -6.636
+  ],
+  "Bouaké": [
+   7.69,
+   -5.03
+  ]
+ }
+}
